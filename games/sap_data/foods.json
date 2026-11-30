@@ -1,0 +1,1562 @@
+{
+"Apple": {
+"key": "Apple",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +1 attack and +1 health.",
+"image": "Apple_2x.png"
+},
+"Apple2": {
+"key": "Apple2",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +2 attack and +2 health.",
+"image": "Apple2_2x.png"
+},
+"Apple3": {
+"key": "Apple3",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +3 attack and +3 health.",
+"image": "Apple3_2x.png"
+},
+"Asparagus": {
+"key": "Asparagus",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Increase sell value of one pet by 1 gold.",
+"image": "Asparagus_2x.png"
+},
+"Bacon": {
+"key": "Bacon",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +2 attack.",
+"image": "Bacon_2x.png"
+},
+"Birthday Cake Slice": {
+"key": "BirthdayCakeSlice",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +2 attack and +2 health until next turn.",
+"image": "BirthdayCakeSlice_2x.png"
+},
+"Blue Berries": {
+"key": "BlueBerries",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Prioritize this for enemy random abilities.",
+"image": "BlueBerries_2x.png"
+},
+"Bread Crumbs": {
+"key": "BreadCrumbs",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +1 attack.",
+"image": "BreadCrumbs_2x.png"
+},
+"Canned Ailment": {
+"key": "CannedAilment",
+"tier": 1,
+"cost": 1,
+"rollable": true,
+"ability": "Choose one tier 1-3 ailment to stock. Always on sale!",
+"image": "CannedAilment_2x.png"
+},
+"Canned Scared": {
+"key": "CannedScared",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Spooked without triggering abilities.",
+"image": "CannedScared_2x.png"
+},
+"Canned Toasty": {
+"key": "CannedToasty",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Toasty without triggering abilities.",
+"image": "CannedToasty_2x.png"
+},
+"Cashew Nut": {
+"key": "CashewNut",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Deal 2 damage to the second enemy, once.",
+"image": "CashewNut_2x.png"
+},
+"Chocolate Milk": {
+"key": "ChocolateMilk",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +1 attack.",
+"image": "ChocolateMilk_2x.png"
+},
+"Chocolate Milk2": {
+"key": "ChocolateMilk2",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +2 attack.",
+"image": "ChocolateMilk2_2x.png"
+},
+"Chocolate Milk3": {
+"key": "ChocolateMilk3",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +3 attack.",
+"image": "ChocolateMilk3_2x.png"
+},
+"Cookie": {
+"key": "Cookie",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +2 attack and +2 health until next turn.",
+"image": "Cookie_2x.png"
+},
+"Corn": {
+"key": "Corn",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +1 to lowest stat.",
+"image": "Corn_2x.png"
+},
+"Egg": {
+"key": "Egg",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Deal 2 damage to target, once.",
+"image": "Egg_2x.png"
+},
+"Ferret Gift1": {
+"key": "FerretGift1",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 1 Ferret toy.",
+"image": "FerretGift1_2x.png"
+},
+"Ferret Gift2": {
+"key": "FerretGift2",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 2 Ferret toy.",
+"image": "FerretGift2_2x.png"
+},
+"Ferret Gift3": {
+"key": "FerretGift3",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 3 Ferret toy.",
+"image": "FerretGift3_2x.png"
+},
+"Fresh Water": {
+"key": "FreshWater",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +2 to their lowest stat.",
+"image": "FreshWater_2x.png"
+},
+"Golden Egg": {
+"key": "GoldenEgg",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Deal 6 damage to target, once.",
+"image": "GoldenEgg_2x.png"
+},
+"Gros Michel Banana": {
+"key": "GrosMichelBanana",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Transform into an Ant.",
+"image": "GrosMichelBanana_2x.png"
+},
+"Health Potion": {
+"key": "HealthPotion",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Give the front-most friendly pet +2 health.",
+"image": "HealthPotion_2x.png"
+},
+"Holy Water": {
+"key": "HolyWater",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Transform one Bad Dog into Good Dog, or give +4 attack and +4 health.",
+"image": "HolyWater_2x.png"
+},
+"Honey": {
+"key": "Honey",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Summon one 1/1 Bee.",
+"image": "Honey_2x.png"
+},
+"Macaron": {
+"key": "Macaron",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Activate ability after other pets with the same trigger.",
+"image": "Macaron_2x.png"
+},
+"Mana Potion": {
+"key": "ManaPotion",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +6 mana.",
+"image": "ManaPotion_2x.png"
+},
+"Milk": {
+"key": "Milk",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +1 attack and +2 health.",
+"image": "Milk_2x.png"
+},
+"Milk2": {
+"key": "Milk2",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +2 attack and +4 health.",
+"image": "Milk2_2x.png"
+},
+"Milk3": {
+"key": "Milk3",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +3 attack and +6 health.",
+"image": "Milk3_2x.png"
+},
+"Nachos": {
+"key": "Nachos",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Convert up to 3 health into attack.",
+"image": "Nachos_2x.png"
+},
+"Peg Leg": {
+"key": "PegLeg",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Set trophy goal to 12 and summon the achievement hunter's bane!",
+"image": "PegLeg_2x.png"
+},
+"Plumb": {
+"key": "Plumb",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +2 health.",
+"image": "Plumb_2x.png"
+},
+"Pumpkin": {
+"key": "Pumpkin",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +2 attack on odd turns and +2 health on even turns.",
+"image": "Pumpkin_2x.png"
+},
+"Seed Pile": {
+"key": "SeedPile",
+"tier": 1,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +1 health.",
+"image": "SeedPile_2x.png"
+},
+"Strawberry": {
+"key": "Strawberry",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Give the back-most friend +1 attack and +1 health.",
+"image": "Strawberry_2x.png"
+},
+"Unagi": {
+"key": "Unagi",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Deal 2 damage to a random enemy.",
+"image": "Unagi_2x.png"
+},
+"Walnut": {
+"key": "Walnut",
+"tier": 1,
+"cost": 3,
+"rollable": true,
+"ability": "Block 2 damage, once.",
+"image": "Walnut_2x.png"
+},
+"Antarctic Krill": {
+"key": "AntarcticKrill",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Make a random enemy Toasty , once.",
+"image": "AntarcticKrill_2x.png"
+},
+"Bok Choy": {
+"key": "BokChoy",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +3 health when this would faint, once.",
+"image": "BokChoy_2x.png"
+},
+"Broccoli": {
+"key": "Broccoli",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +3 health and remove 1 attack.",
+"image": "Broccoli_2x.png"
+},
+"Canned Frozen": {
+"key": "CannedFrozen",
+"tier": 2,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Cold without triggering abilities.",
+"image": "CannedFrozen_2x.png"
+},
+"Canned Ink": {
+"key": "CannedInk",
+"tier": 2,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Inked without triggering abilities.",
+"image": "CannedInk_2x.png"
+},
+"Canned Weak": {
+"key": "CannedWeak",
+"tier": 2,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Weak without triggering abilities.",
+"image": "CannedWeak_2x.png"
+},
+"Caramel": {
+"key": "Caramel",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Combine friendly Caramels to deal 3 damage each to the most healthy enemy, once.",
+"image": "Caramel_2x.png"
+},
+"Cherries": {
+"key": "Cherries",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Gain 2 trumpets and remove perk.",
+"image": "Cherries_2x.png"
+},
+"Chocolate Cake": {
+"key": "ChocolateCake",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +3 experience and faint.",
+"image": "ChocolateCake_2x.png"
+},
+"Churros": {
+"key": "Churros",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Activate ability before other pets with the same trigger.",
+"image": "Churros_2x.png"
+},
+"Cloudberries": {
+"key": "Cloudberries",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +1 attack and +1 health. Triple on every third Cloudberry.",
+"image": "Cloudberries_2x.png"
+},
+"Cod Roe": {
+"key": "CodRoe",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Summon one 2/3 Fish.",
+"image": "CodRoe_2x.png"
+},
+"Dead Bread": {
+"key": "DeadBread",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Summon ANY one tier 1 <b>Faint</b> pet.",
+"image": "DeadBread_2x.png"
+},
+"Eucalyptus": {
+"key": "Eucalyptus",
+"tier": 2,
+"cost": 3,
+"rollable": false,
+"ability": "Block 4 enemy damage, once.",
+"image": "Eucalyptus_2x.png"
+},
+"Fairy Dust": {
+"key": "FairyDust",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Jump to the front and gain +2 mana, once.",
+"image": "FairyDust_2x.png"
+},
+"Fried Shrimp": {
+"key": "FriedShrimp",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +3 attack and remove 1 health.",
+"image": "FriedShrimp_2x.png"
+},
+"Kiwi": {
+"key": "Kiwi",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Give the back-most friendly Strawberry pet +1 attack.",
+"image": "Kiwi_2x_0.png"
+},
+"Lemur Gift1": {
+"key": "LemurGift1",
+"tier": 2,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 1 Lemur toy.",
+"image": "LemurGift1_2x.png"
+},
+"Lemur Gift2": {
+"key": "LemurGift2",
+"tier": 2,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 2 Lemur toy.",
+"image": "LemurGift2_2x.png"
+},
+"Lemur Gift3": {
+"key": "LemurGift3",
+"tier": 2,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 3 Lemur toy.",
+"image": "LemurGift3_2x.png"
+},
+"Lime": {
+"key": "Lime",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Takes 1 less damage.",
+"image": "Lime_2x.png"
+},
+"Meat Bone": {
+"key": "MeatBone",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Attack with +3 damage.",
+"image": "MeatBone_2x.png"
+},
+"Muffin": {
+"key": "Muffin",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +3 attack and +3 health until next turn.",
+"image": "Muffin_2x.png"
+},
+"Pill": {
+"key": "Pill",
+"tier": 2,
+"cost": 1,
+"rollable": true,
+"ability": "Make one pet faint. Always on sale!",
+"image": "Pill_2x.png"
+},
+"Radish": {
+"key": "Radish",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Gain ANY useful perk from the pet's tier.",
+"image": "Radish_2x.png"
+},
+"Rice Ball": {
+"key": "RiceBall",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Sell for +2 gold.",
+"image": "RiceBall_2x.png"
+},
+"Sudduth Tomato": {
+"key": "SudduthTomato",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "If still standing, gain permanent +1 health, once.",
+"image": "SudduthTomato_2x.png"
+},
+"Wall Chicken": {
+"key": "WallChicken",
+"tier": 2,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +3 attack and Weak .",
+"image": "WallChicken_2x.png"
+},
+"Avocado": {
+"key": "Avocado",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +3 gold on next turn.",
+"image": "Avocado_2x.png"
+},
+"Birthday Cake": {
+"key": "BirthdayCake",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Increase sell value by 1 gold.",
+"image": "BirthdayCake_2x.png"
+},
+"Blackberry": {
+"key": "Blackberry",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +1 attack and +2 health.",
+"image": "Blackberry_2x.png"
+},
+"Brussels Sprout": {
+"key": "BrusselsSprout",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet the Brussels Sprout perk.",
+"image": "BrusselsSprout_2x.png"
+},
+"Bubble Tea": {
+"key": "BubbleTea",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "",
+"image": "BubbleTea_2x.png"
+},
+"Canned Confused": {
+"key": "CannedConfused",
+"tier": 3,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Confused without triggering abilities.",
+"image": "CannedConfused_2x.png"
+},
+"Canned Silly": {
+"key": "CannedSilly",
+"tier": 3,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Silly without triggering abilities.",
+"image": "CannedSilly_2x.png"
+},
+"Canned Web": {
+"key": "CannedWeb",
+"tier": 3,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Webbed without triggering abilities.",
+"image": "CannedWeb_2x.png"
+},
+"Carrot Parisier": {
+"key": "CarrotParisier",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Reduce damage taken by 3 during start of battle.",
+"image": "CarrotParisier_2x.png"
+},
+"Croissant": {
+"key": "Croissant",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +1 attack.",
+"image": "Croissant_2x.png"
+},
+"Cucumber": {
+"key": "Cucumber",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +1 health.",
+"image": "Cucumber_2x.png"
+},
+"Fig": {
+"key": "Fig",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Deal 4 damage to the lowest health enemy, once.",
+"image": "Fig_2x.png"
+},
+"Garlic": {
+"key": "Garlic",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Takes 2 less damage.",
+"image": "Garlic_2x.png"
+},
+"Geechee Red Pea": {
+"key": "GeecheeRedPea",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +3 health.",
+"image": "GeecheeRedPea_2x.png"
+},
+"Gharial Gift1": {
+"key": "GharialGift1",
+"tier": 3,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 1 Gharial toy.",
+"image": "GharialGift1_2x.png"
+},
+"Gharial Gift2": {
+"key": "GharialGift2",
+"tier": 3,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 2 Gharial toy.",
+"image": "GharialGift2_2x.png"
+},
+"Gharial Gift3": {
+"key": "GharialGift3",
+"tier": 3,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 3 Gharial toy.",
+"image": "GharialGIft3_2x.png"
+},
+"Gingerbread Man": {
+"key": "GingerbreadMan",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +1 experience.",
+"image": "GingerbreadMan_2x.png"
+},
+"Guava": {
+"key": "Guava",
+"tier": 3,
+"cost": 3,
+"rollable": false,
+"ability": "Block 3 damage, and attack for +3 damage, once.",
+"image": "Guava_2x.png"
+},
+"Just Right Porridge": {
+"key": "JustRightPorridge",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +3 to their lowest stat.",
+"image": "JustRightPorridge_2x.png"
+},
+"Lollipop": {
+"key": "Lollipop",
+"tier": 3,
+"cost": 2,
+"rollable": true,
+"ability": "Swap Attack and Health of a pet. Always on sale!",
+"image": "Lollipop_2x.png"
+},
+"Pineapple": {
+"key": "Pineapple",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Ability deals +2 damage, thrice.",
+"image": "Pineapple_2x.png"
+},
+"Rambutan": {
+"key": "Rambutan",
+"tier": 3,
+"cost": 3,
+"rollable": false,
+"ability": "Gain +3 mana.",
+"image": "Rambutan_2x.png"
+},
+"Ravioli": {
+"key": "Ravioli",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Replace perk or ailment on one pet with +2 attack and +2 health.",
+"image": "Ravioli_2x.png"
+},
+"Salad": {
+"key": "Salad",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "",
+"image": "Salad_2x.png"
+},
+"Salad Bowl": {
+"key": "SaladBowl",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Give two random pets +1 attack and +1 health.",
+"image": "SaladBowl_2x.png"
+},
+"Sandwich": {
+"key": "Sandwich",
+"tier": 3,
+"cost": 1,
+"rollable": true,
+"ability": "Balance out attack and health. Always on sale!",
+"image": "Sandwich_2x.png"
+},
+"Sausage": {
+"key": "Sausage",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Gain one free roll.",
+"image": "Sausage_2x.png"
+},
+"Seaweed": {
+"key": "Seaweed",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Transform into a Baby Urchin.",
+"image": "Seaweed_2x.png"
+},
+"Squash": {
+"key": "Squash",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Remove 6 health from target, once.",
+"image": "Squash_2x.png"
+},
+"White Truffle": {
+"key": "WhiteTruffle",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +4 attack and jump-attack the highest attack enemy, once.",
+"image": "WhiteTruffle_2x.png"
+},
+"Youth Water": {
+"key": "YouthWater",
+"tier": 3,
+"cost": 3,
+"rollable": true,
+"ability": "Missing description",
+"image": "YouthWater_2x.png"
+},
+"Ambrosia": {
+"key": "Ambrosia",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Block ailment or 8 damage, once.",
+"image": "Ambrosia_2x.png"
+},
+"Baguette": {
+"key": "Baguette",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Remove the front-most enemy perk, once.",
+"image": "Baguette_2x.png"
+},
+"Banana": {
+"key": "Banana",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Summon one 4/4 Monkey.",
+"image": "Banana_2x.png"
+},
+"Bread": {
+"key": "Bread",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +7 health until next turn.",
+"image": "Bread_2x.png"
+},
+"Canned Ailment2": {
+"key": "CannedAilment2",
+"tier": 4,
+"cost": 1,
+"rollable": true,
+"ability": "Choose one tier 4-6 ailment to stock. Always on sale!",
+"image": "CannedAilment2_2x.png"
+},
+"Canned Bloated": {
+"key": "CannedBloated",
+"tier": 4,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Bloated without triggering abilities.",
+"image": "CannedBloated_2x.png"
+},
+"Canned Burn": {
+"key": "CannedBurn",
+"tier": 4,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Crisp without triggering abilities.",
+"image": "CannedBurn_2x.png"
+},
+"Canned Food": {
+"key": "CannedFood",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Give all current and future shop pets +1 attack and +1 health.",
+"image": "CannedFood_2x.png"
+},
+"Canned Tasty": {
+"key": "CannedTasty",
+"tier": 4,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Tasty without triggering abilities.",
+"image": "CannedTasty_2x.png"
+},
+"Cauliflower": {
+"key": "Cauliflower",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "If still standing, gain permanent +1 attack and +1 health, once.",
+"image": "Cauliflower_2x.png"
+},
+"Cheese": {
+"key": "Cheese",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Attack with at least 15 attack, once.",
+"image": "Cheese_2x.png"
+},
+"Chickpea": {
+"key": "Chickpea",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "",
+"image": "Chickpea_2x.png"
+},
+"Doughnut": {
+"key": "Doughnut",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Prioritize this for friendly random abilities.",
+"image": "Doughnut_2x.png"
+},
+"Drink Me Liquid": {
+"key": "DrinkMeLiquid",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +3 health. Also convert 2 attack into health.",
+"image": "DrinkMeLiquid_2x.png"
+},
+"Eat Me Cake": {
+"key": "EatMeCake",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +3 attack. Also convert 2 health into attack.",
+"image": "EatMeCake_2x.png"
+},
+"Fortune Cookie": {
+"key": "FortuneCookie",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Attack has 50% chance to deal double damage.",
+"image": "FortuneCookie_2x.png"
+},
+"Grapes": {
+"key": "Grapes",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +1 gold.",
+"image": "Grapes_2x.png"
+},
+"Maple Syrup": {
+"key": "MapleSyrup",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Attack for 50% damage and block 50% damage, thrice.",
+"image": "MapleSyrup_2x.png"
+},
+"Mild Chili": {
+"key": "MildChili",
+"tier": 4,
+"cost": 3,
+"rollable": false,
+"ability": "Attack second enemy for 4 damage.",
+"image": "MildChili_2x.png"
+},
+"Onion": {
+"key": "Onion",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Move to the back, once.",
+"image": "Onion_2x.png"
+},
+"Oyster Mushroom": {
+"key": "OysterMushroom",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Set attack and health to at least 9, once.",
+"image": "OysterMushroom_2x.png"
+},
+"Pear": {
+"key": "Pear",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +2 attack and +2 health.",
+"image": "Pear_2x.png"
+},
+"Pie": {
+"key": "Pie",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +4 attack and +3 health.",
+"image": "Pie_2x.png"
+},
+"Potato": {
+"key": "Potato",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Block 10 damage from abilities and perks, twice.",
+"image": "Potato_2x.png"
+},
+"Puppy Gift1": {
+"key": "PuppyGift1",
+"tier": 4,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 1 Puppy toy.",
+"image": "PuppyGift1_2x.png"
+},
+"Puppy Gift2": {
+"key": "PuppyGift2",
+"tier": 4,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 2 Puppy toy.",
+"image": "PuppyGift2_2x.png"
+},
+"Puppy Gift3": {
+"key": "PuppyGift3",
+"tier": 4,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 3 Puppy toy.",
+"image": "PuppyGift3_2x.png"
+},
+"Salt": {
+"key": "Salt",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Attack for double damage, once.",
+"image": "Salt_2x.png"
+},
+"Soup": {
+"key": "Soup",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +1 attack and +1 health. Triple if you have 1 life left.",
+"image": "Soup_2x.png"
+},
+"Vanilla Bean": {
+"key": "VanillaBean",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Summon a 3/3 Ant",
+"image": "VanillaBean_2x.png"
+},
+"Waffle": {
+"key": "Waffle",
+"tier": 4,
+"cost": 3,
+"rollable": true,
+"ability": "Activate buy ability or give +3 health.",
+"image": "Waffle_2x.png"
+},
+"Water Melon": {
+"key": "WaterMelon",
+"tier": 4,
+"cost": 3,
+"rollable": false,
+"ability": "Block 10 damage, once.",
+"image": "WaterMelon_2x.png"
+},
+"Canned Deaf": {
+"key": "CannedDeaf",
+"tier": 5,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Dazed without triggering abilities.",
+"image": "CannedDeaf_2x.png"
+},
+"Canned Drowsy": {
+"key": "CannedDrowsy",
+"tier": 5,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Sleepy without triggering abilities.",
+"image": "CannedDrowsy_2x.png"
+},
+"Carrot": {
+"key": "Carrot",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +1 attack and +1 health.",
+"image": "Carrot_2x.png"
+},
+"Chili": {
+"key": "Chili",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Attack second enemy for 5 damage.",
+"image": "Chili_2x.png"
+},
+"Chocolate": {
+"key": "Chocolate",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +1 experience.",
+"image": "Chocolate_2x.png"
+},
+"Chocolate2": {
+"key": "Chocolate2",
+"tier": 5,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +2 experience.",
+"image": "Chocolate2_2x.png"
+},
+"Chocolate3": {
+"key": "Chocolate3",
+"tier": 5,
+"cost": 3,
+"rollable": false,
+"ability": "Give one pet +3 experience.",
+"image": "Chocolate3_2x.png"
+},
+"Cocoa Bean": {
+"key": "CocoaBean",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Transform into a random summon pet.",
+"image": "CocoaBean_2x.png"
+},
+"Cotton Candy": {
+"key": "CottonCandy",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +3 attack and +2 health.",
+"image": "CottonCandy_2x.png"
+},
+"Durian": {
+"key": "Durian",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Reduce the most healthy enemy by 33% health, once.",
+"image": "Durian_2x.png"
+},
+"Easter Egg": {
+"key": "EasterEgg",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Summon one 3/3 Bunny that attacks for double damage.",
+"image": "EasterEgg_2x.png"
+},
+"Egg Plant": {
+"key": "EggPlant",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Push opposite enemy 1 space forward.",
+"image": "EggPlant_2x.png"
+},
+"Flodeboller": {
+"key": "Flodeboller",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Replace each shop item with something from 1 tier higher than it.",
+"image": "Flodeboller_2x.png"
+},
+"Honeydew Melon": {
+"key": "HoneydewMelon",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Block 10 damage, and attack for +5 damage, once.",
+"image": "HoneydewMelon_2x.png"
+},
+"Kiwano": {
+"key": "Kiwano",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Ability deals +8 damage, once.",
+"image": "Kiwano_2x.png"
+},
+"Lasagne": {
+"key": "Lasagne",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +2 attack and +3 health.",
+"image": "Lasagne_2x.png"
+},
+"Lemon": {
+"key": "Lemon",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Block 7 damage, twice.",
+"image": "Lemon_2x.png"
+},
+"Love Potion": {
+"key": "LovePotion",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Summon one 5/5 pet like this.",
+"image": "LovePotion_2x.png"
+},
+"Magic Beans": {
+"key": "MagicBeans",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Gain the Golden Egg perk and increase sell value by 4 gold.",
+"image": "MagicBeans_2x.png"
+},
+"Mana Potion2": {
+"key": "ManaPotion2",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +7 mana.",
+"image": "ManaPotion2_2x.png"
+},
+"Oblonot": {
+"key": "Oblonot",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Gain 50% health. Once.",
+"image": "Oblonot_2x.png"
+},
+"Pepper": {
+"key": "Pepper",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Health does not go under 1. Removed after taking damage.",
+"image": "Pepper_2x.png"
+},
+"Skewer": {
+"key": "Skewer",
+"tier": 5,
+"cost": 3,
+"rollable": false,
+"ability": "Attack second and third enemy for 3 damage.",
+"image": "Skewer_2x.png"
+},
+"Stew": {
+"key": "Stew",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Give three random pets +2 health.",
+"image": "Stew_2x.png"
+},
+"Sting Ray Gift1": {
+"key": "StingRayGift1",
+"tier": 5,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 1 Sting Ray toy.",
+"image": "StingRayGift1_2x.png"
+},
+"Sting Ray Gift2": {
+"key": "StingRayGift2",
+"tier": 5,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 2 Sting Ray toy.",
+"image": "StingRayGift2_2x.png"
+},
+"Sting Ray Gift3": {
+"key": "StingRayGift3",
+"tier": 5,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 3 Sting Ray toy.",
+"image": "StingRayGift3_2x.png"
+},
+"Strawberry Jar": {
+"key": "StrawberryJar",
+"tier": 5,
+"cost": 1,
+"rollable": true,
+"ability": "Give one pet Strawberry . Always on sale!",
+"image": "StrawberryJar_2x.png"
+},
+"Sushi": {
+"key": "Sushi",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Give three random pets +1 attack and +1 health.",
+"image": "Sushi_2x.png"
+},
+"Taco": {
+"key": "Taco",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Give three random pets +2 attack.",
+"image": "Taco_2x.png"
+},
+"Tofu": {
+"key": "Tofu",
+"tier": 5,
+"cost": 3,
+"rollable": true,
+"ability": "Stock one 2-gold copy of the last non-Tofu food bought this turn.",
+"image": "Tofu_2x.png"
+},
+"Canned Acid": {
+"key": "CannedAcid",
+"tier": 6,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Icky without triggering abilities.",
+"image": "CannedAcid_2x.png"
+},
+"Canned Curse": {
+"key": "CannedCurse",
+"tier": 6,
+"cost": 3,
+"rollable": false,
+"ability": "Make one pet Cursed without triggering abilities.",
+"image": "CannedCurse_2x.png"
+},
+"Celery": {
+"key": "Celery",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +6 health.",
+"image": "Celery_2x.png"
+},
+"Chicken Leg": {
+"key": "ChickenLeg",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Give one pet +3 attack and +3 health.",
+"image": "ChickenLeg_2x.png"
+},
+"Coffee Bean": {
+"key": "CoffeeBean",
+"tier": 6,
+"cost": 3,
+"rollable": false,
+"ability": "Activate one pet's ability.",
+"image": "CoffeeBean_2x.png"
+},
+"Cornucopia": {
+"key": "Cornucopia",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Choose one free tier 6 food to stock from ALL packs.",
+"image": "Cornucopia_2x.png"
+},
+"Date": {
+"key": "Date",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Deal 1 damage to a random enemy",
+"image": "Date_2x.png"
+},
+"Hot Dog": {
+"key": "HotDog",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Give two random pets +4 attack.",
+"image": "HotDog_2x.png"
+},
+"Immortal Peach": {
+"key": "ImmortalPeach",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "",
+"image": "ImmortalPeach_2x.png"
+},
+"Kompeito": {
+"key": "Kompeito",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Transform one pet into another from one higher tier.",
+"image": "Kompeito_2x.png"
+},
+"Melon": {
+"key": "Melon",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Block 20 damage, once.",
+"image": "Melon_2x.png"
+},
+"Mongoose Gift1": {
+"key": "MongooseGift1",
+"tier": 6,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 1 Mongoose toy.",
+"image": "MongooseGift1_2x.png"
+},
+"Mongoose Gift2": {
+"key": "MongooseGift2",
+"tier": 6,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 2 Mongoose toy.",
+"image": "MongooseGift2_2x.png"
+},
+"Mongoose Gift3": {
+"key": "MongooseGift3",
+"tier": 6,
+"cost": 3,
+"rollable": false,
+"ability": "Choose one level 3 Mongoose toy.",
+"image": "MongooseGift3_2x.png"
+},
+"Mushroom": {
+"key": "Mushroom",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Come back as a 1/1.",
+"image": "Mushroom_2x.png"
+},
+"Orange": {
+"key": "Orange",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Give two random pets +4 health.",
+"image": "Orange_2x.png"
+},
+"Pancakes": {
+"key": "Pancakes",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Give friends +2 attack and +2 health.",
+"image": "Pancakes_2x.png"
+},
+"Pita Bread": {
+"key": "PitaBread",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +15 health, once.",
+"image": "PitaBread_2x.png"
+},
+"Pizza": {
+"key": "Pizza",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Give two random pets +2 attack and +2 health.",
+"image": "Pizza_2x.png"
+},
+"Popcorn": {
+"key": "Popcorn",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Summon one random pet from the same tier.",
+"image": "Popcorn_2x.png"
+},
+"Pretzel": {
+"key": "Pretzel",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "",
+"image": "Pretzel_2x.png"
+},
+"Rainbow Jelly": {
+"key": "RainbowJelly",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "",
+"image": "RainbowJelly_2x.png"
+},
+"Sardinian Currant": {
+"key": "SardinianCurrant",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Gain +2 gold.",
+"image": "SardinianCurrant_2x.png"
+},
+"Soft Ice": {
+"key": "SoftIce",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Give all pets +1 attack.",
+"image": "SoftIce_2x.png"
+},
+"Starfruit": {
+"key": "Starfruit",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Choose one tier 5-6 perk food to stock for free from ANY pack.",
+"image": "Starfruit_2x.png"
+},
+"Steak": {
+"key": "Steak",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Attack with +20 damage, once.",
+"image": "Steak_2x.png"
+},
+"Tomato": {
+"key": "Tomato",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Deal 10 damage to the last enemy, once.",
+"image": "Tomato_2x.png"
+},
+"White Okra": {
+"key": "WhiteOkra",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Block 10 damage twice or ailment once.",
+"image": "WhiteOkra_2x.png"
+},
+"Yggdrasil Fruit": {
+"key": "YggdrasilFruit",
+"tier": 6,
+"cost": 3,
+"rollable": true,
+"ability": "Summon two 5/5 Nordic Goats.",
+"image": "YggdrasilFruit_2x.png"
+},
+"Coconut": {
+"key": "Coconut",
+"tier": 7,
+"cost": 3,
+"rollable": false,
+"ability": "Block damage, once.",
+"image": "Coconut_2x.png"
+},
+"Peanut": {
+"key": "Peanut",
+"tier": 7,
+"cost": 3,
+"rollable": false,
+"ability": "Knock out any pet attacked and hurt by this.",
+"image": "Peanut_2x.png"
+},
+"Peanut Butter": {
+"key": "PeanutButter",
+"tier": 7,
+"cost": 3,
+"rollable": false,
+"ability": "Knock out any pet attacked and hurt by this, once.",
+"image": "PeanutButter_2x.png"
+}
+}

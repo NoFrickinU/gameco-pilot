@@ -1,0 +1,24 @@
+{
+  "id": "gameco-pilot",
+  "name": "GameCo-Pilot",
+  "version": "1.0.0",
+  "description": "Local Ollama game coach with a transparent overlay over your game.",
+  "entry": "webui.py",
+  "path": "/",
+  "startupTimeout": 60,
+  "syncRequirements": true,
+  "ollama": {
+    "env": {}
+  },
+  "requires": [
+    "Ollama",
+    "OBS (for screen-reading games)"
+  ],
+  "publishExclude": [
+    "state/"
+  ],
+  "keep": [
+    "config.yaml",
+    "state"
+  ]
+}

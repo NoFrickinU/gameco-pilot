@@ -1,0 +1,22 @@
+{
+  "_note": "Pack rosters (wiki.gg, edited May 2026). Names must match pets.json/foods.json; 'food_aliases' maps in-game/wiki names to game-file names. Add other packs in the same shape.",
+  "turtle": {
+    "pets": {
+      "1": ["Duck", "Beaver", "Pigeon", "Otter", "Pig", "Ant", "Mosquito", "Fish", "Cricket", "Horse"],
+      "2": ["Snail", "Crab", "Swan", "Rat", "Hedgehog", "Peacock", "Flamingo", "Worm", "Kangaroo", "Spider"],
+      "3": ["Dodo", "Badger", "Dolphin", "Giraffe", "Elephant", "Camel", "Rabbit", "Ox", "Dog", "Sheep"],
+      "4": ["Skunk", "Hippo", "Bison", "Blowfish", "Turtle", "Squirrel", "Penguin", "Deer", "Whale", "Parrot"],
+      "5": ["Scorpion", "Crocodile", "Rhino", "Monkey", "Armadillo", "Cow", "Seal", "Rooster", "Shark", "Turkey"],
+      "6": ["Leopard", "Boar", "Tiger", "Wolverine", "Gorilla", "Dragon", "Mammoth", "Cat", "Snake", "Fly"]
+    },
+    "foods": {
+      "1": ["Honey", "Apple"],
+      "2": ["Muffin", "Meat Bone", "Pill"],
+      "3": ["Birthday Cake", "Salad Bowl", "Garlic"],
+      "4": ["Pear", "Canned Food", "Bread"],
+      "5": ["Sushi", "Chocolate", "Chili"],
+      "6": ["Pizza", "Mushroom", "Melon", "Steak"]
+    },
+    "food_aliases": {"Cupcake": "Muffin", "Sleeping Pill": "Pill", "Cake": "Birthday Cake"}
+  }
+}

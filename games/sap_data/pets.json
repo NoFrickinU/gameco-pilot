@@ -1,0 +1,8668 @@
+{
+"African Wild Dog": {
+"key": "AfricanWildDog",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Jump attack the second enemy for 3 damage.",
+"Jump attack the second enemy for 6 damage.",
+"Jump attack the second enemy for 9 damage."
+],
+"image": "AfricanWildDog_2x.png"
+},
+"Alchemedes": {
+"key": "AlchemistBug",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give the nearest friend ahead +1 mana.",
+"Give the nearest friend ahead +2 mana.",
+"Give the nearest friend ahead +3 mana."
+],
+"image": "AlchemistBug_2x.png"
+},
+"Ant": {
+"key": "Ant",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give one random friend +1 attack and +1 health.",
+"Give one random friend +2 attack and +2 health.",
+"Give one random friend +3 attack and +3 health."
+],
+"image": "Ant_2x_0.png"
+},
+"Duckling": {
+"key": "BabyDuck",
+"tier": 1,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Give left-most shop pet +2 health.",
+"Give left-most shop pet +4 health.",
+"Give left-most shop pet +6 health."
+],
+"image": "BabyDuck_2x_0.png"
+},
+"Young Phoenix": {
+"key": "BabyPhoenix",
+"tier": 1,
+"attack": 6,
+"health": 6,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "BabyPhoenix_2x.png"
+},
+"Bad Ant": {
+"key": "BadAnt",
+"tier": 1,
+"attack": 4,
+"health": 5,
+"rollable": false,
+"trigger": "Summoned",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Bad Dolphin": {
+"key": "BadDolphin",
+"tier": 1,
+"attack": 4,
+"health": 5,
+"rollable": false,
+"trigger": "Start of battle",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Bad Gorilla": {
+"key": "BadGorilla",
+"tier": 1,
+"attack": 4,
+"health": 5,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Bad Rat": {
+"key": "BadRat",
+"tier": 1,
+"attack": 2,
+"health": 20,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Bad Seahorse": {
+"key": "BadSeahorse",
+"tier": 1,
+"attack": 4,
+"health": 10,
+"rollable": false,
+"trigger": "Before attack",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Bad Sheep": {
+"key": "BadSheep",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": false,
+"trigger": "Start of battle",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Baku": {
+"key": "Baku",
+"tier": 1,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Replace random ailments with +1 health on two friends.",
+"Replace random ailments with +2 health on two friends.",
+"Replace random ailments with +3 health on two friends."
+],
+"image": "Baku_2x.png"
+},
+"Barghest": {
+"key": "Barghest",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Make the last perk-less enemy Spooked .",
+"Make the two last perk-less enemies Spooked .",
+"Make the three last perk-less enemies Spooked ."
+],
+"image": "Barghest_2x.png"
+},
+"Beaver": {
+"key": "Beaver",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Give two random friends +1 attack.",
+"Give two random friends +2 attack.",
+"Give two random friends +3 attack."
+],
+"image": "Beaver_2x_0.png"
+},
+"Bee": {
+"key": "Bee",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "Bee_2x_0.png"
+},
+"Beetle": {
+"key": "Beetle",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain the Walnut perk.",
+"Gain the Walnut perk with double effect.",
+"Gain the Walnut perk with triple effect."
+],
+"image": "Beetle_2x_0.png"
+},
+"Bluebird": {
+"key": "Bluebird",
+"tier": 1,
+"attack": 2,
+"health": 1,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give one random friend +1 attack.",
+"Give one random friend +2 attack.",
+"Give one random friend +3 attack."
+],
+"image": "BlueBird_2x_0.png"
+},
+"Bombus Dahlbomii": {
+"key": "BombusDahlbomii",
+"tier": 1,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Deal 1 damage to the first enemy.",
+"Deal 2 damage to the first enemy.",
+"Deal 3 damage to the first enemy."
+],
+"image": "BombusDahlbomii_2x.png"
+},
+"Budgie": {
+"key": "Budgie",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain the Popcorn perk and +1 health.",
+"Gain the Popcorn perk and +2 health.",
+"Gain the Popcorn perk and +3 health."
+],
+"image": "Budgie_2x.png"
+},
+"Bulldog": {
+"key": "Bulldog",
+"tier": 1,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Gain +2 attack.",
+"Gain +4 attack.",
+"Gain +6 attack."
+],
+"image": "Bulldog_2x.png"
+},
+"Bunyip": {
+"key": "Bunyip",
+"tier": 1,
+"attack": 3,
+"health": 1,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +1 health for each roll (max 2).",
+"Gain +2 health for each roll (max 2).",
+"Gain +3 health for each roll (max 2)."
+],
+"image": "Bunyip_2x.png"
+},
+"Bus": {
+"key": "Bus",
+"tier": 1,
+"attack": 5,
+"health": 3,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "Bus_2x_0.png"
+},
+"Chick": {
+"key": "Chick",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "Chick_2x_0.png"
+},
+"Chihuahua": {
+"key": "Chihuahua",
+"tier": 1,
+"attack": 4,
+"health": 1,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Push the most healthy enemy one space forward.",
+"Push the most healthy enemy two spaces forward.",
+"Push the most healthy enemy three spaces forward."
+],
+"image": "Chihuahua_2x.png"
+},
+"Goat": {
+"key": "Goat",
+"tier": 5,
+"attack": 4,
+"health": 6,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Gain +1 gold.",
+"Gain +2 gold.",
+"Gain +3 gold."
+],
+"image": "Goat_2x_0.png"
+},
+"Lion": {
+"key": "Lion",
+"tier": 6,
+"attack": 7,
+"health": 7,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +50% attack and health.",
+"Gain +100% attack and health.",
+"Gain +150% attack and health."
+],
+"image": "Lion_2x_0.png"
+},
+"Snake": {
+"key": "Snake",
+"tier": 6,
+"attack": 8,
+"health": 3,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Deal 5 damage to one random enemy.",
+"Deal 10 damage to one random enemy.",
+"Deal 15 damage to one random enemy."
+],
+"image": "Snake_2x_0.png"
+},
+"Chinchilla": {
+"key": "Chinchilla",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Summon one 2/2 level 1 Loyal Chinchilla.",
+"Summon one 4/4 level 2 Loyal Chinchilla.",
+"Summon one 6/6 level 3 Loyal Chinchilla."
+],
+"image": "Chinchilla_2x_0.png"
+},
+"Loyal Chinchilla": {
+"key": "ChinchillaToken",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "ChinchillaToken_2x_0.png"
+},
+"Chipmunk": {
+"key": "Chipmunk",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Stock one free copy of this pet's food perk.",
+"Stock two free copies of this pet's food perk.",
+"Stock three free copies of this pet's food perk."
+],
+"image": "Chipmunk_2x.png"
+},
+"Cockroach": {
+"key": "Cockroach",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 1/1 Cockroach and give it +1 experience.",
+"Summon one 1/1 Cockroach and give it +2 experience.",
+"Summon one 1/1 Cockroach and give it +3 experience."
+],
+"image": "Cockroach_2x_0.png"
+},
+"Cooked Roach": {
+"key": "CockroachToken",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"Does not provide shop rewards on level-up.",
+"Does not provide shop rewards on level-up.",
+"Does not provide shop rewards on level-up."
+],
+"image": "CockroachToken_2x.png"
+},
+"Cone Snail": {
+"key": "ConeSnail",
+"tier": 1,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give the nearest friend behind +2 health.",
+"Give the nearest friend behind +4 health.",
+"Give the nearest friend behind +6 health."
+],
+"image": "ConeSnail_2x.png"
+},
+"Cricket": {
+"key": "Cricket",
+"tier": 1,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 1/1 Cricket.",
+"Summon one 2/2 Cricket.",
+"Summon one 3/3 Cricket."
+],
+"image": "Cricket_2x_0.png"
+},
+"Zombie Cricket": {
+"key": "CricketToken",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "CricketToken_2x_0.png"
+},
+"Great One": {
+"key": "Cthulu",
+"tier": 1,
+"attack": 7,
+"health": 13,
+"rollable": false,
+"trigger": "Summoned",
+"abilities": [
+"Deal 5 damage to ALL other pets.",
+"Deal 10 damage to ALL other pets.",
+"Deal 15 damage to ALL other pets."
+],
+"image": "Cthulu_2x.png"
+},
+"Cuckoo Chick": {
+"key": "CuckooBaby",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"Attack and health can't go over 1.",
+"Attack and health can't go over 1.",
+"Attack and health can't go over 1."
+],
+"image": "CuckooBaby_2x.png"
+},
+"Cuddle Toad": {
+"key": "CuddleToad",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Choose one witch toy that breaks after 2 turns.",
+"Choose one witch toy that breaks after 4 turns.",
+"Choose one witch toy that breaks after 6 turns."
+],
+"image": "CuddleToad_2x.png"
+},
+"Daycrawler": {
+"key": "DayCrawler",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "Daycrawler_2x.png"
+},
+"Duck": {
+"key": "Duck",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Give shop pets +1 health.",
+"Give shop pets +2 health.",
+"Give shop pets +3 health."
+],
+"image": "Duck_2x_0.png"
+},
+"Sneaky Egg": {
+"key": "EggLadCovered",
+"tier": 1,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Faint and summon one 4/2 Cracked Egg.",
+"Faint and summon one 8/4 Cracked Egg.",
+"Faint and summon one 12/6 Cracked Egg."
+],
+"image": "EggLadCovered_2x.png"
+},
+"Cracked Egg": {
+"key": "EggLadCracked",
+"tier": 1,
+"attack": 4,
+"health": 2,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "EggLadCracked_2x.png"
+},
+"Ethiopian Wolf": {
+"key": "EthiopianWolf",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Remove 1 attack from the first enemy.",
+"Remove 1 attack from the first two enemies.",
+"Remove 1 attack from the first three enemies."
+],
+"image": "EthiopianWolf_2x.png"
+},
+"Fan Mussel": {
+"key": "FanMussel",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Takes 1 less damage.",
+"Takes 2 less damage.",
+"Takes 3 less damage."
+],
+"image": "FanMussel_2x.png"
+},
+"Farmer Mouse": {
+"key": "FarmerMouse",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Feed one Corncob to the nearest friend behind.",
+"Feed one Corncob to the nearest two friends behind.",
+"Feed one Corncob to the nearest three friends behind."
+],
+"image": "FarmerMouse_2x.png"
+},
+"Ferret": {
+"key": "Ferret",
+"tier": 1,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Choose one level 1 Ferret toy.",
+"Choose one level 2 Ferret toy.",
+"Choose one level 3 Ferret toy."
+],
+"image": "Ferret_2x.png"
+},
+"Fire Pup": {
+"key": "FirePup",
+"tier": 1,
+"attack": 8,
+"health": 8,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "FirePup_2x.png"
+},
+"Firefly": {
+"key": "Firefly",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Deal 1 damage to ALL pets within one space.",
+"Deal 1 damage to ALL pets within two spaces.",
+"Deal 1 damage to ALL pets within three spaces."
+],
+"image": "Firefly_2x.png"
+},
+"Fish": {
+"key": "Fish",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Level-up",
+"abilities": [
+"Give two friends +1 attack and +1 health.",
+"Give two friends +2 attack and +2 health.",
+"No ability."
+],
+"image": "Fish_2x_0.png"
+},
+"Zombie Fly": {
+"key": "FlyToken",
+"tier": 1,
+"attack": 4,
+"health": 4,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "FlyToken_2x_0.png"
+},
+"Frilled Dragon": {
+"key": "FrilledDragon",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +1 attack and +1 health per {0} friend.",
+"Gain +2 attack and +2 health per {0} friend.",
+"Gain +3 attack and +3 health per {0} friend."
+],
+"image": "FrilledDragon_2x_0.png"
+},
+"Frog": {
+"key": "Frog",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"If both adjacent friends are tier 2 or lower, swap their stats.",
+"If both adjacent friends are tier 4 or lower, swap their stats.",
+"If both adjacent friends are tier 6 or lower, swap their stats."
+],
+"image": "Frog_2x_0.png"
+},
+"Gecko": {
+"key": "Gecko",
+"tier": 1,
+"attack": 3,
+"health": 1,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +2 health.",
+"Gain +4 health.",
+"Gain +6 health."
+],
+"image": "Gecko_2x.png"
+},
+"Giant Eyes Dog": {
+"key": "GiantEyesDog",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "GiantEyesDog_2x.png"
+},
+"Gibbon": {
+"key": "Gibbon",
+"tier": 1,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "Shop tier upgraded",
+"abilities": [
+"Give the two nearest pets behind +1 health.",
+"Give the two nearest pets behind +2 health.",
+"Give the two nearest pets behind +3 health."
+],
+"image": "Gibbon_2x.png"
+},
+"Golden Retriever": {
+"key": "GoldenRetriever",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"Always there for his friends!",
+"Always there for his friends!",
+"Always there for his friends!"
+],
+"image": "GoldenRetriever_0.png"
+},
+"Good Dog": {
+"key": "GoodDog",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "Start of battle",
+"abilities": [
+"Give friends plenty of useful perks!",
+"Give friends lots of useful perks!",
+"Give friends silly amounts of useful perks!"
+],
+"image": "GoodDog_2x.png"
+},
+"Goose": {
+"key": "Goose",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Remove 1 attack from the first enemy.",
+"Remove 2 attack from the first enemy.",
+"Remove 3 attack from the first enemy."
+],
+"image": "Goose_2x.png"
+},
+"Groundhog": {
+"key": "Groundhog",
+"tier": 1,
+"attack": 2,
+"health": 1,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Gain +1 trumpet.",
+"Gain +2 trumpets.",
+"Gain +3 trumpets."
+],
+"image": "Groundhog_2x.png"
+},
+"Hermit Crab": {
+"key": "HermitCrab",
+"tier": 1,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"If current perk is tier 2 or lower, copy it to the Golden Retriever when summoned.",
+"If current perk is tier 4 or lower, copy it to the Golden Retriever when summoned.",
+"If current perk is tier 6 or lower, copy it to the Golden Retriever when summoned."
+],
+"image": "HermitCrab_2x.png"
+},
+"Horse": {
+"key": "Horse",
+"tier": 1,
+"attack": 2,
+"health": 1,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Give it +1 attack until next turn.",
+"Give it +2 attack until next turn.",
+"Give it +3 attack until next turn."
+],
+"image": "Horse_2x_0.png"
+},
+"Hummingbird": {
+"key": "Hummingbird",
+"tier": 1,
+"attack": 3,
+"health": 1,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give Strawberry perk to the nearest friend behind.",
+"Give Strawberry perk to the two nearest friends behind.",
+"Give Strawberry perk to the three nearest friends behind."
+],
+"image": "Hummingbird_2x_0.png"
+},
+"Hydra Head": {
+"key": "HydraHead",
+"tier": 1,
+"attack": 5,
+"health": 5,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "HydraHead_2x.png"
+},
+"Ili Pika": {
+"key": "IliPika",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Transformed",
+"abilities": [
+"Give it +1 to its highest stat until next turn.",
+"Give it +2 to its highest stat until next turn.",
+"Give it +3 to its highest stat until next turn."
+],
+"image": "IliPika_2x.png"
+},
+"Iriomote Cat": {
+"key": "IriomoteCat",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Before battle",
+"abilities": [
+"Transform into ANY useful level 1 pet from tier 1.",
+"Transform into ANY useful level 1 pet from tier 2.",
+"Transform into ANY useful level 1 pet from tier 3."
+],
+"image": "IriomoteCat_2x.png"
+},
+"Kiwi": {
+"key": "Kiwi",
+"tier": 1,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Composite",
+"abilities": [
+"Give the back-most friendly Strawberry pet +1 attack.",
+"Give the back-most friendly Strawberry pet +2 attack.",
+"Give the back-most friendly Strawberry pet +3 attack."
+],
+"image": "Kiwi_2x_0.png"
+},
+"Ladybug": {
+"key": "Ladybug",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Gain perk",
+"abilities": [
+"Gain +2 attack until next turn.",
+"Gain +4 attack until next turn.",
+"Gain +6 attack until next turn."
+],
+"image": "LadyBug_2x_0.png"
+},
+"???": {
+"key": "Leafling",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give +1 attack and Spooked until next turn to the nearest friend ahead.",
+"Give +2 attack and Spooked until next turn to the nearest friend ahead.",
+"Give +3 attack and Spooked until next turn to the nearest friend ahead."
+],
+"image": "Leafling_2x.png"
+},
+"Lemming": {
+"key": "Lemming",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Gain +1 gold next turn.",
+"Gain +2 gold next turn.",
+"Gain +3 gold next turn."
+],
+"image": "Lemming_2x.png"
+},
+"Lizard Tail": {
+"key": "LizardToken",
+"tier": 1,
+"attack": 3,
+"health": 1,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "LizardToken_2x.png"
+},
+"Umbrella Bird": {
+"key": "LongWattledUmbrellabird",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Make the nearest friend ahead Dazed .",
+"Make the two nearest friends ahead Dazed .",
+"Make the three nearest friends ahead Dazed ."
+],
+"image": "LongWattledUmbrellaBird_2x.png"
+},
+"Magpie": {
+"key": "Magpie",
+"tier": 1,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Spend up to 1 gold and gain it back next turn.",
+"Spend up to 2 gold and gain it back next turn.",
+"Spend up to 3 gold and gain it back next turn."
+],
+"image": "Magpie_2x.png"
+},
+"Malay Tapir": {
+"key": "MalayTapir",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Gain +1 health.",
+"Gain +2 health.",
+"Gain +3 health."
+],
+"image": "MalayTapir_2x.png"
+},
+"Marmoset": {
+"key": "Marmoset",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Your next roll is free.",
+"Your next two rolls are free.",
+"Your next three rolls are free."
+],
+"image": "Marmoset_2x_0.png"
+},
+"Moby Dick": {
+"key": "MochaDick",
+"tier": 1,
+"attack": 8,
+"health": 8,
+"rollable": false,
+"trigger": "Summoned",
+"abilities": [
+"",
+"Remove this.",
+"Remove this."
+],
+"image": "MochaDick_2x.png"
+},
+"Mosquito": {
+"key": "Mosquito",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Deal 1 damage to one random enemy.",
+"Deal 1 damage to two random enemies.",
+"Deal 1 damage to three random enemies."
+],
+"image": "Mosquito_2x_0.png"
+},
+"Moth": {
+"key": "Moth",
+"tier": 1,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give front-most friendly pet +2 attack.",
+"Give front-most friendly pet +4 attack.",
+"Give front-most friendly pet +6 attack."
+],
+"image": "Moth_2x_0.png"
+},
+"Mouse": {
+"key": "Mouse",
+"tier": 1,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Replace shop food with one free Apple.",
+"Replace shop food with one free Better Apple.",
+"Replace shop food with one free Best Apple."
+],
+"image": "Mouse_2x_0.png"
+},
+"Murmel": {
+"key": "Murloc",
+"tier": 1,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Gains experience",
+"abilities": [
+"Gain +1 attack until next turn.",
+"Gain +2 attack until next turn.",
+"Gain +3 attack until next turn."
+],
+"image": "Murloc_2x.png"
+},
+"Nest": {
+"key": "Nest",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"Egg perk has regular effect.",
+"Egg perk has double effect.",
+"Egg perk has triple effect."
+],
+"image": "Nest_2x.png"
+},
+"Nudibranch": {
+"key": "Nudibranchs",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"If there are no friendly duplicates, gain +3 attack and +1 health.",
+"If there are no friendly duplicates, gain +6 attack and +2 health.",
+"If there are no friendly duplicates, gain +9 attack and +3 health."
+],
+"image": "Nudibranchs_2x.png"
+},
+"Opossum": {
+"key": "Opossum",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Give one random {0} pet in the shop +1 attack and +1 health.",
+"Give one random {0} pet in the shop +2 attack and +2 health.",
+"Give one random {0} pet in the shop +3 attack and +3 health."
+],
+"image": "Opossum_2x.png"
+},
+"Otter": {
+"key": "Otter",
+"tier": 1,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Give one random friend +1 health.",
+"Give two random friends +1 health.",
+"Give three random friends +1 health."
+],
+"image": "Otter_2x_0.png"
+},
+"Peacock Spider": {
+"key": "PeacockSpider",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Make adjacent perk-less pets Spooked .",
+"Make adjacent perk-less pets Spooked with double effect.",
+"Make adjacent perk-less pets Spooked with triple effect."
+],
+"image": "PeacockSpider_2x.png"
+},
+"Pengobble": {
+"key": "Pengobble",
+"tier": 1,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Gains mana",
+"abilities": [
+"Gain 2 bonus mana.",
+"Gain 4 bonus mana.",
+"Gain 6 bonus mana."
+],
+"image": "Pengobble_2x.png"
+},
+"Pheasant": {
+"key": "Pheasant",
+"tier": 1,
+"attack": 2,
+"health": 1,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Give it the Strawberry perk until next turn.",
+"Give it the Strawberry perk until next turn.",
+"Give it the Strawberry perk until next turn."
+],
+"image": "Pheasant_2x.png"
+},
+"Pied Tamarin": {
+"key": "PiedTamarin",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Spend 1 trumpet to deal 3 damage to one random enemy.",
+"Spend 1 trumpet to deal 3 damage to two random enemies.",
+"Spend 1 trumpet to deal 3 damage to three random enemies."
+],
+"image": "PiedTamarin_2x.png"
+},
+"Pig": {
+"key": "Pig",
+"tier": 1,
+"attack": 4,
+"health": 1,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Gain +1 gold.",
+"Gain +2 gold.",
+"Gain +3 gold."
+],
+"image": "Pig_2x_0.png"
+},
+"Pigeon": {
+"key": "Pigeon",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Stock one free Bread Crumbs.",
+"Stock two free Bread Crumbs.",
+"Stock three free Bread Crumbs."
+],
+"image": "Pigeon_2x.png"
+},
+"Pillbug": {
+"key": "Pillbug",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Stock one free Sleeping Pill.",
+"Stock two free Sleeping Pills.",
+"Stock three free Sleeping Pills."
+],
+"image": "Pillbug_2x_0.png"
+},
+"Pink Robin": {
+"key": "PinkRobin",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Activate <b>End Turn</b> on one random tier 2 or lower friend.",
+"Activate <b>End Turn</b> on one random tier 4 or lower friend.",
+"Activate <b>End Turn</b> on one random tier 6 or lower friend."
+],
+"image": "PinkRobin_2x.png"
+},
+"Pygmy Seahorse": {
+"key": "PygmySeahorse",
+"tier": 1,
+"attack": 3,
+"health": 1,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give three random friends +1 attack and +1 health and remove this.",
+"Give three random friends +2 attack and +2 health and remove this.",
+"Give three random friends +3 attack and +3 health and remove this."
+],
+"image": "PygmySeahorse_2x.png"
+},
+"Quoll": {
+"key": "Quoll",
+"tier": 1,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Choose one tier 1 food to stock at 1 gold.",
+"Choose one tier 1 food to stock at 1 gold. Stock two copies.",
+"Choose one tier 1 food to stock at 1 gold. Stock three copies."
+],
+"image": "Quoll_2x.png"
+},
+"Ram": {
+"key": "Ram",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "Ram_2x_0.png"
+},
+"Dirty Rat": {
+"key": "RatToken",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "RatToken_2x_0.png"
+},
+"Rock": {
+"key": "Rock",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "Rock_2x_0.png"
+},
+"Silkmoth": {
+"key": "Silkmoth",
+"tier": 1,
+"attack": 3,
+"health": 1,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Give it +1 health.",
+"Give it +2 health.",
+"Give it +3 health."
+],
+"image": "Silkmoth_2x.png"
+},
+"Sloth": {
+"key": "Sloth",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "Sloth_2x_0.png"
+},
+"Smaller Slug": {
+"key": "SlugToken",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": false,
+"trigger": "Faint",
+"abilities": [
+"Summon one 1/1 Smallest Slug.",
+"Summon one 2/2 Smallest Slug.",
+"Summon one 3/3 Smallest Slug."
+],
+"image": "SlugToken_2x.png"
+},
+"Smallest Slug": {
+"key": "SlugToken2",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "SlugToken2_2x.png"
+},
+"Smaller Slime": {
+"key": "SmallerSlime",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "SmallerSlime_2x.png"
+},
+"Termite": {
+"key": "Termite",
+"tier": 1,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Set attack to the current shop tier + 1.",
+"Set attack to the current shop tier + 2.",
+"Set attack to the current shop tier + 3."
+],
+"image": "Termite_2x.png"
+},
+"Test Before Faint Condition First Damage": {
+"key": "TestBeforeFaintConditionFirstDamage",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator2A3H": {
+"key": "TestEvaluator2A3H",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator3A3H": {
+"key": "TestEvaluator3A3H",
+"tier": 1,
+"attack": 3,
+"health": 3,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Faint Summon Start Of Battle And Activate It": {
+"key": "TestFaintSummonStartOfBattleAndActivateIt",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Infinite Respawn": {
+"key": "TestInfiniteRespawn",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Start Of Battle Give Health Infront": {
+"key": "TestStartOfBattleGiveHealthInfront",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Start Of Battle Throw Self": {
+"key": "TestStartOfBattleThrowSelf",
+"tier": 1,
+"attack": 2,
+"health": 3,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Togian Babirusa": {
+"key": "TogianBabirusa",
+"tier": 1,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give one random enemy +1 health.",
+"Give one random enemy +1 health.",
+"Give one random enemy +1 health."
+],
+"image": "TogianBabirusa_2x.png"
+},
+"Tooth Billed Pigeon": {
+"key": "ToothBilledPigeon",
+"tier": 1,
+"attack": 3,
+"health": 1,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Stock one free Seed Pile.",
+"Stock two free Seed Pile.",
+"Stock three free Seed Pile."
+],
+"image": "ToothBilledPigeon_2x.png"
+},
+"Tribe Ant": {
+"key": "TribeAnt",
+"tier": 1,
+"attack": 1,
+"health": 1,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Tsuchinoko": {
+"key": "Tsuchinoko",
+"tier": 1,
+"attack": 2,
+"health": 1,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Jump to the front space and gain +1 experience.",
+"Jump to the front space and gain +2 experience.",
+"Jump to the front space and gain +3 experience."
+],
+"image": "Tsuchinoko_2x.png"
+},
+"Volcano Snail": {
+"key": "VolcanoSnail",
+"tier": 1,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Make one random perk-less enemy Toasty .",
+"Make two random perk-less enemies Toasty .",
+"Make three random perk-less enemies Toasty ."
+],
+"image": "VolcanoSnail_2x.png"
+},
+"Weevil": {
+"key": "Weevil",
+"tier": 1,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "PlayedSpellOn",
+"abilities": [
+"Give them +1 attack until next turn.",
+"Give them +2 attack until next turn.",
+"Give them +3 attack until next turn."
+],
+"image": "Weevil_2x.png"
+},
+"Monty": {
+"key": "WhiteKillerRabbit",
+"tier": 1,
+"attack": 3,
+"health": 3,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"Attack for double damage.",
+"Attack for triple damage.",
+"Attack for quadruple damage."
+],
+"image": "WhiteKillerRabbit_2x.png"
+},
+"African Penguin": {
+"key": "AfricanPenguin",
+"tier": 2,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Give three random friends +1 attack.",
+"Give three random friends +2 attack.",
+"Give three random friends +3 attack."
+],
+"image": "AfricanPenguin_2x.png"
+},
+"Albino Squirrel": {
+"key": "AlbinoSquirrel",
+"tier": 2,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Replace shop food with three random food and discount them by 1 gold.",
+"Replace shop food with three random food and discount them by 2 gold.",
+"Replace shop food with three random food and discount them by 3 gold."
+],
+"image": "AlbinoSquirrel_2x.png"
+},
+"Amphisbaena": {
+"key": "Amphisbaena",
+"tier": 2,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give the nearest friend ahead +1 attack on odd turns and +1 health on even.",
+"Give the nearest friend ahead +2 attack on odd turns and +2 health on even.",
+"Give the nearest friend ahead +3 attack on odd turns and +3 health on even."
+],
+"image": "Amphisbaena_2x.png"
+},
+"Angry Pygmy Hog": {
+"key": "AngryPygmyHog",
+"tier": 2,
+"attack": 5,
+"health": 5,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"Really angry!",
+"Really angry!",
+"Really angry!"
+],
+"image": "AngryPygmyHog_2x.png"
+},
+"Araripe Manakin": {
+"key": "AraripeManakin",
+"tier": 2,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Composite",
+"abilities": [
+"Gain +3 health until next turn.",
+"Gain +6 health until next turn.",
+"Gain +9 health until next turn."
+],
+"image": "AraripeManakin_2x.png"
+},
+"Artemis": {
+"key": "Artemis",
+"tier": 2,
+"attack": 6,
+"health": 6,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Atlantic Puffin": {
+"key": "AtlanticPuffin",
+"tier": 2,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Remove its Strawberry perk to deal 2 damage to the last enemy.",
+"Remove its Strawberry perk to deal 4 damage to the last enemy.",
+"Remove its Strawberry perk to deal 6 damage to the last enemy."
+],
+"image": "AtlanticPuffin_2x_0.png"
+},
+"Bass": {
+"key": "Bass",
+"tier": 2,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Composite",
+"abilities": [
+"Give one level 2 <b>Sell</b> friend +1 experience.",
+"Give one level 2 <b>Sell</b> friend +2 experience.",
+"Give one level 2 <b>Sell</b> friend +3 experience."
+],
+"image": "Bass_2x.png"
+},
+"Bat": {
+"key": "Bat",
+"tier": 2,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Make one random enemy Weak .",
+"Make one random enemy Weak .",
+"Make one random enemy Weak ."
+],
+"image": "Bat_2x_0.png"
+},
+"Beluga Sturgeon": {
+"key": "BelugaSturgeon",
+"tier": 2,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 2/3 Dolphin in the back and give it Rice .",
+"Summon two 2/3 Dolphins in the back and give them Rice .",
+"Summon three 2/3 Dolphins in the back and give them Rice ."
+],
+"image": "BelugaSturgeon_2x.png"
+},
+"Bigfoot": {
+"key": "Bigfoot",
+"tier": 2,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Gain one free roll next turn.",
+"Gain two free rolls next turn.",
+"Gain three free rolls next turn."
+],
+"image": "Bigfoot_2x.png"
+},
+"Bilby": {
+"key": "Bilby",
+"tier": 2,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Lose perk",
+"abilities": [
+"Give it Garlic.",
+"Give it Garlic.",
+"Give it Garlic."
+],
+"image": "Bilby_2x.png"
+},
+"Black Necked Stilt": {
+"key": "BlackNeckedStilt",
+"tier": 2,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Gain +2 trumpets.",
+"Gain +4 trumpets.",
+"Gain +6 trumpets."
+],
+"image": "BlackNeckedStilt_2x.png"
+},
+"Chupacabra": {
+"key": "Chupacabra",
+"tier": 2,
+"attack": 4,
+"health": 2,
+"rollable": true,
+"trigger": "Knock out",
+"abilities": [
+"Give +1 health to one random friend.",
+"Give +1 health to one random friend.",
+"Give +1 health to one random friend."
+],
+"image": "Chupacabra_2x.png"
+},
+"Crab": {
+"key": "Crab",
+"tier": 2,
+"attack": 4,
+"health": 1,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain health equal to 25% of the most healthy friend.",
+"Gain health equal to 50% of the most healthy friend.",
+"Gain health equal to 75% of the most healthy friend."
+],
+"image": "Crab_2x_0.png"
+},
+"Darwin's Fox": {
+"key": "DarwinsFox",
+"tier": 2,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Jump-attack it, or the first enemy.",
+"Jump-attack it, or the first enemy.",
+"Jump-attack it, or the first enemy."
+],
+"image": "DarwinsFox_2x.png"
+},
+"Desert Rain Frog": {
+"key": "DesertRainFrog",
+"tier": 2,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Spend 1 trumpet to transform into a level 1 <b>Faint</b> pet from one tier above.",
+"Spend 1 trumpet to transform into a level 1 <b>Faint</b> pet from two tiers above.",
+"Spend 1 trumpet to transform into a level 1 <b>Faint</b> pet from three tiers above."
+],
+"image": "DesertRainFrog_2x.png"
+},
+"Door Head Ant": {
+"key": "DoorHeadAnt",
+"tier": 2,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Empty front space",
+"abilities": [
+"Jump to the front and gain +4 health in battle.",
+"Jump to the front and gain +8 health in battle.",
+"Jump to the front and gain +12 health in battle."
+],
+"image": "DoorHeadAnt_2x.png"
+},
+"Dove": {
+"key": "Dove",
+"tier": 2,
+"attack": 3,
+"health": 1,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Activate three friendly Strawberries.",
+"Activate three friendly Strawberries with double effect.",
+"Activate three friendly Strawberries with triple effect."
+],
+"image": "Dove_2x_0.png"
+},
+"Mandrill": {
+"key": "Drill",
+"tier": 2,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Break friendly tier 2 or lower toy.",
+"Break friendly tier 4 or lower toy.",
+"Break friendly tier 6 or lower toy."
+],
+"image": "Drill_2x.png"
+},
+"Dromedary": {
+"key": "Dromedary",
+"tier": 2,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Give the two left-most shop pets +1 attack and +1 health.",
+"Give the two left-most shop pets +2 attack and +2 health.",
+"Give the two left-most shop pets +3 attack and +3 health."
+],
+"image": "Dromedary_2x_0.png"
+},
+"Drop Bear": {
+"key": "DropBear",
+"tier": 2,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Empty front space",
+"abilities": [
+"Jump to the front and deal 3 damage to the last enemy in battle.",
+"Jump to the front and deal 6 damage to the last enemy in battle.",
+"Jump to the front and deal 9 damage to the last enemy in battle."
+],
+"image": "DropBear_2x.png"
+},
+"Dumbo Octopus": {
+"key": "DumboOctopus",
+"tier": 2,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Charged",
+"abilities": [
+"Stock ANY food from the 3 last unlocked tiers and discount it by 1 gold.",
+"Stock ANY food from the 3 last unlocked tiers and discount it by 2 gold.",
+"Stock ANY food from the 3 last unlocked tiers and discount it by 3 gold."
+],
+"image": "DumboOctopus_2x.png"
+},
+"Dung Beetle": {
+"key": "DungBeetle",
+"tier": 2,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Deal 3 damage to the least healthy enemy for each food eaten this turn, up to 3 food.",
+"Deal 6 damage to the least healthy enemy for each food eaten this turn, up to 3 food.",
+"Deal 9 damage to the least healthy enemy for each food eaten this turn, up to 3 food."
+],
+"image": "DungBeetle_2x.png"
+},
+"Golden Beetle": {
+"key": "DwarvenBeetle",
+"tier": 2,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Gain +1 gold. Triple if attack is at least 10.",
+"Gain +2 gold. Triple if attack is at least 10.",
+"Gain +3 gold. Triple if attack is at least 10."
+],
+"image": "DwarvenBeetle_2x.png"
+},
+"European Mink": {
+"key": "EuropeanMink",
+"tier": 2,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Give adjacent friends +1 attack.",
+"Give adjacent friends +2 attack.",
+"Give adjacent friends +3 attack."
+],
+"image": "EuropeanMink_2x.png"
+},
+"Farmer Chicken": {
+"key": "FarmerChicken",
+"tier": 2,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Feed one Corncob to the nearest friend ahead.",
+"Feed one Corncob to the nearest two friends ahead.",
+"Feed one Corncob to the nearest three friends ahead."
+],
+"image": "FarmerChicken_2x.png"
+},
+"Flamingo": {
+"key": "Flamingo",
+"tier": 2,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give the two nearest friends behind +1 attack and +1 health.",
+"Give the two nearest friends behind +2 attack and +2 health.",
+"Give the two nearest friends behind +3 attack and +3 health."
+],
+"image": "Flamingo_2x_0.png"
+},
+"Frigatebird": {
+"key": "Frigatebird",
+"tier": 2,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Gain perk",
+"abilities": [
+"Give it Rice.",
+"Give it Rice.",
+"Give it Rice."
+],
+"image": "Frigatebird_2x_0.png"
+},
+"Frost Wolf": {
+"key": "FrostWolf",
+"tier": 2,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Make the first enemy Cold.",
+"Make the first enemy Cold twice for double effect.",
+"Make the first enemy Cold thrice for triple effect."
+],
+"image": "FrostWolf_2x.png"
+},
+"Fruit Fly": {
+"key": "FruitFly",
+"tier": 2,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give Blueberry perk to the opposite enemy and deal 2 damage to it.",
+"Give Blueberry perk to the opposite enemy and deal 4 damage to it.",
+"Give Blueberry perk to the opposite enemy and deal 6 damage to it."
+],
+"image": "FruitFly_2x.png"
+},
+"Gargoyle": {
+"key": "Gargoyle",
+"tier": 2,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give the nearest friend behind +2 health. Spend mana to give 1 more per mana.",
+"Give the nearest friend behind +4 health. Spend mana to give 2 more per mana.",
+"Give the nearest friend behind +6 health. Spend mana to give 3 more per mana."
+],
+"image": "Gargoyle_2x.png"
+},
+"Ghost Kitten": {
+"key": "GhostKitten",
+"tier": 2,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Takes 3 less damage from abilities.",
+"Takes 6 less damage from abilities.",
+"Takes 9 less damage from abilities."
+],
+"image": "GhostKitten_2x.png"
+},
+"Giant Squirrel": {
+"key": "GiantSquirrel",
+"tier": 2,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Copy perk to the back-most pets from BOTH teams.",
+"Copy perk to the back-most pets from BOTH teams.",
+"Copy perk to the back-most pets from BOTH teams."
+],
+"image": "GiantSquirrel_2x.png"
+},
+"Gold Fish": {
+"key": "GoldFish",
+"tier": 2,
+"attack": 1,
+"health": 1,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Increase sell value by 1 gold.",
+"Increase sell value by 2 gold.",
+"Increase sell value by 3 gold."
+],
+"image": "GoldFish_2x_0.png"
+},
+"Guinea Pig": {
+"key": "GuineaPig",
+"tier": 2,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Summon one 1/1 Guinea Pig.",
+"Summon one 2/2 Guinea Pig.",
+"Summon one 3/3 Guinea Pig."
+],
+"image": "GuineaPig_2x_0.png"
+},
+"Hedgehog": {
+"key": "Hedgehog",
+"tier": 2,
+"attack": 4,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Deal 2 damage to ALL pets.",
+"Deal 4 damage to ALL pets.",
+"Deal 6 damage to ALL pets."
+],
+"image": "Hedgehog_2x_0.png"
+},
+"Hercules Beetle": {
+"key": "HerculesBeetle",
+"tier": 2,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Give friends +1 attack for each battle this has fought evenly spread.",
+"Give friends +2 attack for each battle this has fought evenly spread.",
+"Give friends +3 attack for each battle this has fought evenly spread."
+],
+"image": "HerculesBeetle_2x.png"
+},
+"Honduran White Bat": {
+"key": "HonduranWhiteBat",
+"tier": 2,
+"attack": 1,
+"health": 1,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +1 trumpet for one friend of each tier.",
+"Gain +2 trumpets for one friend of each tier.",
+"Gain +3 trumpets for one friend of each tier."
+],
+"image": "HonduranWhiteBat_2x.png"
+},
+"Iguana": {
+"key": "Iguana",
+"tier": 2,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Composite",
+"abilities": [
+"Deal 2 damage to it.",
+"Deal 4 damage to it.",
+"Deal 6 damage to it."
+],
+"image": "Iguana_2x_0.png"
+},
+"Jackalope": {
+"key": "Jackalope",
+"tier": 2,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Give it +1 attack. Double if it jumped.",
+"Give it +2 attack. Double if it jumped.",
+"Give it +3 attack. Double if it jumped."
+],
+"image": "Jackalope_2x.png"
+},
+"Jellyfish": {
+"key": "Jellyfish",
+"tier": 2,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Level-up",
+"abilities": [
+"Gain +1 attack and +1 health.",
+"Gain +2 attack and +2 health.",
+"Gain +3 attack and +3 health."
+],
+"image": "JellyFish_2x_0.png"
+},
+"Kangaroo": {
+"key": "Kangaroo",
+"tier": 2,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Gain +1 attack and +1 health.",
+"Gain +2 attack and +2 health.",
+"Gain +3 attack and +3 health."
+],
+"image": "Kangaroo_2x_0.png"
+},
+"Koala": {
+"key": "Koala",
+"tier": 2,
+"attack": 4,
+"health": 2,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Give it the Eucalyptus perk.",
+"Give it the Eucalyptus perk.",
+"Give it the Eucalyptus perk."
+],
+"image": "Koala_2x_0.png"
+},
+"Lemur": {
+"key": "Lemur",
+"tier": 2,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Choose one level 1 Lemur toy.",
+"Choose one level 2 Lemur toy.",
+"Choose one level 3 Lemur toy."
+],
+"image": "Lemur_2x.png"
+},
+"Lizard": {
+"key": "Lizard",
+"tier": 2,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Summon one 3/1 Lizard Tail.",
+"Summon one 6/2 Lizard Tail.",
+"Summon one 9/3 Lizard Tail."
+],
+"image": "Lizard_2x.png"
+},
+"Mandarinfish": {
+"key": "Mandarinfish",
+"tier": 2,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Replace own ailment with +2 attack and +2 health.",
+"Replace own ailment with +4 attack and +4 health.",
+"Replace own ailment with +6 attack and +6 health."
+],
+"image": "MandarinFish_2x.png"
+},
+"Meerkat": {
+"key": "Meerkat",
+"tier": 2,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give adjacent friends +1 attack for every 4 gold spent this turn.",
+"Give adjacent friends +2 attack for every 4 gold spent this turn.",
+"Give adjacent friends +3 attack for every 4 gold spent this turn."
+],
+"image": "Meerkat_2x_0.png"
+},
+"Mink": {
+"key": "Mink",
+"tier": 2,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain ANY useful perk from the previous tier.",
+"Gain ANY useful perk from the previous tier with double effect.",
+"Gain ANY useful perk from the previous tier with triple effect."
+],
+"image": "Mink_2x.png"
+},
+"Mothman": {
+"key": "Mothman",
+"tier": 2,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Gain perk",
+"abilities": [
+"Gain +1 attack and +1 health until next turn.",
+"Gain +2 attack and +2 health until next turn.",
+"Gain +3 attack and +3 health until next turn."
+],
+"image": "Mothman_2x.png"
+},
+"Nightcrawler": {
+"key": "NightCrawler",
+"tier": 2,
+"attack": 1,
+"health": 1,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one Crawler with 3 attack, and +1 health for each friend summoned this turn.",
+"Summon one Crawler with 6 attack, and +2 health for each friend summoned this turn.",
+"Summon one Crawler with 9 attack, and +3 health for each friend summoned this turn."
+],
+"image": "NightCrawler_2x.png"
+},
+"Ogopogo": {
+"key": "Ogopogo",
+"tier": 2,
+"attack": 3,
+"health": 1,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give the front-most friend +1 experience.",
+"Give the two front-most friends +1 experience.",
+"Give the three front-most friends +1 experience."
+],
+"image": "Ogopogo_2x.png"
+},
+"Olm": {
+"key": "Olm",
+"tier": 2,
+"attack": 3,
+"health": 1,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Make one random enemy Spooked and multiply the effect once for each roll this turn.",
+"Make one random enemy Spooked and multiply the effect twice for each roll this turn.",
+"Make one random enemy Spooked and multiply the effect thrice for each roll this turn."
+],
+"image": "Olm_2x.png"
+},
+"Panda": {
+"key": "Panda",
+"tier": 2,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Faint to give 50% attack and health to the nearest friend ahead.",
+"Faint to give 100% attack and health to the nearest friend ahead.",
+"Faint to give 150% attack and health to the nearest friend ahead."
+],
+"image": "Panda_2x_0.png"
+},
+"Peacock": {
+"key": "Peacock",
+"tier": 2,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Gain +3 attack.",
+"Gain +6 attack.",
+"Gain +9 attack."
+],
+"image": "Peacock_2x_0.png"
+},
+"Proboscis Monkey": {
+"key": "ProboscisMonkey",
+"tier": 2,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Transform the nearest friend ahead into another pet from the same tier.",
+"Transform the nearest two friends ahead into other pets from the same tier.",
+"Transform the nearest three friends ahead into other pets from the same tier."
+],
+"image": "ProboscisMonkey_2x.png"
+},
+"Pygmy Hog": {
+"key": "PygmyHog",
+"tier": 2,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Transform into an Angry Hog with Garlic and at least 5 attack and health.",
+"Transform into an Angry Hog with Garlic and at least 10 attack and health.",
+"Transform into an Angry Hog with Garlic and at least 15 attack and health."
+],
+"image": "PygmyHog_2x.png"
+},
+"Rat": {
+"key": "Rat",
+"tier": 2,
+"attack": 3,
+"health": 6,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 1/1 Dirty Rat up front for the opponent.",
+"Summon two 1/1 Dirty Rats up front for the opponent.",
+"Summon three 1/1 Dirty Rats up front for the opponent."
+],
+"image": "Rat_2x_0.png"
+},
+"Roadrunner": {
+"key": "Roadrunner",
+"tier": 2,
+"attack": 4,
+"health": 1,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give Strawberry perk and +2 attack to the nearest friend ahead.",
+"Give Strawberry perk and +2 attack to the two nearest friends ahead.",
+"Give Strawberry perk and +2 attack to the three nearest friends ahead."
+],
+"image": "Roadrunner_2x.png"
+},
+"Robin": {
+"key": "Robin",
+"tier": 2,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Summon one 2/3 level 1 Nest and give it Egg perk.",
+"Summon one 4/6 level 2 Nest and give it Egg perk.",
+"Summon one 6/9 level 3 Nest and give it Egg perk."
+],
+"image": "Robin_2x.png"
+},
+"Saker Falcon": {
+"key": "SakerFalcon",
+"tier": 2,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"If outnumbered, gain +2 attack and +2 health.",
+"If outnumbered, gain +4 attack and +4 health.",
+"If outnumbered, gain +6 attack and +6 health."
+],
+"image": "SakerFalcon_2x.png"
+},
+"Salamander": {
+"key": "Salamander",
+"tier": 2,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +1 attack and +1 health for each level of each {0} friend.",
+"Gain +2 attack and +2 health for each level of each {0} friend.",
+"Gain +3 attack and +3 health for each level of each {0} friend."
+],
+"image": "Salamander_2x_0.png"
+},
+"Saola": {
+"key": "Saola",
+"tier": 2,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give the highest attack friend -1 attack and +2 health.",
+"Give the two highest attack friends -1 attack and +2 health.",
+"Give the three highest attack friends -1 attack and +2 health."
+],
+"image": "Saola_2x.png"
+},
+"Sea Turtle": {
+"key": "SeaTurtle",
+"tier": 2,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Give it +2 health until next turn.",
+"Give it +4 health until next turn.",
+"Give it +6 health until next turn."
+],
+"image": "SeaTurtle_2x.png"
+},
+"Sea Urchin": {
+"key": "SeaUrchin",
+"tier": 2,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Remove 5 health from the first enemy.",
+"Remove 5 health from the first two enemies.",
+"Remove 5 health from the first three enemies."
+],
+"image": "SeaUrchin_2x.png"
+},
+"Seahorse": {
+"key": "Seahorse",
+"tier": 2,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Push the last enemy one space forward.",
+"Push the last enemy two spaces forward.",
+"Push the last enemy three spaces forward."
+],
+"image": "Seahorse_2x_0.png"
+},
+"Shima Enaga": {
+"key": "ShimaEnaga",
+"tier": 2,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"If it had a Strawberry, summon one 2/2 friend in its place.",
+"If it had a Strawberry, summon one 4/4 friend in its place.",
+"If it had a Strawberry, summon one 6/6 friend in its place."
+],
+"image": "ShimaEnaga_2x.png"
+},
+"Shrimp": {
+"key": "Shrimp",
+"tier": 2,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Give one random friend +1 health.",
+"Give one random friend +2 health.",
+"Give one random friend +3 health."
+],
+"image": "Shrimp_2x_0.png"
+},
+"Silverfish": {
+"key": "Silverfish",
+"tier": 2,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Sells for +2 gold extra, but lose 1 next turn.",
+"Sells for +4 gold extra, but lose 2 next turn.",
+"Sells for +6 gold extra, but lose 3 next turn."
+],
+"image": "Silverfish_2x.png"
+},
+"Snail": {
+"key": "Snail",
+"tier": 2,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give the three nearest friends ahead +1 attack.",
+"Give the three nearest friends ahead +2 attack.",
+"Give the three nearest friends ahead +3 attack."
+],
+"image": "Snail_2x_0.png"
+},
+"Sphinx": {
+"key": "Sphinx",
+"tier": 2,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Choose one level 1 adventurous toy.",
+"Choose one level 2 adventurous toy.",
+"Choose one level 3 adventurous toy."
+],
+"image": "Sphinx_2x.png"
+},
+"Spider": {
+"key": "Spider",
+"tier": 2,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one tier 3 pet as a 2/2 level 1.",
+"Summon one tier 3 pet as a 4/4 level 2.",
+"Summon one tier 3 pet as a 6/6 level 3."
+],
+"image": "Spider_2x_0.png"
+},
+"Spider Crab": {
+"key": "SpiderCrab",
+"tier": 2,
+"attack": 1,
+"health": 5,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Give it +4 health and move it far back. Works on one friend per turn.",
+"Give it +4 health and move it far back. Works on two different friends per turn.",
+"Give it +4 health and move it far back. Works on three different friends per turn."
+],
+"image": "SpiderCrab_2x.png"
+},
+"Spotted Handfish": {
+"key": "SpottedHandfish",
+"tier": 2,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Stock one random canned ailment.",
+"Stock two random canned ailments to choose from.",
+"Stock three random canned ailments to choose from."
+],
+"image": "SpottedHandfish_2x.png"
+},
+"Squid": {
+"key": "Squid",
+"tier": 2,
+"attack": 5,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Spend 1 trumpet to make the first enemy Inked .",
+"Spend 1 trumpet to make the first enemy Inked with double effect.",
+"Spend 1 trumpet to make the first enemy Inked with triple effect."
+],
+"image": "Squid_2x.png"
+},
+"Stoat": {
+"key": "Stoat",
+"tier": 2,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Summon one level 1 pet from your current tier as a 1/1.",
+"Summon one level 2 pet from your current tier as a 1/1.",
+"Summon one level 3 pet from your current tier as a 1/1."
+],
+"image": "Stoat_2x_0.png"
+},
+"Stork": {
+"key": "Stork",
+"tier": 2,
+"attack": 3,
+"health": 1,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon ANY one level 1 pet from the previous shop tier as a 2/2.",
+"Summon ANY one level 2 pet from the previous shop tier as a 4/4.",
+"Summon ANY one level 3 pet from the previous shop tier as a 6/6."
+],
+"image": "Stork_2x_0.png"
+},
+"Swan": {
+"key": "Swan",
+"tier": 2,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Gain +1 gold.",
+"Gain +2 gold.",
+"Gain +3 gold."
+],
+"image": "Swan_2x_0.png"
+},
+"Tabby Cat": {
+"key": "TabbyCat",
+"tier": 2,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Gain perk",
+"abilities": [
+"Give two random friends +1 health until next turn.",
+"Give two random friends +2 health until next turn.",
+"Give two random friends +3 health until next turn."
+],
+"image": "TabbyCat_2x_0.png"
+},
+"Tadpole": {
+"key": "Tadpole",
+"tier": 2,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Transform into a level 1 Frog and gain +2 experience.",
+"Transform into a level 1 Frog and gain +4 experience.",
+"Transform into a level 1 Frog and gain +6 experience."
+],
+"image": "Tadpole_2x.png"
+},
+"Taita Shrew": {
+"key": "TaitaShrew",
+"tier": 2,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Transform into a level 1 Weasel.",
+"Transform into a level 2 Weasel.",
+"Transform into a level 3 Weasel."
+],
+"image": "TaitaShrew_2x.png"
+},
+"Takhi": {
+"key": "Takhi",
+"tier": 2,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 3/2 African Wild Dog that jump-attacks the second enemy.",
+"Summon one 6/4 African Wild Dog that jump-attacks the second enemy.",
+"Summon one 9/6 African Wild Dog that jump-attacks the second enemy."
+],
+"image": "Takhi_2x.png"
+},
+"Test Evaluator3A4H": {
+"key": "TestEvaluator3A4H",
+"tier": 2,
+"attack": 3,
+"health": 4,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator4A5H": {
+"key": "TestEvaluator4A5H",
+"tier": 2,
+"attack": 4,
+"health": 5,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Thorny Dragon": {
+"key": "ThornyDragon",
+"tier": 2,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Deal 3 damage to one random enemy and prioritize those with ailments.",
+"Deal 6 damage to one random enemy and prioritize those with ailments.",
+"Deal 9 damage to one random enemy and prioritize those with ailments."
+],
+"image": "ThornyDragon_2x.png"
+},
+"Thunderbird": {
+"key": "Thunderbird",
+"tier": 2,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give the second nearest friend ahead +3 mana.",
+"Give the second nearest friend ahead +6 mana.",
+"Give the second nearest friend ahead +9 mana."
+],
+"image": "Thunderbird_2x.png"
+},
+"Vervet": {
+"key": "Vervet",
+"tier": 2,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Summon one level 1 Microwave Oven.",
+"Summon one level 2 Microwave Oven.",
+"Summon one level 3 Microwave Oven."
+],
+"image": "Vervet_2x.png"
+},
+"Warf": {
+"key": "Warg",
+"tier": 2,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Gains mana",
+"abilities": [
+"Deal 1 damage to one random enemy. Triple on the first trigger each battle.",
+"Deal 2 damage to one random enemy. Triple on the first trigger each battle.",
+"Deal 3 damage to one random enemy. Triple on the first trigger each battle."
+],
+"image": "Warg_2x.png"
+},
+"White-Bellied Heron": {
+"key": "WhiteBelliedHeron",
+"tier": 2,
+"attack": 4,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give Meat Bone to the friend ahead.",
+"Give Meat Bone to the friend ahead with double effect.",
+"Give Meat Bone to the friend ahead with triple effect."
+],
+"image": "WhiteBelliedHeron_2x.png"
+},
+"Wombat": {
+"key": "Wombat",
+"tier": 2,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Transform into the first <b>Faint</b> enemy at level 1.",
+"Transform into the first <b>Faint</b> enemy at level 2.",
+"Transform into the first <b>Faint</b> enemy at level 3."
+],
+"image": "Wombat_2x_0.png"
+},
+"Worm": {
+"key": "Worm",
+"tier": 2,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Stock one 2-gold Apple.",
+"Stock one 2-gold Better Apple.",
+"Stock one 2-gold Best Apple."
+],
+"image": "Worm_2x_0.png"
+},
+"Wyvern": {
+"key": "Wyvern",
+"tier": 2,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Level-up",
+"abilities": [
+"Gain 1 extra shop reward.",
+"Gain 2 extra shop reward.",
+"Gain 3 extra shop reward."
+],
+"image": "Wyvern_2x.png"
+},
+"Yak": {
+"key": "Yak",
+"tier": 2,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Take 1 damage and gain +2 attack.",
+"Take 2 damage and gain +4 attack.",
+"Take 3 damage and gain +6 attack."
+],
+"image": "Yak_2x_0.png"
+},
+"Aardvark": {
+"key": "Aardvark",
+"tier": 3,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Gain +1 attack and +3 health.",
+"Gain +2 attack and +6 health.",
+"Gain +3 attack and +9 health."
+],
+"image": "Aardvark_2x_0.png"
+},
+"Amami Rabbit": {
+"key": "AmamiRabbit",
+"tier": 3,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +1 attack permanently and jump-attack the highest attack enemy.",
+"Gain +2 attack permanently and jump-attack the highest attack enemy.",
+"Gain +3 attack permanently and jump-attack the highest attack enemy."
+],
+"image": "AmamiRabbit_2x.png"
+},
+"Anteater": {
+"key": "Anteater",
+"tier": 3,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 1/1 level 3 Ant.",
+"Summon two 1/1 level 3 Ants.",
+"Summon three 1/1 level 3 Ants."
+],
+"image": "Anteater_2x_0.png"
+},
+"Apollo": {
+"key": "Apollo",
+"tier": 3,
+"attack": 12,
+"health": 12,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Axehandle Hound": {
+"key": "AxehandleHound",
+"tier": 3,
+"attack": 5,
+"health": 3,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"If opponent has duplicates, deal 2 damage to all enemies.",
+"If opponent has duplicates, deal 4 damage to all enemies.",
+"If opponent has duplicates, deal 6 damage to all enemies."
+],
+"image": "AxehandleHound_2x.png"
+},
+"Baboon": {
+"key": "Baboon",
+"tier": 3,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give one random friend from the current or higher shop tier +1 attack and +1 health.",
+"Give one random friend from the current or higher shop tier +2 attack and +2 health.",
+"Give one random friend from the current or higher shop tier +3 attack and +3 health."
+],
+"image": "Baboon_2x.png"
+},
+"Baby Mammoth": {
+"key": "BabyMammoth",
+"tier": 3,
+"attack": 2,
+"health": 4,
+"rollable": false,
+"trigger": "Before faint",
+"abilities": [
+"Give friends +1 attack and +1 health.",
+"Give friends +2 attack and +2 health.",
+"Give friends +3 attack and +3 health."
+],
+"image": "BabyMammoth_2x.png"
+},
+"Baby Urchin": {
+"key": "BabySeaUrchin",
+"tier": 3,
+"attack": 3,
+"health": 2,
+"rollable": false,
+"trigger": "Before faint",
+"abilities": [
+"Remove 4 health from the first enemy.",
+"Remove 4 health from the first two enemies.",
+"Remove 4 health from the first three enemies."
+],
+"image": "BabySeaUrchin_2x.png"
+},
+"Badger": {
+"key": "Badger",
+"tier": 3,
+"attack": 6,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Deal 50% attack damage to adjacent pets.",
+"Deal 100% attack damage to adjacent pets.",
+"Deal 150% attack damage to adjacent pets."
+],
+"image": "Badger_2x_0.png"
+},
+"Barnacle": {
+"key": "Barnacle",
+"tier": 3,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"If you did not roll this turn, gain +1 experience.",
+"If you did not roll this turn, gain +2 experience.",
+"If you did not roll this turn, gain +3 experience."
+],
+"image": "Barnacle_2x.png"
+},
+"Basilisk": {
+"key": "Basilisk",
+"tier": 3,
+"attack": 5,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Transform the nearest pet ahead to Rock with +5 health.",
+"Transform the nearest pet ahead to Rock with +5 health. Double on friendly pets.",
+"Transform the nearest pet ahead to Rock with +5 health. Triple on friendly pets."
+],
+"image": "Basilisk_2x.png"
+},
+"Bear": {
+"key": "Bear",
+"tier": 3,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give Honey perk to all pets within one space.",
+"Give Honey perk to all pets within two spaces.",
+"Give Honey perk to all pets within three spaces."
+],
+"image": "Bear_2x_0.png"
+},
+"Betta Fish": {
+"key": "BettaFish",
+"tier": 3,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Lose perk",
+"abilities": [
+"Give it the Guava perk. Works on one friend per turn.",
+"Give it the Guava perk. Works on two different friends per turn.",
+"Give it the Guava perk. Works on three different friends per turn."
+],
+"image": "BettaFish_2x.png"
+},
+"Blue-Throated Macaw": {
+"key": "BlueThroatedMacaw",
+"tier": 3,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Transformed",
+"abilities": [
+"If it is ahead, give it +3 attack until next turn. Otherwise give health.",
+"If it is ahead, give it +6 attack until next turn. Otherwise give health.",
+"If it is ahead, give it +9 attack until next turn. Otherwise give health."
+],
+"image": "BlueThroatedMacaw_2x.png"
+},
+"Brazillian Treehopper": {
+"key": "BrazillianTreehopper",
+"tier": 3,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Randomly redistribute stats of the highest health enemy.",
+"Randomly redistribute stats of the two highest health enemies.",
+"Randomly redistribute stats of the three highest health enemies."
+],
+"image": "BrazillianTreehopper_2x.png"
+},
+"Caladrius": {
+"key": "Caladrius",
+"tier": 3,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Replace 3 mana on it with +2 attack and +2 health.",
+"Replace 3 mana on it with +4 attack and +4 health.",
+"Replace 3 mana on it with +6 attack and +6 health."
+],
+"image": "Caladrius_2x.png"
+},
+"Calygreyhound": {
+"key": "Calygreyhound",
+"tier": 3,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Spend mana to remove 1 health per mana from the two most healthy enemies.",
+"Spend mana to remove 2 health per mana from the two most healthy enemies.",
+"Spend mana to remove 3 health per mana from the two most healthy enemies."
+],
+"image": "Calygreyhound_2x.png"
+},
+"Camel": {
+"key": "Camel",
+"tier": 3,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Give the nearest friend behind +1 attack and +2 health.",
+"Give the nearest friend behind +2 attack and +4 health.",
+"Give the nearest friend behind +3 attack and +6 health."
+],
+"image": "Camel_2x_0.png"
+},
+"Capybara": {
+"key": "Capybara",
+"tier": 3,
+"attack": 2,
+"health": 6,
+"rollable": true,
+"trigger": "Composite",
+"abilities": [
+"Give newly rolled shop pets +1 attack and +1 health.",
+"Give newly rolled shop pets +2 attack and +2 health.",
+"Give newly rolled shop pets +3 attack and +3 health."
+],
+"image": "Capybara_2x_0.png"
+},
+"Cardinal": {
+"key": "Cardinal",
+"tier": 3,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Copy and stock the nearest perk ahead and discount it by 1 gold.",
+"Copy and stock the nearest perk ahead and discount it by 2 gold.",
+"Copy and stock the nearest perk ahead and discount it by 3 gold."
+],
+"image": "Cardinal_2x.png"
+},
+"Cassowary": {
+"key": "Cassowary",
+"tier": 3,
+"attack": 5,
+"health": 2,
+"rollable": true,
+"trigger": "Gain perk",
+"abilities": [
+"Gain +1 health. Also gain +1 attack until next turn.",
+"Gain +2 health. Also gain +2 attack until next turn.",
+"Gain +3 health. Also gain +3 attack until next turn."
+],
+"image": "Cassowary_2x_0.png"
+},
+"Centipede": {
+"key": "Centipede",
+"tier": 3,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Gain +1 attack and +1 health times its tier until next turn.",
+"Gain +2 attack and +2 health times its tier until next turn.",
+"Gain +3 attack and +3 health times its tier until next turn."
+],
+"image": "Centipede_2x.png"
+},
+"Dimetrodon": {
+"key": "Dimetrodon",
+"tier": 3,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Summon one 5/5 friend if able. Otherwise give friends +1 attack and +1 health.",
+"Summon one 10/10 friend if able. Otherwise give friends +2 attack and +2 health.",
+"Summon one 15/15 friend if able. Otherwise give friends +3 attack and +3 health."
+],
+"image": "Dimetrodon_2x.png"
+},
+"Dodo": {
+"key": "Dodo",
+"tier": 3,
+"attack": 4,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give 50% of attack to the nearest friend ahead.",
+"Give 100% of attack to the nearest friend ahead.",
+"Give 150% of attack to the nearest friend ahead."
+],
+"image": "Dodo_2x_0.png"
+},
+"Dog": {
+"key": "Dog",
+"tier": 3,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Gain +2 attack and +1 health until next turn.",
+"Gain +4 attack and +2 health until next turn.",
+"Gain +6 attack and +3 health until next turn."
+],
+"image": "Dog_2x_0.png"
+},
+"Dolphin": {
+"key": "Dolphin",
+"tier": 3,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Deal 4 damage to the lowest health enemy.",
+"Deal 4 damage to the lowest health enemy.",
+"Deal 4 damage to the lowest health enemy."
+],
+"image": "Dolphin_2x_0.png"
+},
+"Dugong": {
+"key": "Dugong",
+"tier": 3,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give friends that aren't from your pack +2 attack and +2 health.",
+"Give friends that aren't from your pack +4 attack and +4 health.",
+"Give friends that aren't from your pack +6 attack and +6 health."
+],
+"image": "Dugong_2x.png"
+},
+"Eel": {
+"key": "Eel",
+"tier": 3,
+"attack": 4,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +50% health.",
+"Gain +100% health.",
+"Gain +150% health."
+],
+"image": "Eel_2x_0.png"
+},
+"Elephant": {
+"key": "Elephant",
+"tier": 3,
+"attack": 3,
+"health": 7,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Deal 1 damage to the nearest friend behind.",
+"Deal 1 damage to the nearest friend behind.",
+"Deal 1 damage to the nearest friend behind."
+],
+"image": "Elephant_2x_0.png"
+},
+"Emperor Tamarin": {
+"key": "EmperorTamarin",
+"tier": 3,
+"attack": 3,
+"health": 6,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Give 33% attack and health to the leftmost shop pet.",
+"Give 66% attack and health to the leftmost shop pet.",
+"Give 100% attack and health to the leftmost shop pet."
+],
+"image": "EmperorTamarin_2x_0.png"
+},
+"Farmer Pig": {
+"key": "FarmerPig",
+"tier": 3,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Feed adjacent friends one Corncob with double effect.",
+"Feed adjacent friends two Corncobs with double effect.",
+"Feed adjacent friends three Corncobs with double effect."
+],
+"image": "FarmerPig_2x.png"
+},
+"Flea": {
+"key": "Flea",
+"tier": 3,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Make the most healthy enemy Weak .",
+"Make the most healthy enemy Weak with double effect.",
+"Make the most healthy enemy Weak with triple effect."
+],
+"image": "Flea_2x_0.png"
+},
+"Flying Fish": {
+"key": "FlyingFish",
+"tier": 3,
+"attack": 5,
+"health": 2,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Give it +2 experience.",
+"Give it +4 experience.",
+"Give it +6 experience."
+],
+"image": "FlyingFish_2x.png"
+},
+"Flying Squirrel": {
+"key": "FlyingSquirrel",
+"tier": 3,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Gain +2 attack and re-summon the toy at up to level 1.",
+"Gain +4 attack and re-summon the toy at up to level 2.",
+"Gain +6 attack and re-summon the toy at up to level 3."
+],
+"image": "FlyingSquirrel_2x.png"
+},
+"Guineafowl": {
+"key": "FowlBird",
+"tier": 3,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Gain +2 trumpets.",
+"Gain +4 trumpets.",
+"Gain +6 trumpets."
+],
+"image": "FowlBird_2x.png"
+},
+"Foo Dog": {
+"key": "FuLion",
+"tier": 3,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Give future shop pets from the next tier permanent +2 health.",
+"Give future shop pets from the next tier permanent +4 health.",
+"Give future shop pets from the next tier permanent +6 health."
+],
+"image": "FuLion_2x.png"
+},
+"Fur-Bearing Trout": {
+"key": "FurBearingTrout",
+"tier": 3,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give Rambutan perk to the nearest friend behind.",
+"Give Rambutan perk to the two nearest friends behind.",
+"Give Rambutan perk to the three nearest friends behind."
+],
+"image": "FurBearingTrout_2x.png"
+},
+"Gazelle": {
+"key": "Gazelle",
+"tier": 3,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Gain +2 attack and +1 health until next turn for each gold over 10.",
+"Gain +4 attack and +2 health until next turn for each gold over 10.",
+"Gain +6 attack and +3 health until next turn for each gold over 10."
+],
+"image": "Gazelle_2x.png"
+},
+"Gerenuk": {
+"key": "Gerenuk",
+"tier": 3,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Remove the highest tier perk from one enemy.",
+"Remove the highest tier perks from two enemies.",
+"Remove the highest tier perks from three enemies."
+],
+"image": "Gerenuk_2x.png"
+},
+"Gharial": {
+"key": "Gharial",
+"tier": 3,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Choose one level 1 Gharial toy.",
+"Choose one level 2 Gharial toy.",
+"Choose one level 3 Gharial toy."
+],
+"image": "Gharial_2x.png"
+},
+"Giraffe": {
+"key": "Giraffe",
+"tier": 3,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Give the nearest friend ahead +1 attack and +1 health.",
+"Give the nearest two friends ahead +1 attack and +1 health.",
+"Give the nearest three friends ahead +1 attack and +1 health."
+],
+"image": "Giraffe_2x_0.png"
+},
+"Blue Dragon": {
+"key": "GlaucusAtlanticus",
+"tier": 3,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +1 trumpet for each friend behind and give friends ahead +1 mana.",
+"Gain +2 trumpets for each friend behind and give friends ahead +2 mana.",
+"Gain +3 trumpets for each friend behind and give friends ahead +3 mana."
+],
+"image": "GlaucusAtlanticus_2x.png"
+},
+"Great Potoo": {
+"key": "GreatPotoo",
+"tier": 3,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"If nobody has attacked, gain +3 health until next turn.",
+"If nobody has attacked, gain +6 health until next turn.",
+"If nobody has attacked, gain +9 health until next turn."
+],
+"image": "GreatPotoo_2x.png"
+},
+"Sage-Grouse": {
+"key": "GreaterSageGrouse",
+"tier": 3,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Remove its Strawberry perk to gain +3 gold.",
+"Remove its Strawberry perk to gain +3 gold.",
+"Remove its Strawberry perk to gain +3 gold."
+],
+"image": "GreaterSageGrouse_2x.png"
+},
+"Griffin": {
+"key": "Griffin",
+"tier": 3,
+"attack": 5,
+"health": 4,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Choose one level 1 toy from Griffin's collection.",
+"Choose one level 2 toy from Griffin's collection.",
+"Choose one level 3 toy from Griffin's collection."
+],
+"image": "Griffin_2x.png"
+},
+"Hades": {
+"key": "Hades",
+"tier": 3,
+"attack": 12,
+"health": 12,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Hare": {
+"key": "Hare",
+"tier": 3,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Copy a useful food perk from one random enemy.",
+"Copy a useful food perk from one random enemy.",
+"Copy a useful food perk from one random enemy."
+],
+"image": "Hare_2x.png"
+},
+"Hatching Chick": {
+"key": "HatchingChick",
+"tier": 3,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give the nearest friend ahead +3 attack and +3 health until next turn.",
+"Give the nearest friend ahead +2 attack and +2 health.",
+"Give the nearest friend ahead +1 experience."
+],
+"image": "HatchingChick_2x_0.png"
+},
+"Brain Cramp": {
+"key": "Headcrab",
+"tier": 3,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "Empty front space",
+"abilities": [
+"Jump to the front and gain +2 attack and Melon perk in battle.",
+"Jump to the front and gain +4 attack and Melon perk in battle.",
+"Jump to the front and gain +6 attack and Melon perk in battle."
+],
+"image": "Headcrab_2x.png"
+},
+"Hirola": {
+"key": "Hirola",
+"tier": 3,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 4/3 Ethiopian Wolf.",
+"Summon two 4/3 Ethiopian Wolves.",
+"Summon three 4/3 Ethiopian Wolves."
+],
+"image": "Hirola_2x.png"
+},
+"Hoopoe Bird": {
+"key": "HoopoeBird",
+"tier": 3,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Deal 2 damage to the first and last enemy.",
+"Deal 4 damage to the first and last enemy.",
+"Deal 6 damage to the first and last enemy."
+],
+"image": "HoopoeBird_2x.png"
+},
+"Jewel Caterpillar": {
+"key": "JewelCaterpillar",
+"tier": 3,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Spend 2 trumpets to increase sell value of the two back-most friends permanently by 1 gold.",
+"Spend 2 trumpets to increase sell value of the two back-most friends permanently by 2 gold.",
+"Spend 2 trumpets to increase sell value of the two back-most friends permanently by 3 gold."
+],
+"image": "JewelCaterpillar_2x.png"
+},
+"Leech": {
+"key": "Leech",
+"tier": 3,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Deal 1 damage to the nearest friend ahead and gain damage as health.",
+"Deal 2 damage to the nearest friend ahead and gain damage as health.",
+"Deal 3 damage to the nearest friend ahead and gain damage as health."
+],
+"image": "Leech_2x_0.png"
+},
+"Lucky Cat": {
+"key": "LuckyCat",
+"tier": 3,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "Level-up",
+"abilities": [
+"Gain +2 attack and +2 health now and +2 gold next turn.",
+"Gain +4 attack and +4 health now and +4 gold next turn.",
+"No ability."
+],
+"image": "LuckyCat_2x.png"
+},
+"Mana Hound": {
+"key": "ManaHound",
+"tier": 3,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give the nearest friend ahead +2 mana for each roll this turn, up to 3 rolls.",
+"Give the nearest friend ahead +4 mana for each roll this turn, up to 3 rolls.",
+"Give the nearest friend ahead +6 mana for each roll this turn, up to 3 rolls."
+],
+"image": "ManaHound_2x.png"
+},
+"Mandrake": {
+"key": "Mandrake",
+"tier": 3,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Make one tier 2 or lower enemy Dazed and prioritize <b>Faint</b> pets.",
+"Make one tier 4 or lower enemy Dazed and prioritize <b>Faint</b> pets.",
+"Make one tier 6 or lower enemy Dazed and prioritize <b>Faint</b> pets."
+],
+"image": "Mandrake_2x.png"
+},
+"Mole": {
+"key": "Mole",
+"tier": 3,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Remove the two nearest friendly perks to summon one 6/6 Mole.",
+"Remove the two nearest friendly perks to summon one 12/12 Mole.",
+"Remove the two nearest friendly perks to summon one 18/18 Mole."
+],
+"image": "Mole_2x_0.png"
+},
+"Monkey-Faced Bat": {
+"key": "MonkeyFacedBat",
+"tier": 3,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Give two random friendly pets +1 attack and +1 health.",
+"Give two random friendly pets +2 attack and +2 health.",
+"Give two random friendly pets +3 attack and +3 health."
+],
+"image": "MonkeyFacedBat_2x.png"
+},
+"Musk Ox": {
+"key": "MuskOx",
+"tier": 3,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Gain +1 attack and +2 health until next turn.",
+"Gain +2 attack and +4 health until next turn.",
+"Gain +3 attack and +6 health until next turn."
+],
+"image": "MuskOx_2x.png"
+},
+"Okapi": {
+"key": "Okapi",
+"tier": 3,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Roll",
+"abilities": [
+"Gain +1 attack and +1 health until next turn.",
+"Gain +2 attack and +2 health until next turn.",
+"Gain +3 attack and +3 health until next turn."
+],
+"image": "Okapi_2x_0.png"
+},
+"Orangutan": {
+"key": "Orangutan",
+"tier": 3,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give the lowest health friendly pet +3 health.",
+"Give the lowest health friendly pet +6 health.",
+"Give the lowest health friendly pet +9 health."
+],
+"image": "Orangutan_2x_0.png"
+},
+"Osprey": {
+"key": "Osprey",
+"tier": 3,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 2/1 Groundhog.",
+"Summon two 2/1 Groundhogs.",
+"Summon three 2/1 Groundhogs."
+],
+"image": "Osprey_2x.png"
+},
+"Ouroboros": {
+"key": "Ouroboros",
+"tier": 3,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Roll",
+"abilities": [
+"Give new shop pets +1 attack and +1 health until next turn for each roll, up to 5 rolls.",
+"Give new shop pets +2 attack and +2 health until next turn for each roll, up to 5 rolls.",
+"Give new shop pets +3 attack and +3 health until next turn for each roll, up to 5 rolls."
+],
+"image": "Ouroboros_2x.png"
+},
+"Owl": {
+"key": "Owl",
+"tier": 3,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "Owl_2x_0.png"
+},
+"Ox": {
+"key": "Ox",
+"tier": 3,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Gain Melon perk and +1 attack.",
+"Gain Melon perk and +1 attack.",
+"Gain Melon perk and +1 attack."
+],
+"image": "Ox_2x_0.png"
+},
+"Pangasius": {
+"key": "Pangasius",
+"tier": 3,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Copy ailment (or Spooked ) to the first enemy.",
+"Copy ailment (or Spooked ) to the first enemy with double effect.",
+"Copy ailment (or Spooked ) to the first enemy with triple effect."
+],
+"image": "Pangasius_2x.png"
+},
+"Pangolin": {
+"key": "Pangolin",
+"tier": 3,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give the nearest friend behind +4 health.",
+"Give the nearest friend behind +8 health.",
+"Give the nearest friend behind +12 health."
+],
+"image": "Pangolin_2x_0.png"
+},
+"Patagonian Mara": {
+"key": "PatagonianMara",
+"tier": 3,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Gain +4 trumpets and summon the Golden Retriever immediately.",
+"Gain +8 trumpets and summon the Golden Retriever immediately.",
+"Gain +12 trumpets and summon the Golden Retriever immediately."
+],
+"image": "PatagonianMara_2x.png"
+},
+"Pony": {
+"key": "Pony",
+"tier": 3,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Knock out",
+"abilities": [
+"Feed the nearest friend behind with one Better Apple.",
+"Feed the nearest friend behind with two Better Apple.",
+"Feed the nearest friend behind with three Better Apple."
+],
+"image": "Pony_2x.png"
+},
+"Porcupine": {
+"key": "Porcupine",
+"tier": 3,
+"attack": 2,
+"health": 6,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Deal 3 damage directly back.",
+"Deal 6 damage directly back.",
+"Deal 9 damage directly back."
+],
+"image": "Porcupine_2x_0.png"
+},
+"Pug": {
+"key": "Pug",
+"tier": 3,
+"attack": 5,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give the nearest friend ahead +1 experience.",
+"Give the nearest friend ahead +2 experience.",
+"Give the nearest friend ahead +3 experience."
+],
+"image": "Pug_2x_0.png"
+},
+"Purple Frog": {
+"key": "PurpleFrog",
+"tier": 3,
+"attack": 4,
+"health": 2,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Activate and disable its <b>Start of turn</b> ability until next turn.",
+"Activate and disable its <b>Start of turn</b> ability until next turn.",
+"Activate and disable its <b>Start of turn</b> ability until next turn."
+],
+"image": "PurpleFrog_2x.png"
+},
+"Pygmy Hippo": {
+"key": "PygmyHippo",
+"tier": 3,
+"attack": 2,
+"health": 7,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Deal 33% of health as damage to the least healthy enemy.",
+"Deal 33% of health as damage to the two least healthy enemies.",
+"Deal 33% of health as damage to the three least healthy enemies."
+],
+"image": "PygmyHippo_2x.png"
+},
+"Quail": {
+"key": "Quail",
+"tier": 3,
+"attack": 2,
+"health": 2,
+"rollable": false,
+"trigger": "Transformed",
+"abilities": [
+"Give front-most friend +2 attack and +2 health. Double in battle.",
+"Give front-most friend +4 attack and +4 health. Double in battle.",
+"Give front-most friend +6 attack and +6 health. Double in battle."
+],
+"image": "Quail_2x.png"
+},
+"Quail Chick": {
+"key": "QuailChick",
+"tier": 3,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "PlayedSpellOn",
+"abilities": [
+"Transform and give front-most friend +2 attack and +2 health. Double in battle.",
+"Transform and give front-most friend +4 attack and +4 health. Double in battle.",
+"Transform and give front-most friend +6 attack and +6 health. Double in battle."
+],
+"image": "QuailChick_2x.png"
+},
+"Queen Bee": {
+"key": "QueenBee",
+"tier": 3,
+"attack": 2,
+"health": 6,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Give it +3 attack and +3 health and remove ALL other Queen Bees.",
+"Give it +6 attack and +6 health and remove ALL other Queen Bees.",
+"Give it +9 attack and +9 health and remove ALL other Queen Bees."
+],
+"image": "QueenBee_2x.png"
+},
+"Quetzalcoatlus": {
+"key": "Quetzalcoatlus",
+"tier": 3,
+"attack": 4,
+"health": 6,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give the pet that knocked this out and its friends +1 attack and +1 health.",
+"Give the pet that knocked this out and its friends +2 attack and +2 health.",
+"Give the pet that knocked this out and its friends +3 attack and +3 health."
+],
+"image": "Quetzalcoatlus_2x.png"
+},
+"Rabbit": {
+"key": "Rabbit",
+"tier": 3,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "PlayedSpellOn",
+"abilities": [
+"Give them +1 health.",
+"Give them +2 health.",
+"Give them +3 health."
+],
+"image": "Rabbit_2x_0.png"
+},
+"Roloway Monkey": {
+"key": "RolowayMonkey",
+"tier": 3,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Transform the two friends ahead into level 1 <b>Faint</b> pets from tier 2 and 3.",
+"Transform the two friends ahead into level 2 <b>Faint</b> pets from tier 2 and 3.",
+"Transform the two friends ahead into level 3 <b>Faint</b> pets from tier 2 and 3."
+],
+"image": "RolowayMonkey_2x.png"
+},
+"Royal Flycatcher": {
+"key": "RoyalFlycatcher",
+"tier": 3,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Deal 4 damage to one random enemy.",
+"Deal 8 damage to one random enemy.",
+"Deal 12 damage to one random enemy."
+],
+"image": "RoyalFlycatcher_2x.png"
+},
+"Sarcastic Fringehead": {
+"key": "SarcasticFringehead",
+"tier": 3,
+"attack": 4,
+"health": 7,
+"rollable": true,
+"trigger": "PlayedSpellOn",
+"abilities": [
+"Swallow the left-most shop pet. Summon a 1/1 level 1 copy up front for the opponent on faint.",
+"Swallow the left-most shop pet. Summon a 1/1 level 2 copy up front for the opponent on faint.",
+"Swallow the left-most shop pet. Summon a 1/1 level 3 copy up front for the opponent on faint."
+],
+"image": "SarcasticFringehead_2x.png"
+},
+"Sheep": {
+"key": "Sheep",
+"tier": 3,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon two 2/2 Rams.",
+"Summon two 4/4 Rams.",
+"Summon two 6/6 Rams."
+],
+"image": "Sheep_2x_0.png"
+},
+"Silkie Chicken": {
+"key": "SilkieChicken",
+"tier": 3,
+"attack": 2,
+"health": 6,
+"rollable": true,
+"trigger": "Gain perk",
+"abilities": [
+"Give it a random tier 1 perk.",
+"Give it a random tier 2 perk.",
+"Give it a random tier 3 perk."
+],
+"image": "SilkieChicken_2x.png"
+},
+"Skeleton Dog": {
+"key": "SkeletonDog",
+"tier": 3,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give one random friend permanent +1 attack and +1 health.",
+"Give two random friends permanent +1 attack and +1 health.",
+"Give three random friends permanent +1 attack and +1 health."
+],
+"image": "SkeletonDog_2x.png"
+},
+"Slime": {
+"key": "Slime",
+"tier": 3,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 2/2 Slime for each two battles fought.",
+"Summon one 4/4 Slime for each two battles fought.",
+"Summon one 6/6 Slime for each two battles fought."
+],
+"image": "Slime_2x.png"
+},
+"Spoon-Billed Sandpiper": {
+"key": "SpoonBilledSandpiper",
+"tier": 3,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Give the nearest friend behind +2 to their lowest stat.",
+"Give the nearest two friends behind +2 to their lowest stat.",
+"Give the nearest three friends behind +2 to their lowest stat."
+],
+"image": "SpoonBilledSandpiper_2x.png"
+},
+"Sugar Glider": {
+"key": "SugarGlider",
+"tier": 3,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Stock one free Cupcake.",
+"Stock one free Cupcake with double effect.",
+"Stock one free Cupcake with triple effect."
+],
+"image": "SugarGlider_2x.png"
+},
+"Surgeon Fish": {
+"key": "SurgeonFish",
+"tier": 3,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Spend 2 trumpets to give the two nearest friends behind +4 health.",
+"Spend 2 trumpets to give the two nearest friends behind +8 health.",
+"Spend 2 trumpets to give the two nearest friends behind +12 health."
+],
+"image": "SurgeonFish_2x.png"
+},
+"Takin": {
+"key": "Takin",
+"tier": 3,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Gain +1 attack and +2 health until next turn.",
+"Gain +2 attack and +4 health until next turn.",
+"Gain +3 attack and +6 health until next turn."
+],
+"image": "Takin_2x.png"
+},
+"Tatzelwurm": {
+"key": "Tatzelwurm",
+"tier": 3,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Deal 2 damage to the first enemy. Double if the friend was level 3.",
+"Deal 4 damage to the first enemy. Double if the friend was level 3.",
+"Deal 6 damage to the first enemy. Double if the friend was level 3."
+],
+"image": "Tatzelwurm_2x.png"
+},
+"Test Evaluator5A6H": {
+"key": "TestEvaluator5A6H",
+"tier": 3,
+"attack": 5,
+"health": 6,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator6A6H": {
+"key": "TestEvaluator6A6H",
+"tier": 3,
+"attack": 6,
+"health": 6,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Toad": {
+"key": "Toad",
+"tier": 3,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Make it Weak .",
+"Make it Weak .",
+"Make it Weak ."
+],
+"image": "Toad_2x_0.png"
+},
+"Toucan": {
+"key": "Toucan",
+"tier": 3,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Copy tier 5 or lower perk (or Egg) to the nearest friend behind.",
+"Copy tier 5 or lower perk (or Egg) to the two nearest friends behind.",
+"Copy tier 5 or lower perk (or Egg) to the three nearest friends behind."
+],
+"image": "Toucan_2x_0.png"
+},
+"Tree": {
+"key": "TreeEnt",
+"tier": 3,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain Coconut perk.",
+"Gain Coconut perk.",
+"Gain Coconut perk."
+],
+"image": "TreeEnt_2x.png"
+},
+"Tree Kangaroo": {
+"key": "TreeKangaroo",
+"tier": 3,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Make the last perk-less enemy Silly and activate it.",
+"Make the last perk-less enemy Silly and activate it twice.",
+"Make the last perk-less enemy Silly and activate it thrice."
+],
+"image": "TreeKangaroo_2x.png"
+},
+"Tropical Fish": {
+"key": "TropicalFish",
+"tier": 3,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Give adjacent friends +1 health.",
+"Give adjacent friends +2 health.",
+"Give adjacent friends +3 health."
+],
+"image": "TropicalFish_2x_0.png"
+},
+"Tucuxi": {
+"key": "Tucuxi",
+"tier": 3,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Push the back-most friend to the front and give it +3 attack and +3 health in battle.",
+"Push the back-most friend to the front and give it +6 attack and +6 health in battle.",
+"Push the back-most friend to the front and give it +9 attack and +9 health in battle."
+],
+"image": "Tucuxi_2x.png"
+},
+"Tuna": {
+"key": "Tuna",
+"tier": 3,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give one random friend +1 attack and +1 health for each time this was hurt.",
+"Give one random friend +2 attack and +2 health for each time this was hurt.",
+"Give one random friend +3 attack and +3 health for each time this was hurt."
+],
+"image": "Tuna_2x.png"
+},
+"Vampire Parrot": {
+"key": "VampireParrot",
+"tier": 3,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +1 attack and +2 health for each friendly pet with a different ailment.",
+"Gain +2 attack and +4 health for each friendly pet with a different ailment.",
+"Gain +3 attack and +6 health for each friendly pet with a different ailment."
+],
+"image": "VampireParrot_2x.png"
+},
+"Wasp": {
+"key": "Wasp",
+"tier": 3,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Shop tier upgraded",
+"abilities": [
+"Gain +50% attack.",
+"Gain +100% attack.",
+"Gain +150% attack."
+],
+"image": "Wasp_2x_0.png"
+},
+"Weasel": {
+"key": "Weasel",
+"tier": 3,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Gain +1 gold on next turn.",
+"Gain +2 gold on next turn.",
+"Gain +3 gold on next turn."
+],
+"image": "Weasel_2x.png"
+},
+"Deer Lord": {
+"key": "Wendigo",
+"tier": 3,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Knock out the nearest friend ahead and stock one free Bacon.",
+"Knock out the nearest friend ahead and stock two free Bacons.",
+"Knock out the nearest friend ahead and stock three free Bacons."
+],
+"image": "Wendigo_2x.png"
+},
+"Ahuizotl": {
+"key": "Ahuizotl",
+"tier": 4,
+"attack": 3,
+"health": 6,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Summon one level 1 Ocarina.",
+"Summon one level 2 Ocarina.",
+"Summon one level 3 Ocarina."
+],
+"image": "Ahuizotl_2x.png"
+},
+"Amazon River Dolphin": {
+"key": "AmazonRiverDolphin",
+"tier": 4,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Deal 3 damage to its target, or gain +3 attack.",
+"Deal 6 damage to its target, or gain +6 attack.",
+"Deal 9 damage to its target, or gain +9 attack."
+],
+"image": "AmazonRiverDolphin_2x.png"
+},
+"Andrewsarchus": {
+"key": "Andrewsarchus",
+"tier": 4,
+"attack": 5,
+"health": 4,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Remove the most healthy unfrozen shop pet to gain 50% of its stats until next turn.",
+"Remove the most healthy unfrozen shop pet to gain 100% of its stats until next turn.",
+"Remove the most healthy unfrozen shop pet to gain 150% of its stats until next turn."
+],
+"image": "Andrewsarchus_2x.png"
+},
+"Angelshark": {
+"key": "Angelshark",
+"tier": 4,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give friends +1 to their highest stat.",
+"Give friends +2 to their highest stat.",
+"Give friends +3 to their highest stat."
+],
+"image": "Angelshark_2x.png"
+},
+"Tiger Bug": {
+"key": "AntLion",
+"tier": 4,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Empty front space",
+"abilities": [
+"Jump to the front and deal 3 damage to the two first enemies.",
+"Jump to the front and deal 6 damage to the two first enemies.",
+"Jump to the front and deal 9 damage to the two first enemies."
+],
+"image": "Antlion_2x.png"
+},
+"Anubis": {
+"key": "Anubis",
+"tier": 4,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Activate two {0} friends from tier 2 or lower front-to-back.",
+"Activate two {0} friends from tier 4 or lower front-to-back.",
+"Activate two {0} friends from tier 6 or lower front-to-back."
+],
+"image": "Anubis_2x.png"
+},
+"Tahr": {
+"key": "ArabianTahr",
+"tier": 4,
+"attack": 5,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give Mild Chili perk to the nearest friend behind.",
+"Give Mild Chili perk to the two nearest friends behind.",
+"Give Mild Chili perk to the three nearest friends behind."
+],
+"image": "ArabianTahr_2x.png"
+},
+"Bison": {
+"key": "Bison",
+"tier": 4,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Gain +2 attack and +2 health. Works for 1 Bison.",
+"Gain +4 attack and +4 health. Works for 1 Bison.",
+"Gain +6 attack and +6 health. Works for 1 Bison."
+],
+"image": "Bison_2x_0.png"
+},
+"Bloodhound": {
+"key": "Bloodhound",
+"tier": 4,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Stock one copy of it.",
+"Stock one copy of it.",
+"Stock one copy of it."
+],
+"image": "Bloodhound_2x.png"
+},
+"Blowfish": {
+"key": "Blowfish",
+"tier": 4,
+"attack": 3,
+"health": 6,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Deal 3 damage to one random enemy.",
+"Deal 6 damage to one random enemy.",
+"Deal 9 damage to one random enemy."
+],
+"image": "Blowfish_2x_0.png"
+},
+"Blue-Footed Booby": {
+"key": "BlueFootedBooby",
+"tier": 4,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Spend 4 trumpets to give nearest friend behind permanent Melon Slice .",
+"Spend 4 trumpets to give nearest friend behind permanent Melon Slice that works twice.",
+"Spend 4 trumpets to give nearest friend behind permanent Melon Slice that works thrice."
+],
+"image": "BlueFootedBooby_2x.png"
+},
+"Bonobo": {
+"key": "Bonobo",
+"tier": 4,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Transform into the front-most friend.",
+"Transform into the front-most friend.",
+"Transform into the front-most friend."
+],
+"image": "Bonobo_2x.png"
+},
+"Buffalo": {
+"key": "Buffalo",
+"tier": 4,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Gain +2 attack and +2 health until next turn.",
+"Gain +4 attack and +4 health until next turn.",
+"Gain +6 attack and +6 health until next turn."
+],
+"image": "Buffalo_2x_0.png"
+},
+"Butterfly": {
+"key": "Butterfly",
+"tier": 4,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "Transformed",
+"abilities": [
+"Copy 33% attack and health from the strongest enemy.",
+"Copy 66% attack and health from the strongest enemy.",
+"Copy 100% attack and health from the strongest enemy."
+],
+"image": "Butterfly_2x_0.png"
+},
+"Caterpillar": {
+"key": "Caterpillar",
+"tier": 4,
+"attack": 1,
+"health": 1,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Gain +1 experience.",
+"Gain +1 experience.",
+"Transform into a 1/1 Butterfly and copy stats of the strongest enemy."
+],
+"image": "Caterpillar_2x_0.png"
+},
+"Chameleon": {
+"key": "Chameleon",
+"tier": 4,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Copy friendly toy ability at up to level 1 until next turn.",
+"Copy friendly toy ability at up to level 2 until next turn.",
+"Copy friendly toy ability at up to level 3 until next turn."
+],
+"image": "Chameleon_2x.png"
+},
+"Chimera": {
+"key": "Chimera",
+"tier": 4,
+"attack": 2,
+"health": 6,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 3/3 pet. Spend mana to give it +1 attack and +2 health per 2 mana.",
+"Summon two 3/3 pets. Spend mana to give them +1 attack and +2 health per 2 mana.",
+"Summon three 3/3 pets. Spend mana to give them +1 attack and +2 health per 2 mana."
+],
+"image": "Chimera_2x.png"
+},
+"Clownfish": {
+"key": "ClownFish",
+"tier": 4,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Level-up",
+"abilities": [
+"Give it +2 attack and +2 health.",
+"Give it +4 attack and +4 health.",
+"Give it +6 attack and +6 health."
+],
+"image": "ClownFish_2x_0.png"
+},
+"Cockatoo": {
+"key": "Cockatoo",
+"tier": 4,
+"attack": 4,
+"health": 2,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Give the highest tier friend +2 attack and +2 health.",
+"Give the highest tier friend +4 attack and +4 health.",
+"Give the highest tier friend +6 attack and +6 health."
+],
+"image": "Cockatoo_2x.png"
+},
+"Crow": {
+"key": "Crow",
+"tier": 4,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Stock one Chocolate.",
+"Stock one Better Chocolate.",
+"Stock one Best Chocolate."
+],
+"image": "Crow_2x_0.png"
+},
+"Cuckoo": {
+"key": "Cuckoo",
+"tier": 4,
+"attack": 5,
+"health": 4,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Summon 1/1 bad Chicks up front for the enemy early. Can summon up to 2 per battle.",
+"Summon 1/1 bad Chicks up front for the enemy early. Can summon up to 4 per battle.",
+"Summon 1/1 bad Chicks up front for the enemy early. Can summon up to 6 per battle."
+],
+"image": "Cuckoo_2x.png"
+},
+"Cuttlefish": {
+"key": "Cuddlefish",
+"tier": 4,
+"attack": 8,
+"health": 4,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Remove 3 health from the last enemy and make it Inked .",
+"Remove 3 health from the last two enemies and make them Inked .",
+"Remove 3 health from the last three enemies and make them Inked ."
+],
+"image": "Cuddlefish_2x.png"
+},
+"Cyclops": {
+"key": "Cyclops",
+"tier": 4,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Level-up",
+"abilities": [
+"Give it +2 mana. Also give +1 experience on the first trigger this turn.",
+"Give it +4 mana. Also give +1 experience on the first two triggers this turn.",
+"Friend level-up: Give it +6 mana. Also give +1 experience on the first three triggers this turn."
+],
+"image": "Cyclops_2x.png"
+},
+"Deer": {
+"key": "Deer",
+"tier": 4,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 5/3 Bus with Chili.",
+"Summon one 10/6 Bus with Chili.",
+"Summon one 15/9 Bus with Chili."
+],
+"image": "Deer_2x_0.png"
+},
+"Deinocheirus": {
+"key": "Deinocheirus",
+"tier": 4,
+"attack": 4,
+"health": 7,
+"rollable": true,
+"trigger": "?",
+"abilities": [
+"Ailments on this work in reverse.",
+"Ailments on this work in reverse and are two times better.",
+"Ailments on this work in reverse and are three times better."
+],
+"image": "Deinocheirus_2x.png"
+},
+"Doberman": {
+"key": "Doberman",
+"tier": 4,
+"attack": 1,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +8 attack. If all friends are higher tiers, also gain Coconut perk.",
+"Gain +16 attack. If all friends are higher tiers, also gain Coconut perk.",
+"Gain +24 attack. If all friends are higher tiers, also gain Coconut perk."
+],
+"image": "Doberman_2x.png"
+},
+"Donkey": {
+"key": "Donkey",
+"tier": 4,
+"attack": 4,
+"health": 6,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Push the last enemy to the front and remove 3 attack.",
+"Push the last enemy to the front and remove 3 attack.",
+"Push the last enemy to the front and remove 3 attack."
+],
+"image": "Donkey_2x_0.png"
+},
+"Elk": {
+"key": "Elk",
+"tier": 4,
+"attack": 2,
+"health": 6,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Increase sell value of one random <b>Sell</b> friend by 2 gold.",
+"Increase sell value of one random <b>Sell</b> friend by 4 gold.",
+"Increase sell value of one random <b>Sell</b> friend by 6 gold."
+],
+"image": "Elk_2x.png"
+},
+"Fairy": {
+"key": "Fairy",
+"tier": 4,
+"attack": 1,
+"health": 1,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Choose one level 1 wondrous toy.",
+"Choose one level 2 wondrous toy.",
+"Choose one level 3 wondrous toy."
+],
+"image": "Fairy_2x.png"
+},
+"Fairy Armadillo": {
+"key": "FairyArmadillo",
+"tier": 4,
+"attack": 2,
+"health": 6,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"If still standing, gain permanent +2 health and transform into a protected ball.",
+"If still standing, gain permanent +4 health and transform into a protected ball.",
+"If still standing, gain permanent +6 health and transform into a protected ball."
+],
+"image": "FairyArmadillo_2x.png"
+},
+"Fairy Ball": {
+"key": "FairyArmadilloBall",
+"tier": 4,
+"attack": 2,
+"health": 6,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"Takes 2 less damage.",
+"Takes 4 less damage.",
+"Takes 6 less damage."
+],
+"image": "FairyArmadilloBall_2x.png"
+},
+"Falcon": {
+"key": "Falcon",
+"tier": 4,
+"attack": 5,
+"health": 5,
+"rollable": true,
+"trigger": "Knock out",
+"abilities": [
+"Summon one 3/3 level 1 copy of it.",
+"Summon one 6/6 level 2 copy of it.",
+"Summon one 9/9 level 3 copy of it."
+],
+"image": "Falcon_2x.png"
+},
+"Farmer Cat": {
+"key": "FarmerCat",
+"tier": 4,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Feed friends one Corncob.",
+"Feed friends two Corncobs.",
+"Feed friends three Corncobs."
+],
+"image": "FarmerCat_2x.png"
+},
+"Fossa": {
+"key": "Fossa",
+"tier": 4,
+"attack": 6,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Remove 1 health from the two first enemies for each roll this turn.",
+"Remove 2 health from the two first enemies for each roll this turn.",
+"Remove 3 health from the two first enemies for each roll this turn."
+],
+"image": "Fossa_2x.png"
+},
+"Gelada": {
+"key": "Gelada",
+"tier": 4,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "Charged",
+"abilities": [
+"Transform and feed one Pear to each friend.",
+"Transform and feed two Pear to each friend.",
+"Transform and feed three Pear to each friend."
+],
+"image": "Gelada_2x.png"
+},
+"Sleeping Gelada": {
+"key": "GeladaSleeping",
+"tier": 4,
+"attack": 3,
+"health": 7,
+"rollable": false,
+"trigger": "Transformed",
+"abilities": [
+"Feed one Pear to each friend.",
+"Feed two Pear to each friend.",
+"Feed three Pear to each friend."
+],
+"image": "GeladaSleeping_2x.png"
+},
+"Giant Otter": {
+"key": "GiantOtter",
+"tier": 4,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Before battle",
+"abilities": [
+"Give friends +2 attack and +5 health until after the first non-jump attack.",
+"Give friends +4 attack and +10 health until after the first non-jump attack.",
+"Give friends +6 attack and +15 health until after the first non-jump attack."
+],
+"image": "GiantOtter_2x.png"
+},
+"Giant Tortoise": {
+"key": "GiantTortoise",
+"tier": 4,
+"attack": 4,
+"health": 6,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Gain +2 health, and set attack to 4. Health can go to 100!",
+"Gain +4 health, and set attack to 8. Health can go to 100!",
+"Gain +6 health, and set attack to 12. Health can go to 100!"
+],
+"image": "GiantTortoise_2x.png"
+},
+"Goblin Shark": {
+"key": "GoblinShark",
+"tier": 4,
+"attack": 6,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Swallow the first enemy with 6 health or less. Release it with 1 health on faint.",
+"Swallow the first enemy with 12 health or less. Release it with 1 health on faint.",
+"Swallow the first enemy with 18 health or less. Release it with 1 health on faint."
+],
+"image": "GoblinShark_2x.png"
+},
+"Golden Tamarin": {
+"key": "GoldenTamarin",
+"tier": 4,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Before battle",
+"abilities": [
+"Transform into ANY useful level 1 <b>Start of Battle</b> pet from tier 5.",
+"Transform into ANY useful level 2 <b>Start of Battle</b> pet from tier 5.",
+"Transform into ANY useful level 3 <b>Start of Battle</b> pet from tier 5."
+],
+"image": "GoldenTamarin_2x.png"
+},
+"Hawk": {
+"key": "Hawk",
+"tier": 4,
+"attack": 5,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Deal 7 damage to the opposite enemy.",
+"Deal 14 damage to the opposite enemy.",
+"Deal 21 damage to the opposite enemy."
+],
+"image": "Hawk_2x_0.png"
+},
+"Hermes": {
+"key": "Hermes",
+"tier": 4,
+"attack": 12,
+"health": 12,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Hippo": {
+"key": "Hippo",
+"tier": 4,
+"attack": 4,
+"health": 6,
+"rollable": true,
+"trigger": "Knock out",
+"abilities": [
+"Gain +3 attack and +3 health.",
+"Gain +6 attack and +6 health.",
+"Gain +9 attack and +9 health."
+],
+"image": "Hippo_2x_0.png"
+},
+"Hoatzin": {
+"key": "Hoatzin",
+"tier": 4,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Remove friendly strawberries to gain +3 trumpets for each.",
+"Remove friendly strawberries to gain +6 trumpets for each.",
+"Remove friendly strawberries to gain +9 trumpets for each."
+],
+"image": "Hoatzin_2x.png"
+},
+"Humphead Wrasse": {
+"key": "HumpheadWrasse",
+"tier": 4,
+"attack": 6,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Remove 30% attack from the highest attack enemy.",
+"Remove 60% attack from the highest attack enemy.",
+"Remove 90% attack from the highest attack enemy."
+],
+"image": "HumpheadWrasse_2x.png"
+},
+"Jerboa": {
+"key": "Jerboa",
+"tier": 4,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "PlayedSpellOn",
+"abilities": [
+"Give friends +1 attack and +1 health.",
+"Give friends +2 attack and +2 health.",
+"Give friends +3 attack and +3 health."
+],
+"image": "Jerboa_2x_0.png"
+},
+"Kakapo": {
+"key": "Kakapo",
+"tier": 4,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Make the highest attack enemy Spooked and push it to the back.",
+"Make the two highest attack enemies Spooked and push them to the back.",
+"Make the three highest attack enemies Spooked and push them to the back."
+],
+"image": "Kakapo_2x.png"
+},
+"Kraken": {
+"key": "Kraken",
+"tier": 4,
+"attack": 5,
+"health": 7,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Remove 15% health from ALL other pets.",
+"Remove 30% health from ALL other pets.",
+"Remove 45% health from ALL other pets."
+],
+"image": "Kraken_2x.png"
+},
+"Leafy Sea Dragon": {
+"key": "LeafySeaDragon",
+"tier": 4,
+"attack": 7,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Remove this and give adjacent friends +1 experience and +4 health.",
+"Remove this and give adjacent friends +2 experience and +8 health.",
+"Remove this and give adjacent friends +3 experience and +12 health."
+],
+"image": "LeafySeaDragon_2x.png"
+},
+"Llama": {
+"key": "Llama",
+"tier": 4,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Gain +1 attack and +2 health.",
+"Gain +2 attack and +4 health.",
+"Gain +3 attack and +6 health."
+],
+"image": "Llama_2x_0.png"
+},
+"Lobster": {
+"key": "Lobster",
+"tier": 4,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Give it +1 attack and +2 health.",
+"Give it +2 attack and +4 health.",
+"Give it +3 attack and +6 health."
+],
+"image": "Lobster_2x_0.png"
+},
+"Locust": {
+"key": "Locust",
+"tier": 4,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one friend and feed it with random food for every food eaten this turn.",
+"Summon two friends and feed them with random food for every food eaten this turn.",
+"Summon three friends and feed them with random food for every food eaten this turn."
+],
+"image": "Locust_2x.png"
+},
+"Longcomb Sawfish": {
+"key": "LongcombSawfish",
+"tier": 4,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Gain +4 health and remove 4 health from all enemies.",
+"Gain +8 health and remove 8 health from all enemies.",
+"Gain +12 health and remove 12 health from all enemies."
+],
+"image": "LongcombSawfish_2x.png"
+},
+"Lynx": {
+"key": "Lynx",
+"tier": 4,
+"attack": 5,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Deal damage to one random enemy equal to the sum of all friendly levels.",
+"Deal damage to two random enemies equal to the sum of all friendly levels.",
+"Deal damage to three random enemies equal to the sum of all friendly levels."
+],
+"image": "Lynx_2x_0.png"
+},
+"Manatee": {
+"key": "Manatee",
+"tier": 4,
+"attack": 2,
+"health": 11,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Take 5 damage and give the nearest friend ahead +2 attack and +1 health.",
+"Take 5 damage and give the nearest friend ahead +4 attack and +2 health.",
+"Take 5 damage and give the nearest friend ahead +6 attack and +3 health."
+],
+"image": "Manatee_2x.png"
+},
+"Manta Ray": {
+"key": "MantaRay",
+"tier": 4,
+"attack": 5,
+"health": 7,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Gain +2 gold next turn.",
+"Gain +4 gold next turn.",
+"Gain +6 gold next turn."
+],
+"image": "MantaRay_2x.png"
+},
+"Microbe": {
+"key": "Microbe",
+"tier": 4,
+"attack": 4,
+"health": 1,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Make ALL pets within 3 spaces Weak .",
+"Make ALL pets within 6 spaces Weak .",
+"Make ALL pets within 9 spaces Weak ."
+],
+"image": "Microbe_2x_0.png"
+},
+"Mimic": {
+"key": "Mimic",
+"tier": 4,
+"attack": 3,
+"health": 8,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Gain +1 gold on next turn.",
+"Gain +2 gold on next turn.",
+"Gain +3 gold on next turn."
+],
+"image": "Mimic_2x.png"
+},
+"Minotaur": {
+"key": "Minotaur",
+"tier": 4,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Gain +1 attack and +1 health for each of the friend's level.",
+"Gain +2 attack and +2 health for each of the friend's level.",
+"Gain +3 attack and +3 health for each of the friend's level."
+],
+"image": "Minotaur_2x.png"
+},
+"Old Mouse": {
+"key": "OldMouse",
+"tier": 4,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Choose one level 1 nostalgic toy.",
+"Choose one level 2 nostalgic toy.",
+"Choose one level 3 nostalgic toy."
+],
+"image": "OldMouse_2x.png"
+},
+"Parrot": {
+"key": "Parrot",
+"tier": 4,
+"attack": 4,
+"health": 2,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Copy ability from the nearest pet ahead as level 1 until next turn.",
+"Copy ability from the nearest pet ahead as level 2 until next turn.",
+"Copy ability from the nearest pet ahead as level 3 until next turn."
+],
+"image": "Parrot_2x_0.png"
+},
+"Pegasus": {
+"key": "Pegasus",
+"tier": 4,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Give three friends +1 attack until next turn.",
+"Give three friends +2 attack until next turn.",
+"Give three friends +3 attack until next turn."
+],
+"image": "Pegasus_2x.png"
+},
+"Penguin": {
+"key": "Penguin",
+"tier": 4,
+"attack": 2,
+"health": 3,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Give two level 2 or higher friends +1 attack and +1 health.",
+"Give two level 2 or higher friends +2 attack and +2 health.",
+"Give two level 2 or higher friends +3 attack and +3 health."
+],
+"image": "Penguin_2x_0.png"
+},
+"Platybelodon": {
+"key": "Platybelodon",
+"tier": 4,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +1 trumpet for each roll (max 8) this turn.",
+"Gain +2 trumpets for each roll (max 8) this turn.",
+"Gain +3 trumpets for each roll (max 8) this turn."
+],
+"image": "Platybelodon_2x.png"
+},
+"Platypus": {
+"key": "Platypus",
+"tier": 4,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Composite",
+"abilities": [
+"Summon one 3/2 level 1 Duck and Beaver.",
+"Summon one 6/4 level 2 Duck and Beaver.",
+"Summon one 9/6 level 3 Duck and Beaver."
+],
+"image": "Platypus_2x_0.png"
+},
+"Poison Dart Frog": {
+"key": "PoisonDartFrog",
+"tier": 4,
+"attack": 5,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Deal 4 damage to the highest health enemy.",
+"Deal 8 damage to the highest health enemy.",
+"Deal 12 damage to the highest health enemy."
+],
+"image": "PoisonDartFrog_2x.png"
+},
+"Poodle Moth": {
+"key": "PoodleMoth",
+"tier": 4,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Transformed",
+"abilities": [
+"Give it +3 experience.",
+"Give it +3 experience.",
+"Give it +3 experience."
+],
+"image": "PoodleMoth_2x.png"
+},
+"Praying Mantis": {
+"key": "PrayingMantis",
+"tier": 4,
+"attack": 7,
+"health": 2,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Deal 50 damage to adjacent friends and gain +2 attack and +2 health.",
+"Deal 50 damage to adjacent friends and gain +4 attack and +4 health.",
+"Deal 50 damage to adjacent friends and gain +6 attack and +6 health."
+],
+"image": "PrayingMantis_2x_0.png"
+},
+"Puppy": {
+"key": "Puppy",
+"tier": 4,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Choose one level 1 Puppy toy.",
+"Choose one level 2 Puppy toy.",
+"Choose one level 3 Puppy toy."
+],
+"image": "Puppy_2x_0.png"
+},
+"Red Lipped Batfish": {
+"key": "RedLippedBatfish",
+"tier": 4,
+"attack": 5,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Transform the opposite enemy into ANY random <b>Faint</b> pet from one tier below.",
+"Transform the opposite enemy into ANY random <b>Faint</b> pet from two tiers below.",
+"Transform the opposite enemy into ANY random <b>Faint</b> pet from three tiers below."
+],
+"image": "RedLippedBatfish_2x.png"
+},
+"Roc": {
+"key": "Roc",
+"tier": 4,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give one friend ahead +2 mana. Repeat 3 times and spread evenly.",
+"Give one friend ahead +2 mana. Repeat 6 times and spread evenly.",
+"Give one friend ahead +2 mana. Repeat 9 times and spread evenly."
+],
+"image": "Roc_2x.png"
+},
+"Rootling": {
+"key": "Rootler",
+"tier": 4,
+"attack": 1,
+"health": 8,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give two friends with less health than this +1 attack and +1 health.",
+"Give two friends with less health than this +2 attack and +2 health.",
+"Give two friends with less health than this +3 attack and +3 health."
+],
+"image": "Rootler_2x.png"
+},
+"Ruspoli's Turaco": {
+"key": "RuspolisTuraco",
+"tier": 4,
+"attack": 1,
+"health": 6,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Replace its strawberry with +5 mana.",
+"Replace its strawberry with +10 mana.",
+"Replace its strawberry with +15 mana."
+],
+"image": "RuspolisTuraco_2x.png"
+},
+"Saiga Antelope": {
+"key": "SaigaAntelope",
+"tier": 4,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Gain +3 trumpets.",
+"Gain +6 trumpets.",
+"Gain +9 trumpets."
+],
+"image": "SaigaAntelope_2x.png"
+},
+"Worm of Sand": {
+"key": "Sandworm",
+"tier": 4,
+"attack": 4,
+"health": 1,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give adjacent friends +1 attack and +1 health for every 4 roll, up to 8 rolls.",
+"Give adjacent friends +2 attack and +2 health for every 4 roll, up to 8 rolls.",
+"Give adjacent friends +3 attack and +3 health for every 4 roll, up to 8 rolls."
+],
+"image": "Sandworm_2x.png"
+},
+"Leaf Gecko": {
+"key": "SatanicLeafTailedGecko",
+"tier": 4,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give random ailments to ANY three random pets. Double the effect on enemies.",
+"Give random ailments to ANY six random pets. Double the effect on enemies.",
+"Give random ailments to ANY nine random pets. Double the effect on enemies."
+],
+"image": "SatanicLeafTailedGecko_2x.png"
+},
+"Sea Anemone": {
+"key": "SeaAnemone",
+"tier": 4,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"If it was a {0} pet, give one random friend +1 attack and +1 health.",
+"If it was a {0} pet, give one random friend +2 attack and +2 health.",
+"If it was a {0} pet, give one random friend +3 attack and +3 health."
+],
+"image": "SeaAnemone_2x.png"
+},
+"Seagull": {
+"key": "Seagull",
+"tier": 4,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Copy this pet's food perk to it.",
+"Copy this pet's food perk to it.",
+"Copy this pet's food perk to it."
+],
+"image": "Seagull_2x_0.png"
+},
+"Sealion": {
+"key": "Sealion",
+"tier": 4,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give friends behind +1 attack and friends ahead +1 health.",
+"Give friends behind +2 attack and friends ahead +2 health.",
+"Give friends behind +3 attack and friends ahead +3 health."
+],
+"image": "Sealion_2x.png"
+},
+"Abomination": {
+"key": "Shoggoth",
+"tier": 4,
+"attack": 6,
+"health": 5,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Swallow and copy the left-most unfrozen shop pet until next turn.",
+"Swallow and copy the two left-most unfrozen and different shop pets until next turn.",
+"Swallow and copy the three left-most unfrozen and different shop pets until next turn."
+],
+"image": "Shoggoth_2x.png"
+},
+"Siamese": {
+"key": "Siamese",
+"tier": 4,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give adjacent pets +1 attack. Also +1 health if the shop has discounted food.",
+"Give adjacent pets +2 attack. Also +2 health if the shop has discounted food.",
+"Give adjacent pets +3 attack. Also +3 health if the shop has discounted food."
+],
+"image": "Siamese_2x.png"
+},
+"Skunk": {
+"key": "Skunk",
+"tier": 4,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Remove 33% health from the highest health enemy.",
+"Remove 66% health from the highest health enemy.",
+"Remove 99% health from the highest health enemy."
+],
+"image": "Skunk_2x_0.png"
+},
+"Slug": {
+"key": "Slug",
+"tier": 4,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 2/2 Smaller Slug that summons one 1/1 Smallest Slug.",
+"Summon one 4/4 Smaller Slug that summons one 2/2 Smallest Slug.",
+"Summon one 6/6 Smaller Slug that summons one 3/3 Smallest Slug."
+],
+"image": "Slug_2x.png"
+},
+"Sparrow": {
+"key": "Sparrow",
+"tier": 4,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Friendly Strawberries block 5 damage twice, or ailments once.",
+"Friendly Strawberries block 10 damage twice, or ailments once.",
+"Friendly Strawberries block 15 damage twice, or ailments once."
+],
+"image": "Sparrow_2x.png"
+},
+"Spiny Bush Viper": {
+"key": "SpinyBushViper",
+"tier": 4,
+"attack": 5,
+"health": 2,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Deal 1 damage to two random enemies and multiply damage by the distance.",
+"Deal 2 damage to two random enemies and multiply damage by the distance.",
+"Deal 3 damage to two random enemies and multiply damage by the distance."
+],
+"image": "SpinyBushViper_2x.png"
+},
+"Squirrel": {
+"key": "Squirrel",
+"tier": 4,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Discount all shop food by 1 gold.",
+"Discount all shop food by 2 gold.",
+"Discount all shop food by 3 gold."
+],
+"image": "Squirrel_2x_0.png"
+},
+"Tardigrade": {
+"key": "Tardigrade",
+"tier": 4,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 3/3 level 1 Tardigrade and make it Dazed .",
+"Summon one 6/6 level 2 Tardigrade and make it Dazed .",
+"Summon one 9/9 level 3 Tardigrade and make it Dazed ."
+],
+"image": "Tardigrade_0.png"
+},
+"Tasmanian Devil": {
+"key": "TasmanianDevil",
+"tier": 4,
+"attack": 1,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Make the lowest attack enemy 5x\\xa0Spooked and jump-attack it.",
+"Make the lowest attack enemy 10x\\xa0Spooked and jump-attack it.",
+"Make the lowest attack enemy 15x\\xa0Spooked and jump-attack it."
+],
+"image": "TasmanianDevil_2x.png"
+},
+"Test Evaluator11A11H": {
+"key": "TestEvaluator11A11H",
+"tier": 4,
+"attack": 11,
+"health": 11,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator7A7H": {
+"key": "TestEvaluator7A7H",
+"tier": 4,
+"attack": 7,
+"health": 7,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator8A8H": {
+"key": "TestEvaluator8A8H",
+"tier": 4,
+"attack": 8,
+"health": 8,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator9A10H": {
+"key": "TestEvaluator9A10H",
+"tier": 4,
+"attack": 9,
+"health": 10,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Tandgnost": {
+"key": "ThorGoat1",
+"tier": 4,
+"attack": 6,
+"health": 2,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give one random friendly Tandgrisner +3 health. Can also...",
+"Give one random friendly Tandgrisner +6 health. Can also...",
+"Give one random friendly Tandgrisner +9 health. Can also..."
+],
+"image": "ThorGoat1_2x.png"
+},
+"Tandgrisner": {
+"key": "ThorGoat2",
+"tier": 4,
+"attack": 2,
+"health": 6,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give one random friendly Tandgnost +3 attack. Can also...",
+"Give one random friendly Tandgnost +6 attack. Can also...",
+"Give one random friendly Tandgnost +9 attack. Can also..."
+],
+"image": "ThorGoat2_2x.png"
+},
+"Tand & Tand": {
+"key": "ThorGoats",
+"tier": 4,
+"attack": 1,
+"health": 1,
+"rollable": false,
+"trigger": "Transformed",
+"abilities": [
+"Summon a level 1 Thunder Hammer.",
+"Summon a level 2 Thunder Hammer.",
+"Summon a level 3 Thunder Hammer."
+],
+"image": "ThorGoats_2x.png"
+},
+"Trout": {
+"key": "Trout",
+"tier": 4,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Gain its sell value as health.",
+"Gain double its sell value as health.",
+"Gain triple its sell value as health."
+],
+"image": "Trout_2x.png"
+},
+"Turtle": {
+"key": "Turtle",
+"tier": 4,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give Melon perk to the nearest friend behind.",
+"Give Melon perk to the two nearest friends behind.",
+"Give Melon perk to the three nearest friends behind."
+],
+"image": "Turtle_2x_0.png"
+},
+"Unicorn": {
+"key": "Unicorn",
+"tier": 4,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Gain perk",
+"abilities": [
+"Replace it with permanent +2 attack and +2 health.",
+"Replace it with permanent +2 attack and +2 health.",
+"Replace it with permanent +2 attack and +2 health."
+],
+"image": "Unicorn_0.png"
+},
+"Vaquita": {
+"key": "Vaquita",
+"tier": 4,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Gain +50% trumpets, and minimum +4 trumpets.",
+"Gain +100% trumpets, and minimum +8 trumpets.",
+"Gain +150% trumpets, and minimum +12 trumpets."
+],
+"image": "Vaquita_2x.png"
+},
+"Whale": {
+"key": "Whale",
+"tier": 4,
+"attack": 3,
+"health": 7,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Swallow the nearest friend ahead and release it at level 1 on faint.",
+"Swallow the nearest friend ahead and release it at level 2 on faint.",
+"Swallow the nearest friend ahead and release it at level 3 on faint."
+],
+"image": "Whale_2x_0.png"
+},
+"Whale Shark": {
+"key": "WhaleShark",
+"tier": 4,
+"attack": 2,
+"health": 6,
+"rollable": true,
+"trigger": "Gain perk",
+"abilities": [
+"Remove it and gain +1 attack and +1 health. Triple in battle.",
+"Remove it and gain +2 attack and +2 health. Triple in battle.",
+"Remove it and gain +3 attack and +3 health. Triple in battle."
+],
+"image": "WhaleShark_2x.png"
+},
+"Racket Tail": {
+"key": "WhiteBootedRacketTail",
+"tier": 4,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Give it the Strawberry perk and +5 attack.",
+"Give it the Strawberry perk and +5 attack.",
+"Give it the Strawberry perk and +5 attack."
+],
+"image": "WhiteBootedRacketTail_2x.png"
+},
+"Visitor": {
+"key": "Xenomorph",
+"tier": 4,
+"attack": 7,
+"health": 5,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Make ALL pets within one space Icky .",
+"Make ALL pets within two spaces Icky .",
+"Make ALL pets within three spaces Icky ."
+],
+"image": "Xenomorph_2x.png"
+},
+"Yeti Crab": {
+"key": "YetiCrab",
+"tier": 4,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Lose perk",
+"abilities": [
+"Give it Melon Slice if friendly, or deal 6 damage if enemy. Works 1 time per battle.",
+"Give it Melon Slice if friendly, or deal 6 damage if enemy. Works 2 times per battle.",
+"Give it Melon Slice if friendly, or deal 6 damage if enemy. Works 3 times per battle."
+],
+"image": "YetiCrab_2x.png"
+},
+"Amalgamation": {
+"key": "Amalgam",
+"tier": 5,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Give it +3 attack and +4 mana and Spooked .",
+"Give it +6 attack and +8 mana and Spooked .",
+"Give it +9 attack and +12 mana and Spooked ."
+],
+"image": "Amalgam_2x.png"
+},
+"Armadillo": {
+"key": "Armadillo",
+"tier": 5,
+"attack": 4,
+"health": 8,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give ALL pets +8 health.",
+"Give ALL pets +16 health.",
+"Give ALL pets +24 health."
+],
+"image": "Armadillo_2x_0.png"
+},
+"Athena": {
+"key": "Athena",
+"tier": 5,
+"attack": 7,
+"health": 18,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Axolotl": {
+"key": "Axolotl",
+"tier": 5,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Gain perk",
+"abilities": [
+"Give it permanent +1 attack and +1 health.",
+"Give it permanent +2 attack and +2 health.",
+"Give it permanent +3 attack and +3 health."
+],
+"image": "Axolotl_2x.png"
+},
+"Aye-aye": {
+"key": "AyeAye",
+"tier": 5,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Summon two Lemurs and give all friends +3 attack and +3 health.",
+"Summon two Lemurs and give all friends +6 attack and +6 health.",
+"Summon two Lemurs and give all friends +9 attack and +9 health."
+],
+"image": "AyeAye_2x.png"
+},
+"Bad Dog": {
+"key": "BadDog",
+"tier": 5,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Choose one level 1 toy that brings doom and chaos!",
+"Choose one level 2 toy that brings doom and chaos!",
+"Choose one level 3 toy that brings doom and chaos!"
+],
+"image": "BadDog_2x.png"
+},
+"Banggai Cardinalfish": {
+"key": "BanggaiCardinalfish",
+"tier": 5,
+"attack": 4,
+"health": 7,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Remove 6 attack from ALL other pets to a minimum of 4 attack.",
+"Remove 12 attack from ALL other pets to a minimum of 4 attack.",
+"Remove 18 attack from ALL other pets to a minimum of 4 attack."
+],
+"image": "BanggaiCardinalfish_2x.png"
+},
+"Blobfish": {
+"key": "Blobfish",
+"tier": 5,
+"attack": 2,
+"health": 10,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give the nearest friend behind +1 experience. Give to one more friend in battle.",
+"Give the nearest friend behind +2 experience. Give to one more friend in battle.",
+"Give the nearest friend behind +3 experience. Give to one more friend in battle."
+],
+"image": "Blobfish_2x_0.png"
+},
+"Blue Jay": {
+"key": "BlueJay",
+"tier": 5,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give three random friends +1 attack and +1 health for each food this has eaten this turn.",
+"Give three random friends +2 attack and +2 health for each food this has eaten this turn.",
+"Give three random friends +3 attack and +3 health for each food this has eaten this turn."
+],
+"image": "BlueJay_2x.png"
+},
+"Blue Ringed Octopus": {
+"key": "BlueRingedOctopus",
+"tier": 5,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Give friends +1 attack and +1 health.",
+"Give friends +2 attack and +2 health.",
+"Give friends +3 attack and +3 health."
+],
+"image": "BlueRingedOctopus_2x.png"
+},
+"Boitata": {
+"key": "Boitata",
+"tier": 5,
+"attack": 2,
+"health": 12,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Make the target Crisp .",
+"Make the target Crisp .",
+"Make the target Crisp ."
+],
+"image": "Boitata_2x.png"
+},
+"Brahma Chicken": {
+"key": "BrahmaChicken",
+"tier": 5,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give three friends that dealt damage this battle permanent +1 attack and +1 health.",
+"Give three friends that dealt damage this battle permanent +2 attack and +2 health.",
+"Give three friends that dealt damage this battle permanent +3 attack and +3 health."
+],
+"image": "BrahmaChicken_2x.png"
+},
+"Chicken": {
+"key": "Chicken",
+"tier": 5,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Give future shop pets +1 attack and +1 health.",
+"Give future shop pets +2 attack and +2 health.",
+"Give future shop pets +3 attack and +3 health."
+],
+"image": "Chicken_2x_0.png"
+},
+"Cow": {
+"key": "Cow",
+"tier": 5,
+"attack": 4,
+"health": 6,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Replace shop food with two free Milk.",
+"Replace shop food with two free Better Milk.",
+"Replace shop food with two free Best Milk."
+],
+"image": "Cow_2x_0.png"
+},
+"Crane": {
+"key": "Crane",
+"tier": 5,
+"attack": 6,
+"health": 5,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Give it Melon perk and +5 attack.",
+"Give it Melon perk and +5 attack.",
+"Give it Melon perk and +5 attack."
+],
+"image": "Crane_2x.png"
+},
+"Crocodile": {
+"key": "Crocodile",
+"tier": 5,
+"attack": 8,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Deal 8 damage to the last enemy.",
+"Deal 8 damage to the last enemy.",
+"Deal 8 damage to the last enemy."
+],
+"image": "Crocodile_2x_0.png"
+},
+"Dragonfly": {
+"key": "Dragonfly",
+"tier": 5,
+"attack": 4,
+"health": 2,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give +1 attack and +1 health to one friend of each level.",
+"Give +2 attack and +2 health to one friend of each level.",
+"Give +3 attack and +3 health to one friend of each level."
+],
+"image": "Dragonfly_2x_0.png"
+},
+"Eagle": {
+"key": "Eagle",
+"tier": 5,
+"attack": 6,
+"health": 5,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 5/5 level 1 pet from the next shop tier.",
+"Summon one 10/10 level 2 pet from the next shop tier.",
+"Summon one 15/15 level 3 pet from the next shop tier."
+],
+"image": "Eagle_2x_0.png"
+},
+"Egyptian Vulture": {
+"key": "EgyptianVulture",
+"tier": 5,
+"attack": 7,
+"health": 4,
+"rollable": true,
+"trigger": "Knock out",
+"abilities": [
+"Activate ability on the nearest {0} friend behind.",
+"Activate ability on the nearest {0} friend behind.",
+"Activate ability on the nearest {0} friend behind."
+],
+"image": "EgyptianVulture_2x.png"
+},
+"Emu": {
+"key": "Emu",
+"tier": 5,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Empty front space",
+"abilities": [
+"Give nearest friend ahead +4 health and move it to the front in battle.",
+"Give nearest friend ahead +8 health and move it to the front in battle.",
+"Give nearest friend ahead +12 health and move it to the front in battle."
+],
+"image": "Emu_2x.png"
+},
+"Estemmenosuchus": {
+"key": "Estemmenosuchus",
+"tier": 5,
+"attack": 4,
+"health": 6,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 3/3 friend with +1 attack and +1 health for each ailment gained.",
+"Summon two 3/3 friends with +1 attack and +1 health for each ailment gained.",
+"Summon three 3/3 friends with +1 attack and +1 health for each ailment gained."
+],
+"image": "Estemmenosuchus_2x.png"
+},
+"Nessie?": {
+"key": "FakeNessie",
+"tier": 5,
+"attack": 1,
+"health": 2,
+"rollable": false,
+"trigger": "Faint",
+"abilities": [
+"",
+"",
+""
+],
+"image": "FakeNessie_2x.png"
+},
+"Farmer Crow": {
+"key": "FarmerCrow",
+"tier": 5,
+"attack": 6,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Feed three Corncobs with triple effect to the nearest friend behind.",
+"Feed three Corncobs with triple effect to the nearest two friends behind.",
+"Feed three Corncobs with triple effect to the nearest three friends behind."
+],
+"image": "FarmerCrow_2x.png"
+},
+"Fire Ant": {
+"key": "FireAnt",
+"tier": 5,
+"attack": 8,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give attack to the highest tier friend.",
+"Give attack to the two highest tier friends.",
+"Give attack to the three highest tier friends."
+],
+"image": "FireAnt_2x.png"
+},
+"Adult Flounder": {
+"key": "FlounderAdult",
+"tier": 5,
+"attack": 2,
+"health": 4,
+"rollable": false,
+"trigger": "Transformed",
+"abilities": [
+"Give two back-most friends 1 experience.",
+"Give two back-most friends 2 experience.",
+"Give two back-most friends 3 experience."
+],
+"image": "FlounderAdult_2x.png"
+},
+"Flounder": {
+"key": "FlounderYoung",
+"tier": 5,
+"attack": 2,
+"health": 4,
+"rollable": true,
+"trigger": "Charged",
+"abilities": [
+"Transform and give the two back-most friends 1 experience.",
+"Transform and give the two back-most friends 2 experience.",
+"Transform and give the two back-most friends 3 experience."
+],
+"image": "FlounderYoung_2x.png"
+},
+"Fox": {
+"key": "Fox",
+"tier": 5,
+"attack": 6,
+"health": 4,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Steal the right-most shop food.",
+"Steal the right-most shop food and double its attack and health effects.",
+"Steal the right-most shop food and triple its attack and health effects."
+],
+"image": "Fox_2x_0.png"
+},
+"Geometric Tortoise": {
+"key": "GeometricTortoise",
+"tier": 5,
+"attack": 3,
+"health": 10,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Deal 33% of damage taken as damage to one random enemy.",
+"Deal 66% of damage taken as damage to one random enemy.",
+"Deal 100% of damage taken as damage to one random enemy."
+],
+"image": "GeometricTortoise_2x.png"
+},
+"Giant Isopod": {
+"key": "GiantIsopod",
+"tier": 5,
+"attack": 5,
+"health": 6,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give friends +2 health. Spend 2 trumpets to give 1 more health in the future.",
+"Give friends +4 health. Spend 2 trumpets to give 2 more health in the future.",
+"Give friends +6 health. Spend 2 trumpets to give 3 more health in the future."
+],
+"image": "GiantIsopod_2x.png"
+},
+"Giant Pangasius": {
+"key": "GiantPangasius",
+"tier": 5,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Deal 4 damage to one random enemy for each friendly transformation this turn.",
+"Deal 8 damage to one random enemy for each friendly transformation this turn.",
+"Deal 12 damage to one random enemy for each friendly transformation this turn."
+],
+"image": "GiantPangasius_2x.png"
+},
+"Hamster": {
+"key": "Hamster",
+"tier": 5,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Roll",
+"abilities": [
+"Gain one free roll.",
+"Gain one free roll.",
+"Gain one free roll."
+],
+"image": "Hamster_2x_0.png"
+},
+"Hawaiian Monk Seal": {
+"key": "HawaiianMonkSeal",
+"tier": 5,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Give three random friends that fainted last battle +2 health.",
+"Give three random friends that fainted last battle +4 health.",
+"Give three random friends that fainted last battle +6 health."
+],
+"image": "HawaiianMonkSeal_2x.png"
+},
+"Hippocampus": {
+"key": "Hippocampus",
+"tier": 5,
+"attack": 4,
+"health": 6,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Gain +1 mana for each roll this turn.",
+"Gain +2 mana for each roll this turn.",
+"Gain +3 mana for each roll this turn."
+],
+"image": "Hippocampus_2x.png"
+},
+"Hippogriff": {
+"key": "Hippogriff",
+"tier": 5,
+"attack": 5,
+"health": 5,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "Hippogriff_2x.png"
+},
+"Hyena": {
+"key": "Hyena",
+"tier": 5,
+"attack": 5,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Swap attack and health of ALL pets.",
+"Shuffle positions of ALL pets.",
+"Swap attack and health and shuffle positions of ALL pets."
+],
+"image": "Hyena_2x_0.png"
+},
+"Ibex": {
+"key": "Ibex",
+"tier": 5,
+"attack": 6,
+"health": 7,
+"rollable": true,
+"trigger": "Composite",
+"abilities": [
+"Remove 70% health from it. Works on one enemy per battle.",
+"Remove 70% health from it. Works on two different enemies per battle.",
+"Remove 70% health from it. Works on three different enemies per battle."
+],
+"image": "Ibex_2x.png"
+},
+"Jackal": {
+"key": "Jackal",
+"tier": 5,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Pet flung",
+"abilities": [
+"Set attack and health to 13.",
+"Set attack and health to 26.",
+"Set attack and health to 39."
+],
+"image": "Jackal_2x.png"
+},
+"Kappa": {
+"key": "Kappa",
+"tier": 5,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one random 14/16 pet from tier 3 up front for you and the opponent.",
+"Summon two random 14/16 pets from tier 3 up front for you and the opponent.",
+"Summon three random 14/16 pets from tier 3 up front for you and the opponent."
+],
+"image": "Kappa_2x.png"
+},
+"Kitsune": {
+"key": "Kitsune",
+"tier": 5,
+"attack": 2,
+"health": 7,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Transfer all friendly mana + 2 to nearest friend ahead.",
+"Transfer all friendly mana + 4 to nearest friend ahead.",
+"Transfer all friendly mana + 6 to nearest friend ahead."
+],
+"image": "Kitsune_2x.png"
+},
+"Loveland Frogman": {
+"key": "LovelandFrogman",
+"tier": 5,
+"attack": 1,
+"health": 5,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Give it +1 attack and +2 health once. Permanent if it jumped.",
+"Give it +2 attack and +4 health once. Permanent if it jumped.",
+"Give it +3 attack and +6 health once. Permanent if it jumped."
+],
+"image": "LovelandFrogman_2x.png"
+},
+"Lusca": {
+"key": "Lusca",
+"tier": 5,
+"attack": 7,
+"health": 5,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Spend mana to remove 1 attack and health per mana from one random enemy.",
+"Spend mana to remove 1 attack and health per mana from two random enemies.",
+"Spend mana to remove 1 attack and health per mana from three random enemies."
+],
+"image": "Lusca_2x.png"
+},
+"Macaque": {
+"key": "Macaque",
+"tier": 5,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Summon one 12/12 Orangutan with the same food perk as this.",
+"Summon one 24/24 Orangutan with the same food perk as this.",
+"Summon one 36/36 Orangutan with the same food perk as this."
+],
+"image": "Macaque_2x.png"
+},
+"Maltese": {
+"key": "Maltese",
+"tier": 5,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Convert up to 24 trumpets into double mana and spread it evenly to friends.",
+"Convert up to 24 trumpets into triple mana and spread it evenly to friends.",
+"Convert up to 24 trumpets into quadruple mana and spread it evenly to friends."
+],
+"image": "Maltese_2x.png"
+},
+"Marine Iguana": {
+"key": "MarineIguana",
+"tier": 5,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Give it Melon . Works on one friend per turn.",
+"Give it Melon . Works on two different friends per turn.",
+"Give it Melon . Works on three different friends per turn."
+],
+"image": "MarineIguana_2x.png"
+},
+"Monkey": {
+"key": "Monkey",
+"tier": 5,
+"attack": 1,
+"health": 2,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give front-most friendly pet +2 attack and +2 health.",
+"Give front-most friendly pet +4 attack and +4 health.",
+"Give front-most friendly pet +6 attack and +6 health."
+],
+"image": "Monkey_2x_0.png"
+},
+"Moose": {
+"key": "Moose",
+"tier": 5,
+"attack": 5,
+"health": 6,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Unfreeze shop and give one random friend +3 health for each tier 1 shop pet.",
+"Unfreeze shop and give one random friend +6 health for each tier 1 shop pet.",
+"Unfreeze shop and give one random friend +9 health for each tier 1 shop pet."
+],
+"image": "Moose_2x_0.png"
+},
+"Mosasaurus": {
+"key": "Mosasaurus",
+"tier": 5,
+"attack": 5,
+"health": 6,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Give adjacent friends +2 attack and +3 health.",
+"Give adjacent friends +4 attack and +6 health.",
+"Give adjacent friends +6 attack and +9 health."
+],
+"image": "Mosasaurus_2x.png"
+},
+"Namazu": {
+"key": "Namazu",
+"tier": 5,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Spend mana to gain 1 trumpet for each mana.",
+"Spend mana to gain 2 trumpets for each mana.",
+"Spend mana to gain 3 trumpets for each mana."
+],
+"image": "Namazu_2x.png"
+},
+"Nessie": {
+"key": "Nessie",
+"tier": 5,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 3/3 Boat. If it's your first Boat this battle, give it +1 and +1 for each roll.",
+"Summon one 6/6 Boat. If it's your first Boat this battle, give it +2 and +2 for each roll.",
+"Summon one 9/9 Boat. If it's your first Boat this battle, give it +3 and +3 for each roll."
+],
+"image": "Nessie_2x.png"
+},
+"Nurikabe": {
+"key": "Nurikabe",
+"tier": 5,
+"attack": 5,
+"health": 6,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Takes 4 less damage.",
+"Takes 8 less damage.",
+"Takes 12 less damage."
+],
+"image": "Nurikabe_2x.png"
+},
+"Nurse Shark": {
+"key": "NurseShark",
+"tier": 5,
+"attack": 5,
+"health": 7,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Spend up to 6 trumpets and deal triple as damage to one random enemy.",
+"Spend up to 6 trumpets and deal triple as damage to two random enemies.",
+"Spend up to 6 trumpets and deal triple as damage to three random enemies."
+],
+"image": "NurseShark_2x_0.png"
+},
+"Nyala": {
+"key": "Nyala",
+"tier": 5,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Gain +8 trumpets.",
+"Gain +16 trumpets.",
+"Gain +24 trumpets."
+],
+"image": "Nyala_2x.png"
+},
+"Orchid Mantis": {
+"key": "OrchidMantis",
+"tier": 5,
+"attack": 8,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Summon one Mantis with 40% attack and health of this.",
+"Summon one Mantis with 80% attack and health of this.",
+"Summon one Mantis with 120% attack and health of this."
+],
+"image": "OrchidMantis_2x.png"
+},
+"Pacific Fanfish": {
+"key": "PacificFanfish",
+"tier": 5,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +4 attack and +4 health for each friend that sells for at least 3 gold.",
+"Gain +8 attack and +8 health for each friend that sells for at least 3 gold.",
+"Gain +12 attack and +12 health for each friend that sells for at least 3 gold."
+],
+"image": "PacificFanfish_2x.png"
+},
+"Painted Terrapin": {
+"key": "PaintedTerrapin",
+"tier": 5,
+"attack": 4,
+"health": 6,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give White Okra perk to the nearest friend behind.",
+"Give White Okra perk to the two nearest friends behind.",
+"Give White Okra perk to the three nearest friends behind."
+],
+"image": "PaintedTerrapin_2x.png"
+},
+"Panther": {
+"key": "Panther",
+"tier": 5,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Perks are two times stronger on this in battle.",
+"Perks are three times stronger on this in battle.",
+"Perks are four times stronger on this in battle."
+],
+"image": "Panther_2x.png"
+},
+"Pelican": {
+"key": "Pelican",
+"tier": 5,
+"attack": 5,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Swallow one Strawberry friend ahead and turn it into a Salmon on faint.",
+"Swallow two Strawberry friends ahead and turn them into Salmons on faint.",
+"Swallow three Strawberry friends ahead and turn them into Salmons on faint."
+],
+"image": "Pelican_2x_0.png"
+},
+"Pixiu": {
+"key": "Pixiu",
+"tier": 5,
+"attack": 5,
+"health": 6,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Spend 4 mana to gain +3 gold next turn.",
+"Spend 4 mana to gain +6 gold next turn.",
+"Spend 4 mana to gain +9 gold next turn."
+],
+"image": "Pixiu_2x.png"
+},
+"Polar Bear": {
+"key": "PolarBear",
+"tier": 5,
+"attack": 4,
+"health": 8,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Give one random frozen shop pet +4 attack and +4 health.",
+"Give one random frozen shop pet +8 attack and +8 health.",
+"Give one random frozen shop pet +12 attack and +12 health."
+],
+"image": "PolarBear_2x_0.png"
+},
+"Raccoon": {
+"key": "Racoon",
+"tier": 5,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Steal food perk from target.",
+"Steal food perk from target.",
+"Steal food perk from target."
+],
+"image": "Racoon_2x_0.png"
+},
+"Red Dragon": {
+"key": "RedDragon",
+"tier": 5,
+"attack": 4,
+"health": 8,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Make the last enemy Crisp .",
+"Make the two last enemies Crisp .",
+"Make the three last enemies Crisp ."
+],
+"image": "RedDragon_2x.png"
+},
+"Red Panda": {
+"key": "RedPanda",
+"tier": 5,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Choose and transform into a pet from the next shop tier from ANY pack.",
+"Choose and transform into a pet from the next shop tier from ANY pack.",
+"Choose and transform into a pet from the next shop tier from ANY pack."
+],
+"image": "RedPanda_2x.png"
+},
+"Rhino": {
+"key": "Rhino",
+"tier": 5,
+"attack": 6,
+"health": 7,
+"rollable": true,
+"trigger": "Knock out",
+"abilities": [
+"Deal 4 damage to the first enemy. Double against tier 1 pets.",
+"Deal 8 damage to the first enemy. Double against tier 1 pets.",
+"Deal 12 damage to the first enemy. Double against tier 1 pets."
+],
+"image": "Rhino_2x_0.png"
+},
+"Rooster": {
+"key": "Rooster",
+"tier": 5,
+"attack": 6,
+"health": 5,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one Chick with 1 health and 50% attack of this.",
+"Summon two Chicks with 1 health and 50% attack of this.",
+"Summon three Chicks with 1 health and 50% attack of this."
+],
+"image": "Rooster_2x_0.png"
+},
+"Salmon": {
+"key": "Salmon",
+"tier": 5,
+"attack": 5,
+"health": 5,
+"rollable": false,
+"trigger": "Summoned",
+"abilities": [
+"Deal 5 damage to one random enemy. Repeat for every 25 health this has.",
+"Deal 10 damage to one random enemy. Repeat for every 25 health this has.",
+"Deal 15 damage to one random enemy. Repeat for every 25 health this has."
+],
+"image": "Salmon_2x.png"
+},
+"Salmon of Knowledge": {
+"key": "SalmonofWisdom",
+"tier": 5,
+"attack": 5,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give the two front-most friends AND enemies +2 experience.",
+"Give the two front-most friends AND enemies +4 experience.",
+"Give the two front-most friends AND enemies +6 experience."
+],
+"image": "SalmonOfWisdom_2x.png"
+},
+"Scorpion": {
+"key": "Scorpion",
+"tier": 5,
+"attack": 1,
+"health": 3,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Gain Peanut perk.",
+"Gain Peanut perk.",
+"Gain Peanut perk."
+],
+"image": "Scorpion_2x_0.png"
+},
+"Sea Cucumber": {
+"key": "SeaCucumber",
+"tier": 5,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Make one random enemy Tasty .",
+"Make two random enemies Tasty .",
+"Make three random enemies Tasty ."
+],
+"image": "SeaCucumber_2x.png"
+},
+"Seal": {
+"key": "Seal",
+"tier": 5,
+"attack": 3,
+"health": 8,
+"rollable": true,
+"trigger": "PlayedSpellOn",
+"abilities": [
+"Give three random friends +1 attack.",
+"Give three random friends +2 attack.",
+"Give three random friends +3 attack."
+],
+"image": "Seal_2x_0.png"
+},
+"Secretary Bird": {
+"key": "SecretaryBird",
+"tier": 5,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Give the nearest friend ahead +3 attack and +4 health.",
+"Give the nearest friend ahead +6 attack and +8 health.",
+"Give the nearest friend ahead +9 attack and +12 health."
+],
+"image": "SecretaryBird_2x.png"
+},
+"Shark": {
+"key": "Shark",
+"tier": 5,
+"attack": 2,
+"health": 2,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Gain +2 attack and +2 health.",
+"Gain +4 attack and +4 health.",
+"Gain +6 attack and +6 health."
+],
+"image": "Shark_2x_0.png"
+},
+"Shoebill": {
+"key": "Shoebill",
+"tier": 5,
+"attack": 3,
+"health": 6,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Replace the nearest Strawberry ahead with +4 attack and +4 health.",
+"Replace the nearest Strawberry ahead with +8 attack and +8 health.",
+"Replace the nearest Strawberry ahead with +12 attack and +12 health."
+],
+"image": "Shoebill_2x_0.png"
+},
+"Siberian Husky": {
+"key": "SiberianHusky",
+"tier": 5,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give three random friends with no food perks +1 attack and +1 health.",
+"Give three random friends with no food perks +2 attack and +2 health.",
+"Give three random friends with no food perks +3 attack and +3 health."
+],
+"image": "SiberianHusky_2x_0.png"
+},
+"Silver Fox": {
+"key": "SilverFox",
+"tier": 5,
+"attack": 3,
+"health": 6,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Gain +1 gold on next turn.",
+"Gain +2 gold on next turn.",
+"Gain +3 gold on next turn."
+],
+"image": "SilverFox_2x.png"
+},
+"Snapping Turtle": {
+"key": "SnappingJawTurtle",
+"tier": 5,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give Skewer perk to the nearest friend behind.",
+"Give Skewer perk to the two nearest friends behind.",
+"Give Skewer perk to the three nearest friends behind."
+],
+"image": "SnappingJawTurtle_2x.png"
+},
+"Snow Leopard": {
+"key": "SnowLeopard",
+"tier": 5,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +5 attack and +5 health and jump-attack one random enemy.",
+"Gain +10 attack and +10 health and jump-attack one random enemy.",
+"Gain +15 attack and +15 health and jump-attack one random enemy."
+],
+"image": "SnowLeopard_2x.png"
+},
+"Starfish": {
+"key": "Starfish",
+"tier": 5,
+"attack": 3,
+"health": 7,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Level 3 friend sold: Give friends +1 attack and +1 health. Triple if sold pet had at least 10 attack.",
+"Level 3 friend sold: Give friends +2 attack and +2 health. Triple if sold pet had at least 10 attack.",
+"Level 3 friend sold: Give friends +3 attack and +3 health. Triple if sold pet had at least 10 attack."
+],
+"image": "Starfish_2x_0.png"
+},
+"Sting Ray": {
+"key": "Stingray",
+"tier": 5,
+"attack": 4,
+"health": 7,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Choose one level 1 Sting Ray toy.",
+"Choose one level 2 Sting Ray toy.",
+"Choose one level 3 Sting Ray toy."
+],
+"image": "Stingray_2x.png"
+},
+"Stonefish": {
+"key": "Stonefish",
+"tier": 5,
+"attack": 7,
+"health": 4,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Deal attack damage directly back to whoever knocked this out.",
+"Deal double attack damage directly back to whoever knocked this out.",
+"Deal triple attack damage directly back to whoever knocked this out."
+],
+"image": "Stonefish_2x.png"
+},
+"Swordfish": {
+"key": "SwordFish",
+"tier": 5,
+"attack": 6,
+"health": 9,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Deal 100% attack damage to the most healthy enemy and itself.",
+"Deal 200% attack damage to the most healthy enemy and itself.",
+"Deal 300% attack damage to the most healthy enemy and itself."
+],
+"image": "SwordFish_2x_0.png"
+},
+"Taita Thrush": {
+"key": "TaitaThrush",
+"tier": 5,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Give friends +1 attack and +1 health.",
+"Give friends +2 attack and +2 health.",
+"Give friends +3 attack and +3 health."
+],
+"image": "TaitaThrush_2x.png"
+},
+"Tarantula Hawk": {
+"key": "TarantulaHawk",
+"tier": 5,
+"attack": 10,
+"health": 2,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Remove 1 health from all enemies. Repeat for every 10 attack this has.",
+"Remove 2 health from all enemies. Repeat for every 10 attack this has.",
+"Remove 3 health from all enemies. Repeat for every 10 attack this has."
+],
+"image": "TarantulaHawk_2x.png"
+},
+"Tarasque": {
+"key": "Tarasque",
+"tier": 5,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Remove 25% of all stats and divide them out. Socialism!",
+"Remove 50% of all stats and divide them out. Socialism!",
+"Remove 75% of all stats and divide them out. Socialism!"
+],
+"image": "Tarasque_2x.png"
+},
+"Test Evaluator13A13H": {
+"key": "TestEvaluator13A13H",
+"tier": 5,
+"attack": 13,
+"health": 13,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator15A15H": {
+"key": "TestEvaluator15A15H",
+"tier": 5,
+"attack": 15,
+"health": 15,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator17A17H": {
+"key": "TestEvaluator17A17H",
+"tier": 5,
+"attack": 17,
+"health": 17,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Triceratops": {
+"key": "Triceratops",
+"tier": 5,
+"attack": 5,
+"health": 6,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Give one random friend +3 attack and +3 health.",
+"Give one random friend +6 attack and +6 health.",
+"Give one random friend +9 attack and +9 health."
+],
+"image": "Triceratops_2x_0.png"
+},
+"Turkey": {
+"key": "Turkey",
+"tier": 5,
+"attack": 3,
+"health": 4,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Give it +3 attack and +1 health.",
+"Give it +6 attack and +2 health.",
+"Give it +9 attack and +3 health."
+],
+"image": "Turkey_2x_0.png"
+},
+"Vampire Bat": {
+"key": "VampireBat",
+"tier": 5,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Gain perk",
+"abilities": [
+"Deal 4 damage to it and gain damage as health.",
+"Deal 8 damage to it and gain damage as health.",
+"Deal 12 damage to it and gain damage as health."
+],
+"image": "VampireBat_2x.png"
+},
+"Venus Flytrap": {
+"key": "VenusFlytrap",
+"tier": 5,
+"attack": 2,
+"health": 7,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Choose one remaining pet from last battle to stock at 2 gold.",
+"Choose one remaining pet from last battle to stock at 2 gold, twice.",
+"Choose one remaining pet from last battle to stock at 2 gold, thrice."
+],
+"image": "VenusFlytrap_2x.png"
+},
+"Vulture": {
+"key": "Vulture",
+"tier": 5,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Deal 4 damage to one random enemy.",
+"Deal 8 damage to one random enemy.",
+"Deal 12 damage to one random enemy."
+],
+"image": "Vulture_2x_0.png"
+},
+"Werewolf": {
+"key": "Werewolf",
+"tier": 5,
+"attack": 7,
+"health": 7,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"If turn number is even, gain +50% attack and health. Otherwise gain 6 mana.",
+"If turn number is even, gain +100% attack and health. Otherwise gain 12 mana.",
+"If turn number is even, gain +150% attack and health. Otherwise gain 18 mana."
+],
+"image": "Werewolf_2x.png"
+},
+"Beluga Whale": {
+"key": "WhiteWhale",
+"tier": 5,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "PlayedSpellOn",
+"abilities": [
+"Swallow the left-most shop pet and summon it at level 1 with base stats on faint.",
+"Swallow the left-most shop pet and summon it at level 2 with double stats on faint.",
+"Swallow the left-most shop pet and summon it at level 3 with triple stats on faint."
+],
+"image": "WhiteWhale_2x.png"
+},
+"Wolf": {
+"key": "Wolf",
+"tier": 5,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon three 3/2 Pigs.",
+"Summon three 6/4 Pigs.",
+"Summon three 9/6 Pigs."
+],
+"image": "Wolf_2x.png"
+},
+"Woodpecker": {
+"key": "Woodpecker",
+"tier": 5,
+"attack": 6,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Deal 1 damage to nearest two pets ahead two times. Double against enemies.",
+"Deal 1 damage to nearest two pets ahead four times. Double against enemies.",
+"Deal 1 damage to nearest two pets ahead six times. Double against enemies."
+],
+"image": "Woodpecker_2x_0.png"
+},
+"Woolly Rhino": {
+"key": "WoollyRhino",
+"tier": 5,
+"attack": 3,
+"health": 7,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"",
+"",
+""
+],
+"image": "WoollyRhino_2x.png"
+},
+"Zebra": {
+"key": "Zebra",
+"tier": 5,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Composite",
+"abilities": [
+"Give one random friend +2 attack and +2 health.",
+"Give one random friend +4 attack and +4 health.",
+"Give one random friend +6 attack and +6 health."
+],
+"image": "Zebra_2x_0.png"
+},
+"Akhlut": {
+"key": "Akhlut",
+"tier": 6,
+"attack": 5,
+"health": 7,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Spend 2 mana to give the nearest friend behind permanent +4 attack and +4 health.",
+"Spend 2 mana to give the nearest friend behind permanent +8 attack and +8 health.",
+"Spend 2 mana to give the nearest friend behind permanent +12 attack and +12 health."
+],
+"image": "Akhlut_2x.png"
+},
+"Albatross": {
+"key": "Albatross",
+"tier": 6,
+"attack": 5,
+"health": 4,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Adjacent tier 4 or lower friends deals 3 ability damage extra.",
+"Adjacent tier 4 or lower friends deals 6 ability damage extra.",
+"Adjacent tier 4 or lower friends deals 9 ability damage extra."
+],
+"image": "Albatross_2x.png"
+},
+"Alpaca": {
+"key": "Alpaca",
+"tier": 6,
+"attack": 3,
+"health": 7,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Give it +1 experience. Triple in battle.",
+"Give it +1 experience. Triple in battle.",
+"Give it +1 experience. Triple in battle."
+],
+"image": "Alpaca_2x_0.png"
+},
+"Amargasaurus": {
+"key": "Amargasaurus",
+"tier": 6,
+"attack": 5,
+"health": 7,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Restore its health. Can restore up to 15 health per turn.",
+"Restore its health. Can restore up to 30 health per turn.",
+"Restore its health. Can restore up to 45 health per turn."
+],
+"image": "Amargasaurus_2x.png"
+},
+"Ammonite": {
+"key": "Ammonite",
+"tier": 6,
+"attack": 5,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Transform friend behind into a level 1 Mimic Octopus. Give it +1 XP in battle for every 2 roll.",
+"Transform friend behind into a level 1 Mimic Octopus. Give it +2 XP in battle for every 2 roll.",
+"Transform friend behind into a level 1 Mimic Octopus. Give it +3 XP in battle for every 2 roll."
+],
+"image": "Ammonite_2x.png"
+},
+"Amsterdam Albatross": {
+"key": "AmsterdamAlbatross",
+"tier": 6,
+"attack": 3,
+"health": 6,
+"rollable": true,
+"trigger": "Transformed",
+"abilities": [
+"Give it permanent +2 attack and +2 health.",
+"Give it permanent +4 attack and +4 health.",
+"Give it permanent +6 attack and +6 health."
+],
+"image": "AmsterdamAlbatross_2x.png"
+},
+"Anglerfish": {
+"key": "Anglerfish",
+"tier": 6,
+"attack": 7,
+"health": 4,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Choose one free pet from your last opponent to stock.",
+"Choose one free pet from your last opponent to stock twice.",
+"Choose one free pet from your last opponent to stock thrice."
+],
+"image": "Anglerfish_2x.png"
+},
+"Ares": {
+"key": "Ares",
+"tier": 6,
+"attack": 12,
+"health": 12,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Small One": {
+"key": "BabyCthulhu",
+"tier": 6,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Deal 2 damage to ALL other pets. Double against enemies.",
+"Deal 2 damage to ALL other pets. Double against enemies.",
+"Deal 2 damage to ALL other pets. Double against enemies."
+],
+"image": "BabyCthulhu_2x.png"
+},
+"Bakunawa": {
+"key": "Bakunawa",
+"tier": 6,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Make the highest attack enemy Sleepy .",
+"Make the two highest attack enemies Sleepy .",
+"Make the three highest attack enemies Sleepy ."
+],
+"image": "Bakunawa_2x.png"
+},
+"Bay Cat": {
+"key": "BayCat",
+"tier": 6,
+"attack": 7,
+"health": 5,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon ANY one useful <b>Start of Battle</b> pet from tier 4 and activate its ability.",
+"Summon ANY two useful <b>Start of Battle</b> pets from tier 4 and activate their abilities.",
+"Summon ANY three useful <b>Start of Battle</b> pets from tier 4 and activate their abilities."
+],
+"image": "BayCat_2x.png"
+},
+"Behemoth": {
+"key": "Behemoth",
+"tier": 6,
+"attack": 12,
+"health": 12,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Gain +2 attack and +2 health. Attack and health can go up to 100!",
+"Gain +4 attack and +4 health. Attack and health can go up to 100!",
+"Gain +6 attack and +6 health. Attack and health can go up to 100!"
+],
+"image": "Behemoth_2x.png"
+},
+"Black Bear": {
+"key": "BlackBear",
+"tier": 6,
+"attack": 5,
+"health": 6,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Remove 4 health from one random enemy for each food this has eaten this turn.",
+"Remove 8 health from one random enemy for each food this has eaten this turn.",
+"Remove 12 health from one random enemy for each food this has eaten this turn."
+],
+"image": "BlackBear_2x.png"
+},
+"Black Rhino": {
+"key": "BlackRhino",
+"tier": 6,
+"attack": 5,
+"health": 9,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Deal 30 damage to the most healthy enemy.",
+"Deal 30 damage to the two most healthy enemies.",
+"Deal 30 damage to the three most healthy enemies."
+],
+"image": "BlackRhino_2x.png"
+},
+"Blue Whale": {
+"key": "BlueWhale",
+"tier": 6,
+"attack": 12,
+"health": 12,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Sell friends for +2 extra gold each and give future shop pets +2 attack and +2 health.",
+"Sell friends for +2 extra gold each and give future shop pets +4 attack and +4 health.",
+"Sell friends for +2 extra gold each and give future shop pets +6 attack and +6 health."
+],
+"image": "BlueWhale_0.png"
+},
+"Boar": {
+"key": "Boar",
+"tier": 6,
+"attack": 10,
+"health": 6,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Gain +4 attack and +2 health.",
+"Gain +8 attack and +4 health.",
+"Gain +12 attack and +6 health."
+],
+"image": "Boar_2x_0.png"
+},
+"Bully Chest": {
+"key": "BullyChest",
+"tier": 6,
+"attack": 20,
+"health": 20,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "BullyChest_2x.png"
+},
+"California Condor": {
+"key": "CaliforniaCondor",
+"tier": 6,
+"attack": 10,
+"health": 6,
+"rollable": true,
+"trigger": "Transformed",
+"abilities": [
+"Gain its level 1 ability.",
+"Gain its level 2 ability.",
+"Gain its level 3 ability."
+],
+"image": "CaliforniaCondor_2x.png"
+},
+"Cat": {
+"key": "Cat",
+"tier": 6,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "PlaySpell",
+"abilities": [
+"Shop food gives two times attack and health.",
+"Shop food gives three times attack and health.",
+"Shop food gives four times attack and health."
+],
+"image": "Cat_2x_0.png"
+},
+"Catfish": {
+"key": "Catfish",
+"tier": 6,
+"attack": 4,
+"health": 6,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Activate {0} ability on the nearest friend ahead once, or give it +4 health.",
+"Activate {0} ability on the nearest friend ahead twice, or give it +8 health.",
+"Activate {0} ability on the nearest friend ahead thrice, or give it +12 health."
+],
+"image": "Catfish_2x.png"
+},
+"Cerberus": {
+"key": "Cerberus",
+"tier": 6,
+"attack": 9,
+"health": 9,
+"rollable": true,
+"trigger": "Empty front space",
+"abilities": [
+"Summon one 8/8 Fire Pup at level 3 up front.",
+"Summon one 8/8 Fire Pup at level 3 up front.",
+"Summon one 8/8 Fire Pup at level 3 up front."
+],
+"image": "Cerberus_2x.png"
+},
+"Chimpanzee": {
+"key": "Chimpanzee",
+"tier": 6,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "PlayedSpellOn",
+"abilities": [
+"Give them +1 attack and +1 health.",
+"Give them +2 attack and +2 health.",
+"Give them +3 attack and +3 health."
+],
+"image": "Chimpanzee_2x.png"
+},
+"Cobra": {
+"key": "Cobra",
+"tier": 6,
+"attack": 12,
+"health": 6,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Deal 20% attack damage to one random enemy.",
+"Deal 40% attack damage to one random enemy.",
+"Deal 60% attack damage to one random enemy."
+],
+"image": "Cobra_2x.png"
+},
+"Cockatrice": {
+"key": "Cockatrice",
+"tier": 6,
+"attack": 6,
+"health": 8,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Transform the back-most level 1 or lower enemy to rock.",
+"Transform the back-most level 2 or lower enemy to rock.",
+"Transform the back-most level 3 or lower enemy to rock."
+],
+"image": "Cockatrice_2x.png"
+},
+"Coconut Crab": {
+"key": "CoconutCrab",
+"tier": 6,
+"attack": 4,
+"health": 8,
+"rollable": true,
+"trigger": "Charged",
+"abilities": [
+"Gain Coconut perk until next turn.",
+"Gain Coconut perk that works twice until next turn.",
+"Gain Coconut perk that works thrice until next turn."
+],
+"image": "CoconutCrab_2x.png"
+},
+"Dragon": {
+"key": "Dragon",
+"tier": 6,
+"attack": 3,
+"health": 8,
+"rollable": true,
+"trigger": "Other summoned",
+"abilities": [
+"Give friends +1 attack and +1 health.",
+"Give friends +2 attack and +2 health.",
+"Give friends +3 attack and +3 health."
+],
+"image": "Dragon_2x_0.png"
+},
+"Dunkleosteus": {
+"key": "Dunkleosteus",
+"tier": 6,
+"attack": 6,
+"health": 8,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Move ailment to the first two enemies.",
+"Move ailment to the first two enemies with double effect.",
+"Move ailment to the first two enemies with triple effect."
+],
+"image": "Dunkleosteus_2x.png"
+},
+"Eagle Owl": {
+"key": "EagleOwl",
+"tier": 6,
+"attack": 8,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give three random friends +1 attack and +1 health for each battle this has fought.",
+"Give three random friends +2 attack and +2 health for each battle this has fought.",
+"Give three random friends +3 attack and +3 health for each battle this has fought."
+],
+"image": "EagleOwl_2x.png"
+},
+"Elephant Seal": {
+"key": "ElephantSeal",
+"tier": 6,
+"attack": 4,
+"health": 8,
+"rollable": true,
+"trigger": "Gain perk",
+"abilities": [
+"Give three friends +4 attack and +4 health until next turn.",
+"Give three friends +8 attack and +8 health until next turn.",
+"Give three friends +12 attack and +12 health until next turn."
+],
+"image": "ElephantSeal_2x.png"
+},
+"Enyo": {
+"key": "Enyo",
+"tier": 6,
+"attack": 5,
+"health": 20,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Eris": {
+"key": "Eris",
+"tier": 6,
+"attack": 1,
+"health": 40,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Farmer Dog": {
+"key": "FarmerDog",
+"tier": 6,
+"attack": 5,
+"health": 6,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Feed one Corncob to all friends.",
+"Feed two Corncobs to all friends.",
+"Feed three Corncobs to all friends."
+],
+"image": "FarmerDog_2x.png"
+},
+"Fly": {
+"key": "Fly",
+"tier": 6,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 4/4 fly in its place.",
+"Summon one 8/8 fly in its place.",
+"Summon one 12/12 fly in its place."
+],
+"image": "Fly_2x_0.png"
+},
+"Winter Spirit": {
+"key": "ForestSpirit",
+"tier": 6,
+"attack": 3,
+"health": 8,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give the nearest two friends ahead 5 mana.",
+"Give the nearest two friends ahead 10 mana.",
+"Give the nearest two friends ahead 15 mana."
+],
+"image": "ForestSpirit_2x.png"
+},
+"German Shepherd": {
+"key": "GermanShepard",
+"tier": 6,
+"attack": 10,
+"health": 6,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Give 25% of attack to it until next turn.",
+"Give 50% of attack to it until next turn.",
+"Give 75% of attack to it until next turn."
+],
+"image": "GermanShepard_2x.png"
+},
+"Gorilla": {
+"key": "Gorilla",
+"tier": 6,
+"attack": 7,
+"health": 10,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Gain Coconut perk.",
+"Gain Coconut perk.",
+"Gain Coconut perk."
+],
+"image": "Gorilla_2x_0.png"
+},
+"Green Sea Turtle": {
+"key": "GreenSeaTurtle",
+"tier": 6,
+"attack": 5,
+"health": 6,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Give all friendly pets Melon that blocks 20 damage.",
+"Give all friendly pets Melon that blocks 40 damage.",
+"Give all friendly pets Melon that blocks 60 damage."
+],
+"image": "GreenSeaTurtle_2x.png"
+},
+"Grizzly Bear": {
+"key": "GrizzlyBear",
+"tier": 6,
+"attack": 6,
+"health": 8,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Deal 6 damage to two random enemies.",
+"Deal 12 damage to two random enemies.",
+"Deal 18 damage to two random enemies."
+],
+"image": "GrizzlyBear_2x.png"
+},
+"Hammerhead Shark": {
+"key": "Hammershark",
+"tier": 6,
+"attack": 5,
+"health": 5,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Gain +3 gold.",
+"Gain +6 gold.",
+"Gain +9 gold."
+],
+"image": "Hammershark_2x_0.png"
+},
+"Harpy Eagle": {
+"key": "HarpyEagle",
+"tier": 6,
+"attack": 6,
+"health": 6,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Summon one random 5/5 pet from tier 1.",
+"Summon one random 10/10 pet from tier 1.",
+"Summon one random 15/15 pet from tier 1."
+],
+"image": "HarpyEagle_2x.png"
+},
+"Hebe": {
+"key": "Hebe",
+"tier": 6,
+"attack": 50,
+"health": 50,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Helmeted Hornbill": {
+"key": "HelmetedHornbill",
+"tier": 6,
+"attack": 5,
+"health": 4,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "HelmetedHornbill_2x.png"
+},
+"Highland Cow": {
+"key": "HighlandCow",
+"tier": 6,
+"attack": 4,
+"health": 6,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Gain +4 trumpets and 1 more for each 3 health this has.",
+"Gain +8 trumpets and 2 more for each 3 health this has.",
+"Gain +12 trumpets and 3 more for each 3 health this has."
+],
+"image": "HighlandCow_2x.png"
+},
+"Hooded Seal": {
+"key": "HoodedSeal",
+"tier": 6,
+"attack": 4,
+"health": 9,
+"rollable": true,
+"trigger": "Transformed",
+"abilities": [
+"Transform it back and down to level 1.",
+"Transform it back and down to level 2.",
+"Transform it back and down to level 3."
+],
+"image": "HoodedSeal_2x.png"
+},
+"Hydra": {
+"key": "Hydra",
+"tier": 6,
+"attack": 10,
+"health": 6,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one 5/5 Head for each 10 attack this has.",
+"Summon one 10/10 Head for each 10 attack this has.",
+"Summon one 15/15 Head for each 10 attack this has."
+],
+"image": "Hydra_2x.png"
+},
+"Jersey Devil": {
+"key": "JerseyDevil",
+"tier": 6,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "Summoned",
+"abilities": [
+"Give it +1 attack and +1 health until next turn for each level 3 pet sold this game (max 5).",
+"Give it +2 attack and +2 health until next turn for each level 3 pet sold this game (max 5).",
+"Give it +3 attack and +3 health until next turn for each level 3 pet sold this game (max 5)."
+],
+"image": "JerseyDevil_2x.png"
+},
+"Komodo": {
+"key": "Komodo",
+"tier": 6,
+"attack": 6,
+"health": 6,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give friends ahead +1 attack and +1 health and then shuffle their positions.",
+"Give friends ahead +2 attack and +2 health and then shuffle their positions.",
+"Give friends ahead +3 attack and +3 health and then shuffle their positions."
+],
+"image": "Komodo_2x_0.png"
+},
+"Lamprey": {
+"key": "Lamprey",
+"tier": 6,
+"attack": 3,
+"health": 8,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Deal 1 damage to the nearest friend ahead.",
+"Deal 1 damage to the nearest two friends ahead.",
+"Deal 1 damage to the nearest three friends ahead."
+],
+"image": "Lamprey_2x.png"
+},
+"Leopard": {
+"key": "Leopard",
+"tier": 6,
+"attack": 10,
+"health": 4,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Deal 50% attack damage to one random enemy.",
+"Deal 50% attack damage to two random enemies.",
+"Deal 50% attack damage to three random enemies."
+],
+"image": "Leopard_2x_0.png"
+},
+"Leviathan": {
+"key": "Leviathan",
+"tier": 6,
+"attack": 6,
+"health": 10,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Summon one 6/6 Fish and give it +2 experience.",
+"Summon one 12/12 Fish and give it +4 experience.",
+"Summon one 18/18 Fish and give it +6 experience."
+],
+"image": "Leviathan_2x.png"
+},
+"Lioness": {
+"key": "Lioness",
+"tier": 6,
+"attack": 7,
+"health": 7,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Give future shop pets of the same tier +1 attack and +1 health.",
+"Give future shop pets of the same tier +2 attack and +2 health.",
+"Give future shop pets of the same tier +3 attack and +3 health."
+],
+"image": "Lioness_2x_0.png"
+},
+"Lionfish": {
+"key": "Lionfish",
+"tier": 6,
+"attack": 10,
+"health": 4,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Deal 3 damage to one random enemy. Repeat for each 10 attack this has.",
+"Deal 6 damage to one random enemy. Repeat for each 10 attack this has.",
+"Deal 9 damage to one random enemy. Repeat for each 10 attack this has."
+],
+"image": "Lionfish_2x_0.png"
+},
+"Mammoth": {
+"key": "Mammoth",
+"tier": 6,
+"attack": 4,
+"health": 12,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give friends +2 attack and +2 health.",
+"Give friends +4 attack and +4 health.",
+"Give friends +6 attack and +6 health."
+],
+"image": "Mammoth_2x_0.png"
+},
+"Manticore": {
+"key": "Manticore",
+"tier": 6,
+"attack": 7,
+"health": 4,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Enemy ailments are two times worse.",
+"Enemy ailments are three times worse.",
+"Enemy ailments are four times worse."
+],
+"image": "Manticore_2x.png"
+},
+"Markhor": {
+"key": "Markhor",
+"tier": 6,
+"attack": 6,
+"health": 6,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Spend 4 trumpets to give friends permanent +4 attack and +4 health evenly spread.",
+"Spend 4 trumpets to give friends permanent +8 attack and +8 health evenly spread.",
+"Spend 4 trumpets to give friends permanent +12 attack and +12 health evenly spread."
+],
+"image": "Markhor_2x.png"
+},
+"Mimic Octopus": {
+"key": "MimicOctopus",
+"tier": 6,
+"attack": 4,
+"health": 7,
+"rollable": false,
+"trigger": "Anyone attacks",
+"abilities": [
+"Deal 4 damage to the least healthy enemy.",
+"Deal 4 damage to the two least healthy enemies.",
+"Deal 4 damage to the three least healthy enemies."
+],
+"image": "MimicOctopus_2x.png"
+},
+"Mongoose": {
+"key": "Mongoose",
+"tier": 6,
+"attack": 7,
+"health": 6,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Choose one level 1 Mongoose toy.",
+"Choose one level 2 Mongoose toy.",
+"Choose one level 3 Mongoose toy."
+],
+"image": "Mongoose_2x.png"
+},
+"Octopus": {
+"key": "Octopus",
+"tier": 6,
+"attack": 8,
+"health": 8,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Deal 6 damage to one random enemy.",
+"Deal 6 damage to two random enemies.",
+"Deal 6 damage to three random enemies."
+],
+"image": "Octopus_2x_0.png"
+},
+"Orca": {
+"key": "Orca",
+"tier": 6,
+"attack": 5,
+"health": 7,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one random {0} pet from ANY pack as 6/6.",
+"Summon two random {0} pets from ANY pack as 6/6.",
+"Summon three random {0} pets from ANY pack as 6/6."
+],
+"image": "Orca_2x_0.png"
+},
+"Ostrich": {
+"key": "Ostrich",
+"tier": 6,
+"attack": 6,
+"health": 7,
+"rollable": true,
+"trigger": "Roll",
+"abilities": [
+"If 4 shop pets are the same tier, re-roll and give friends +2 health.",
+"If 4 shop pets are the same tier, re-roll and give friends +4 health.",
+"If 4 shop pets are the same tier, re-roll and give friends +6 health."
+],
+"image": "Ostrich_2x_0.png"
+},
+"Oyster": {
+"key": "Oyster",
+"tier": 6,
+"attack": 2,
+"health": 10,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Gain +3 gold.",
+"Gain +6 gold.",
+"Gain +9 gold."
+],
+"image": "Oyster_2x.png"
+},
+"Bird of Paradise": {
+"key": "ParadiseBird",
+"tier": 6,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Give three random friends +1 attack and +1 health.",
+"Give three random friends +2 attack and +2 health.",
+"Give three random friends +3 attack and +3 health."
+],
+"image": "ParadiseBird_2x.png"
+},
+"Philippine Eagle": {
+"key": "PhilippineEagle",
+"tier": 6,
+"attack": 7,
+"health": 6,
+"rollable": true,
+"trigger": "Enemy pushed",
+"abilities": [
+"Give one random friendly pet +4 attack and +4 health.",
+"Give one random friendly pet +8 attack and +8 health.",
+"Give one random friendly pet +12 attack and +12 health."
+],
+"image": "PhilippineEagle_2x.png"
+},
+"Phoenix": {
+"key": "Phoenix",
+"tier": 6,
+"attack": 8,
+"health": 8,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Make ANY three random pets Crisp , then summon one 4/4 Young Phoenix.",
+"Make ANY six random pets Crisp , then summon one 8/8 Young Phoenix.",
+"Make ANY nine random pets Crisp , then summon one 12/12 Young Phoenix."
+],
+"image": "Phoenix_2x.png"
+},
+"Piranha": {
+"key": "Piranha",
+"tier": 6,
+"attack": 10,
+"health": 4,
+"rollable": true,
+"trigger": "Hurt",
+"abilities": [
+"Give friends +3 attack.",
+"Give friends +6 attack.",
+"Give friends +9 attack."
+],
+"image": "Piranha_2x_0.png"
+},
+"Poodle": {
+"key": "Poodle",
+"tier": 6,
+"attack": 3,
+"health": 2,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give +1 attack and +1 health to one friend of each tier.",
+"Give +2 attack and +2 health to one friend of each tier.",
+"Give +3 attack and +3 health to one friend of each tier."
+],
+"image": "Poodle_2x_0.png"
+},
+"Pteranodon": {
+"key": "Pteranodon",
+"tier": 6,
+"attack": 3,
+"health": 5,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Re-summon it behind this as a 1/1.",
+"Re-summon it behind this as a 1/1.",
+"Re-summon it behind this as a 1/1."
+],
+"image": "Pteranodon_2x.png"
+},
+"Puma": {
+"key": "Puma",
+"tier": 6,
+"attack": 6,
+"health": 5,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"Friendly toy repeats its ability as level 1.",
+"Friendly toy repeats its ability as level 2.",
+"Friendly toy repeats its ability as level 3."
+],
+"image": "Puma_2x.png"
+},
+"Questing Beast": {
+"key": "QuestingBeast",
+"tier": 6,
+"attack": 7,
+"health": 9,
+"rollable": true,
+"trigger": "Sell",
+"abilities": [
+"Choose one level 1 king toy.",
+"Choose one level 2 king toy.",
+"Choose one level 3 king toy."
+],
+"image": "QuestingBeast_2x.png"
+},
+"Quetzalcoatl": {
+"key": "Quetzalcoatl",
+"tier": 6,
+"attack": 4,
+"health": 8,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give one random tier 3 or lower friend +2 experience.",
+"Give one random tier 3 or lower friend +2 experience.",
+"Give one random tier 3 or lower friend +2 experience."
+],
+"image": "Quetzalcoatl_2x.png"
+},
+"Real Velociraptor": {
+"key": "RealVelociraptor",
+"tier": 6,
+"attack": 6,
+"health": 5,
+"rollable": true,
+"trigger": "Lose perk",
+"abilities": [
+"Return its perk. Works on one friend per turn.",
+"Return its perk. Works on two different friends per turn.",
+"Return its perk. Works on three different friends per turn."
+],
+"image": "RealVelociraptor_2x.png"
+},
+"Reindeer": {
+"key": "Reindeer",
+"tier": 6,
+"attack": 9,
+"health": 6,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Gain Melon perk.",
+"Gain Melon perk.",
+"Gain Melon perk."
+],
+"image": "Reindeer_2x_0.png"
+},
+"Sabertooth Tiger": {
+"key": "SabertoothTiger",
+"tier": 6,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Summon one Mammoth with +2 attack and +3 health for each time this was hurt.",
+"Summon two Mammoths with +2 attack and +3 health for each time this was hurt.",
+"Summon three Mammoths with +2 attack and +3 health for each time this was hurt."
+],
+"image": "SabertoothTiger_2x_0.png"
+},
+"Sauropod": {
+"key": "Sauropod",
+"tier": 6,
+"attack": 4,
+"health": 12,
+"rollable": true,
+"trigger": "Gain perk",
+"abilities": [
+"Gain +1 gold next turn.",
+"Gain +2 gold next turn.",
+"Gain +3 gold next turn."
+],
+"image": "Sauropod_2x_0.png"
+},
+"Sea Serpent": {
+"key": "SeaSerpent",
+"tier": 6,
+"attack": 6,
+"health": 6,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": "SeaSerpent_2x.png"
+},
+"Mantis Shrimp": {
+"key": "ShrimpMantis",
+"tier": 6,
+"attack": 9,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Deal 10 damage to the first enemy.",
+"Deal 10 damage to the first enemy.",
+"Deal 10 damage to the first enemy."
+],
+"image": "ShrimpMantis_2x.png"
+},
+"Silky Sifaka": {
+"key": "SilkySifaka",
+"tier": 6,
+"attack": 4,
+"health": 6,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Transform two friends behind into ANY useful level 1 <b>Faint</b> pets from tier 6.",
+"Transform two friends behind into ANY useful level 2 <b>Faint</b> pets from tier 6.",
+"Transform two friends behind into ANY useful level 3 <b>Faint</b> pets from tier 6."
+],
+"image": "SilkySifaka_2x.png"
+},
+"Sleipnir": {
+"key": "Sleipnir",
+"tier": 6,
+"attack": 8,
+"health": 5,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give the front-most friend +1 mana for each 2 attack this has.",
+"Give the two front-most friends +1 mana for each 2 attack this has.",
+"Give the three front-most friends +1 mana for each 2 attack this has."
+],
+"image": "Sleipnir_2x.png"
+},
+"Rockhopper Penguin": {
+"key": "SouthernRockhopperPenguin",
+"tier": 6,
+"attack": 2,
+"health": 5,
+"rollable": true,
+"trigger": "Empty front space",
+"abilities": [
+"Jump to the front and gain +12 trumpets.",
+"Jump to the front and gain +24 trumpets.",
+"Jump to the front and gain +36 trumpets."
+],
+"image": "SouthernRockhopperPenguin_2x.png"
+},
+"Spinosaurus": {
+"key": "Spinosaurus",
+"tier": 6,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "Faint",
+"abilities": [
+"Give one random friend +2 attack and +3 health.",
+"Give one random friend +4 attack and +6 health.",
+"Give one random friend +6 attack and +9 health."
+],
+"image": "Spinosaurus_2x_0.png"
+},
+"Stegosaurus": {
+"key": "Stegosaurus",
+"tier": 6,
+"attack": 3,
+"health": 8,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give one perk-less friend +10 attack and +10 health.",
+"Give one perk-less friend +20 attack and +20 health.",
+"Give one perk-less friend +30 attack and +30 health."
+],
+"image": "Stegosaurus_2x_0.png"
+},
+"Sumatran Tiger": {
+"key": "SumatranTiger",
+"tier": 6,
+"attack": 9,
+"health": 9,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Jump-attack the opposite enemy.",
+"Jump-attack the opposite enemy and deal 6 damage to adjacent enemies.",
+"Jump-attack the opposite enemy and deal 12 damage to adjacent enemies."
+],
+"image": "SumatranTiger_2x.png"
+},
+"Sunfish": {
+"key": "Sunfish",
+"tier": 6,
+"attack": 4,
+"health": 10,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Deal 4 damage to ALL pets ahead.",
+"Deal 8 damage to ALL pets ahead.",
+"Deal 12 damage to ALL pets ahead."
+],
+"image": "Sunfish_0.png"
+},
+"Tanystropheus": {
+"key": "Tanystropheus",
+"tier": 6,
+"attack": 6,
+"health": 6,
+"rollable": true,
+"trigger": "Before battle",
+"abilities": [
+"If pack has no pets/food from the tab, remove 1 XP from three random enemies.",
+"If pack has no pets/food from the tab, remove 2 XP from three random enemies.",
+"If pack has no pets/food from the tab, remove 3 XP from three random enemies."
+],
+"image": "Tanystropheus_2x.png"
+},
+"Tapir": {
+"key": "Tapir",
+"tier": 6,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Summon one 10/10 level 1 copy of the back-most friend.",
+"Summon one 20/20 level 2 copy of the back-most friend.",
+"Summon one 30/30 level 3 copy of the back-most friend."
+],
+"image": "Tapir_2x_0.png"
+},
+"Team Spirit": {
+"key": "TeamSpirit",
+"tier": 6,
+"attack": 4,
+"health": 5,
+"rollable": true,
+"trigger": "Level-up",
+"abilities": [
+"Give friends +1 attack and +1 health.",
+"Give friends +2 attack and +2 health.",
+"Give friends +3 attack and +3 health."
+],
+"image": "TeamSpirit_2x.png"
+},
+"Terror Bird": {
+"key": "TerrorBird",
+"tier": 6,
+"attack": 8,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give Peanut perk to the front-most Strawberry friend.",
+"Give Peanut perk to the two front-most Strawberry friends.",
+"Give Peanut perk to the three front-most Strawberry friends."
+],
+"image": "TerrorBird_2x.png"
+},
+"Test Evaluator21A21H": {
+"key": "TestEvaluator21A21H",
+"tier": 6,
+"attack": 21,
+"health": 21,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator23A23H": {
+"key": "TestEvaluator23A23H",
+"tier": 6,
+"attack": 23,
+"health": 23,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator26A26H": {
+"key": "TestEvaluator26A26H",
+"tier": 6,
+"attack": 26,
+"health": 26,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator27A27H": {
+"key": "TestEvaluator27A27H",
+"tier": 6,
+"attack": 27,
+"health": 27,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator30A30H": {
+"key": "TestEvaluator30A30H",
+"tier": 6,
+"attack": 30,
+"health": 30,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator31A31H": {
+"key": "TestEvaluator31A31H",
+"tier": 6,
+"attack": 31,
+"health": 31,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Test Evaluator34A34H": {
+"key": "TestEvaluator34A34H",
+"tier": 6,
+"attack": 34,
+"health": 34,
+"rollable": false,
+"trigger": "",
+"abilities": [
+"",
+"",
+""
+],
+"image": ""
+},
+"Therizinosaurus": {
+"key": "Therizinosaurus",
+"tier": 6,
+"attack": 3,
+"health": 8,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give Coconut perk to the front-most Strawberry friend.",
+"Give Coconut perk to the two front-most Strawberry friends.",
+"Give Coconut perk to the three front-most Strawberry friends."
+],
+"image": "Therizinosaurus_2x.png"
+},
+"Tiger": {
+"key": "Tiger",
+"tier": 6,
+"attack": 6,
+"health": 4,
+"rollable": true,
+"trigger": "",
+"abilities": [
+"The friend ahead repeats their ability in battle as if they were level 1.",
+"The friend ahead repeats their ability in battle as if they were level 2.",
+"The friend ahead repeats their ability in battle as if they were level 3."
+],
+"image": "Tiger_2x_0.png"
+},
+"Tyrannosaurus": {
+"key": "Tyrannosaurus",
+"tier": 6,
+"attack": 7,
+"health": 7,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Give two tier 5 friends or higher +2 attack and +2 health.",
+"Give two tier 5 friends or higher +4 attack and +4 health.",
+"Give two tier 5 friends or higher +6 attack and +6 health."
+],
+"image": "Tyrannosaurus_2x_0.png"
+},
+"Vampire Squid": {
+"key": "VampireSquid",
+"tier": 6,
+"attack": 4,
+"health": 4,
+"rollable": true,
+"trigger": "End turn",
+"abilities": [
+"Give +1 attack and +2 health to each friend with a different ailment.",
+"Give +2 attack and +4 health to each friend with a different ailment.",
+"Give +3 attack and +6 health to each friend with a different ailment."
+],
+"image": "VampireSquid_0.png"
+},
+"Velociraptor": {
+"key": "Velociraptor",
+"tier": 6,
+"attack": 3,
+"health": 6,
+"rollable": true,
+"trigger": "Anyone attacks",
+"abilities": [
+"Steal friendly Strawberry ahead to give friends +2 attack and +3 health.",
+"Steal friendly Strawberry ahead to give friends +4 attack and +6 health.",
+"Steal friendly Strawberry ahead to give friends +6 attack and +9 health."
+],
+"image": "Velociraptor_2x_0.png"
+},
+"Walrus": {
+"key": "Walrus",
+"tier": 6,
+"attack": 7,
+"health": 5,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give Peanut Butter perk to one random friend.",
+"Give Peanut Butter perk to two random friends.",
+"Give Peanut Butter perk to three random friends."
+],
+"image": "Walrus_2x_0.png"
+},
+"Warthog": {
+"key": "Warthog",
+"tier": 6,
+"attack": 9,
+"health": 6,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Give random friends +1 attack and +1 health for every 3 attack this has.",
+"Give random friends +2 attack and +2 health for every 3 attack this has.",
+"Give random friends +3 attack and +3 health for every 3 attack this has."
+],
+"image": "Warthog_2x.png"
+},
+"White Tiger": {
+"key": "WhiteTiger",
+"tier": 6,
+"attack": 4,
+"health": 3,
+"rollable": true,
+"trigger": "Start of battle",
+"abilities": [
+"Give the nearest friend behind +3 experience.",
+"Give the two nearest friends behind +3 experience.",
+"Give the three nearest friends behind +3 experience."
+],
+"image": "WhiteTiger_2x_0.png"
+},
+"Wildebeest": {
+"key": "Wildebeest",
+"tier": 6,
+"attack": 8,
+"health": 6,
+"rollable": true,
+"trigger": "Before attack",
+"abilities": [
+"Spend 2 trumpets to gain Coconut perk.",
+"Spend 2 trumpets to gain Coconut perk.",
+"Spend 2 trumpets to gain Coconut perk."
+],
+"image": "Wildebeest_2x.png"
+},
+"Wolverine": {
+"key": "Wolverine",
+"tier": 6,
+"attack": 5,
+"health": 7,
+"rollable": true,
+"trigger": "Charged",
+"abilities": [
+"Remove 3 health from all enemies.",
+"Remove 6 health from all enemies.",
+"Remove 9 health from all enemies."
+],
+"image": "Wolverine_2x_0.png"
+},
+"Yellow Boxfish": {
+"key": "YellowBoxFish",
+"tier": 6,
+"attack": 3,
+"health": 3,
+"rollable": true,
+"trigger": "Before faint",
+"abilities": [
+"Set attack and health of the most healthy pet from ANY team to 20.",
+"Set attack and health of the two most healthy pets from ANY team to 20.",
+"Set attack and health of the three most healthy pets from ANY team to 20."
+],
+"image": "YellowBoxFish_2x.png"
+},
+"Yeti": {
+"key": "Yeti",
+"tier": 6,
+"attack": 5,
+"health": 9,
+"rollable": true,
+"trigger": "Start of turn",
+"abilities": [
+"Roll four times while freezing pet copies and tier 6 food.",
+"Roll eight times while freezing pet copies and tier 6 food.",
+"Roll twelve times while freezing pet copies and tier 6 food."
+],
+"image": "Yeti_2x.png"
+}
+}

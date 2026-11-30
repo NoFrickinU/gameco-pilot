@@ -1,0 +1,84 @@
+ollama:
+  host: "http://localhost:11434"
+
+overlay:                   # always-on-top transparent display (games must be Windowed/Borderless)
+  enabled: true
+  position: "top-right"    # top-left/top-right/bottom-left/bottom-right; drag to move (saved)
+  width: 420
+  font_size: 13
+  opacity: 0.92
+  text_color: "#ffffff"
+  title_color: "#7fd4ff"
+  cue_size: 120            # size of the top-of-screen arrows
+  cue_top_margin: 40
+  show_cue_placeholder: false   # true = show a faint "drag me" box so you can position the arrow area
+
+capture:
+  backend: "obs"
+  obs_host: "localhost"
+  obs_port: 4455
+  obs_password: ""
+
+games:
+  super_auto_pets:
+    enabled: true
+    pack: "turtle"          # roster in games/sap_data/packs.json
+    trigger_mode: "on_visual_change"
+    poll_interval_sec: 1.0
+    change_threshold: 0.6
+    settle_threshold: 0.35
+    obs_source: "Game Capture"
+    window_name: "Super Auto Pets"
+    vision_model: "gemma4:e4b"
+    strategy_model: "gemma4:e4b"
+
+  chess:
+    enabled: true
+    trigger_mode: "on_visual_change"
+    poll_interval_sec: 1.5
+    change_threshold: 1.8
+    settle_threshold: 0.5
+    obs_source: "Game Capture"
+    window_name: null
+    vision_model: "qwen3-vl:8b"
+    strategy_model: "deepseek-r1:14b"
+
+  phasmophobia:
+    enabled: true
+    trigger_mode: "on_visual_change"
+    poll_interval_sec: 1.5
+    change_threshold: 3.0
+    settle_threshold: 0.8
+    obs_source: "Game Capture"
+    window_name: "Phasmophobia"
+    vision_model: "gemma4:12b"
+    strategy_model: "gemma4:12b"
+
+  deadlock:
+    enabled: true
+    trigger_mode: "interval"
+    poll_interval_sec: 10.0
+    obs_source: "Game Capture"
+    window_name: "Deadlock"
+    vision_model: "gemma4:e4b"
+    strategy_model: "gemma4:e4b"
+
+  forza:
+    enabled: true
+    trigger_mode: "interval"
+    poll_interval_sec: 8.0
+    obs_source: "Game Capture"
+    window_name: "Forza"
+    vision_model: "gemma4:12b"
+    strategy_model: "gemma4:12b"
+
+  assetto_corsa:           # AC / ACC via official shared-memory telemetry (no OBS needed)
+    enabled: true
+    sample_hz: 20
+    llm_lap_summary: true
+    cue_distance_m: 250    # show corner cues this far before the brake point
+    brake_margin_m: 8      # brake-point difference vs best lap that counts as early/late
+    strict_valid_laps: false     # true = any 3-wheels-off moment voids the lap as a baseline
+    max_off_tracks_for_baseline: 3
+    corner_loss_s: 0.05    # only flag a corner if it cost at least this much time
+    strategy_model: "gemma4:e4b"
